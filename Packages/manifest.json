@@ -4,6 +4,7 @@
     "com.fms.data": "https://github.com/Fractured-Mesh-Studios/com.fms.data.git",
     "com.fms.logger": "https://github.com/Fractured-Mesh-Studios/com.fms.logger.git",
     "com.fms.toolkit": "https://github.com/Fractured-Mesh-Studios/com.fms.toolkit.git",
+    "com.mirror.steamworks.net": "https://github.com/Chykary/FizzySteamworks.git?path=/com.mirror.steamworks.net",
     "com.rlabrecque.steamworks.net": "https://github.com/rlabrecque/Steamworks.NET.git?path=/com.rlabrecque.steamworks.net",
     "com.unity.multiplayer.center": "1.0.1",
     "com.unity.nuget.newtonsoft-json": "3.2.2",
