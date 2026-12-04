@@ -13,7 +13,7 @@
 
 /* Efecto al pasar el mouse por encima de la fila */
 .item-container:hover {
-    background-color: rgba(255, 255, 255, 0.08);
+    background-color: rgba(255, 255, 255, 0.011);
     border-left-color: var(--color-accent);
 }
 
@@ -25,7 +25,7 @@
 .item-icon {
     width: 36px;
     height: 36px;
-    background-color: rgba(255, 255, 255, 0.1);
+    background-color: rgba(255, 255, 255, 0.015);
     border-radius: 2px;
     flex-shrink: 0;
 }

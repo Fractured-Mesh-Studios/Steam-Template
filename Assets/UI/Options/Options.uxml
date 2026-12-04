@@ -59,8 +59,22 @@
                     </ui:VisualElement>
                     <ui:VisualElement class="option-row">
                         <ui:VisualElement class="option-info">
+                            <ui:Label text="FRAME RATE LIMIT" class="option-name"/>
+                            <ui:Label text="Maximum frames per second. Only used when VSync is off." class="option-desc"/>
+                        </ui:VisualElement>
+                        <ui:DropdownField name="FrameLimitDropdown" class="option-field modern-dropdown"/>
+                    </ui:VisualElement>
+                    <ui:VisualElement class="option-row">
+                        <ui:VisualElement class="option-info">
+                            <ui:Label text="RENDER SCALE" class="option-name"/>
+                            <ui:Label text="100%" name="RenderScaleLabel" class="option-desc"/>
+                        </ui:VisualElement>
+                        <ui:Slider low-value="50" high-value="100" name="RenderScaleSlider" class="option-field"/>
+                    </ui:VisualElement>
+                    <ui:VisualElement class="option-row">
+                        <ui:VisualElement class="option-info">
                             <ui:Label text="ANTI-ALIASING" class="option-name"/>
-                            <ui:Label text="MSAA sample count." class="option-desc"/>
+                            <ui:Label text="Edge smoothing method." class="option-desc"/>
                         </ui:VisualElement>
                         <ui:DropdownField name="AntialiasingDropdown" class="option-field modern-dropdown"/>
                     </ui:VisualElement>
@@ -70,6 +84,20 @@
                             <ui:Label text="Shadow quality." class="option-desc"/>
                         </ui:VisualElement>
                         <ui:DropdownField name="ShadowsDropdown" class="option-field modern-dropdown"/>
+                    </ui:VisualElement>
+                    <ui:VisualElement class="option-row">
+                        <ui:VisualElement class="option-info">
+                            <ui:Label text="AMBIENT OCCLUSION" class="option-name"/>
+                            <ui:Label text="Soft contact shadows in corners and creases." class="option-desc"/>
+                        </ui:VisualElement>
+                        <ui:Toggle name="AmbientOcclusionToggle" class="option-field modern-toggle-rect"/>
+                    </ui:VisualElement>
+                    <ui:VisualElement class="option-row">
+                        <ui:VisualElement class="option-info">
+                            <ui:Label text="TEXTURES" class="option-name"/>
+                            <ui:Label text="Texture resolution. Higher values use more video memory." class="option-desc"/>
+                        </ui:VisualElement>
+                        <ui:DropdownField name="TexturesDropdown" class="option-field modern-dropdown"/>
                     </ui:VisualElement>
                     <ui:VisualElement class="option-row">
                         <ui:VisualElement class="option-info">
@@ -116,14 +144,34 @@
                         <ui:Slider low-value="0" high-value="1" name="InterfaceVolumeSlider" class="option-field"/>
                     </ui:VisualElement>
                     </ui:VisualElement>
-                    <ui:VisualElement name="ControlsSection" style="display: none;"/>
+                    <ui:VisualElement name="ControlsSection" style="display: none;">
+                    <ui:VisualElement class="option-row">
+                        <ui:VisualElement class="option-info">
+                            <ui:Label text="MOUSE SENSITIVITY" class="option-name"/>
+                            <ui:Label text="1.00" name="SensitivityLabel" class="option-desc"/>
+                        </ui:VisualElement>
+                        <ui:Slider low-value="0.1" high-value="3" name="SensitivitySlider" class="option-field"/>
+                    </ui:VisualElement>
+                    <ui:VisualElement class="option-row">
+                        <ui:VisualElement class="option-info">
+                            <ui:Label text="INVERT Y AXIS" class="option-name"/>
+                            <ui:Label text="Moving up looks down." class="option-desc"/>
+                        </ui:VisualElement>
+                        <ui:Toggle name="InvertYToggle" class="option-field modern-toggle-rect"/>
+                    </ui:VisualElement>
+                    <ui:VisualElement name="BindingsList"/>
+                    </ui:VisualElement>
                     <ui:VisualElement name="NetworkSection" style="display: none;"/>
                 </ui:ScrollView>
                 <ui:VisualElement class="options-action-footer">
-                    <ui:Button text="RESTORE DEFAULTS" class="btn-flat btn-outline"/>
+                    <ui:Button text="RESTORE DEFAULTS" name="RestoreButton" class="btn-flat btn-outline"/>
                     <ui:Button text="APPLY CHANGES" name="ApplyButton" class="btn-flat btn-accent" style="padding-left: 15px;"/>
                 </ui:VisualElement>
             </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:VisualElement name="RebindOverlay" focusable="true" class="rebind-overlay" style="display: none;">
+            <ui:Label text="PRESS A KEY" name="RebindLabel" class="section-header-title"/>
+            <ui:Label text="Press Escape to cancel." class="option-desc"/>
         </ui:VisualElement>
     </ui:VisualElement>
 </ui:UXML>

@@ -6,8 +6,8 @@
 :root {
     /* Colores de Fondo - Un poco más cálidos para que el amarillo no 'flote' */
     --color-bg-main: rgb(12, 12, 10);
-    --color-bg-panel: rgba(255, 204, 0, 0.02);
-    --color-bg-header: rgba(255, 204, 0, 0.06);
+    --color-bg-panel: rgba(255, 204, 0, 0.004);
+    --color-bg-header: rgba(255, 204, 0, 0.007);
 
     /* Colores de Acento - Amarillo Oro/Aviso */
     --color-accent: rgb(255, 204, 0); 
@@ -19,9 +19,9 @@
     --color-text-dark: rgb(20, 18, 0);
 
     /* Bordes y Líneas */
-    --border-subtle: rgba(255, 204, 0, 0.1);
-    --border-strong: rgba(255, 204, 0, 0.3);
+    --border-subtle: rgba(255, 204, 0, 0.014);
+    --border-strong: rgba(255, 204, 0, 0.087);
 
     --unity-cursor-color: #F9E012;
-    --unity-selection-color: rgba(249, 224, 18, 0.3);
+    --unity-selection-color: rgba(249, 224, 18, 0.088);
 }

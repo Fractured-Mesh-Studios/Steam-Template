@@ -6,8 +6,8 @@
 :root {
     /* Colores de Fondo - Grises más neutros */
     --color-bg-main: rgb(18, 18, 20);
-    --color-bg-panel: rgba(230, 255, 80, 0.02);
-    --color-bg-header: rgba(230, 255, 80, 0.08);
+    --color-bg-panel: rgba(230, 255, 80, 0.004);
+    --color-bg-header: rgba(230, 255, 80, 0.012);
 
     /* Colores de Acento - Amarillo Neón Suave */
     --color-accent: rgb(210, 255, 45); 
@@ -19,9 +19,9 @@
     --color-text-dark: rgb(10, 15, 0);
 
     /* Bordes y Líneas */
-    --border-subtle: rgba(210, 255, 45, 0.08);
-    --border-strong: rgba(210, 255, 45, 0.25);
+    --border-subtle: rgba(210, 255, 45, 0.012);
+    --border-strong: rgba(210, 255, 45, 0.069);
 
     --unity-cursor-color: rgb(210, 255, 45); 
-    --unity-selection-color: rgba(210, 255, 45, 0.3);
+    --unity-selection-color: rgba(210, 255, 45, 0.095);
 }

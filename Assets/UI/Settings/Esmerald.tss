@@ -6,9 +6,9 @@
 :root {
     /* Colores de Fondo */
     --color-bg-main: rgb(15, 15, 15);
-    --color-bg-panel: rgba(255, 255, 255, 0.02);
-    --color-bg-header: rgba(255, 255, 255, 0.05);
-    --color-bg-base: rgba(210,210,210, 0.8);
+    --color-bg-panel: rgba(255, 255, 255, 0.004);
+    --color-bg-header: rgba(255, 255, 255, 0.006);
+    --color-bg-base: rgba(210, 210, 210, 0.629);
 
     /* Colores de Acento (Cambiá estos para cambiar el look del juego) */
     --color-accent: rgb(0, 255, 157);
@@ -20,10 +20,10 @@
     --color-text-dark: rgb(10, 10, 10);
 
     /* Bordes y Líneas */
-    --border-subtle: rgba(255, 255, 255, 0.1);
-    --border-strong: rgba(255, 255, 255, 0.2);
+    --border-subtle: rgba(255, 255, 255, 0.016);
+    --border-strong: rgba(255, 255, 255, 0.045);
 
     --unity-cursor-color: rgb(0, 255, 157); 
-    --unity-selection-color: rgba(0, 255, 157, 0.3);
+    --unity-selection-color: rgba(0, 255, 157, 0.091);
 }
 

@@ -1,6 +1,6 @@
 .screen-root {
     flex-grow: 1;
-    background-color: rgba(0, 0, 0, 0.85);
+    background-color: rgba(0, 0, 0, 0.969);
     padding: 60px;
     justify-content: flex-start;
     align-items: auto;
@@ -19,7 +19,7 @@
 
 .options-sidebar {
     width: 280px;
-    background-color: rgba(255, 255, 255, 0.02);
+    background-color: rgba(255, 255, 255, 0.004);
     padding: 40px;
     border-right-width: 1px;
     border-right-color: var(--border-subtle);
@@ -81,7 +81,7 @@
     align-items: center;
     padding: 20px 0;
     border-bottom-width: 1px;
-    border-bottom-color: rgba(255, 255, 255, 0.05);
+    border-bottom-color: rgba(255, 255, 255, 0.006);
 }
 
 .option-name {
@@ -125,4 +125,15 @@
 
 .btn-back {
     margin-top: 20px;
+}
+
+.rebind-overlay {
+    position: absolute;
+    left: 0;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    align-items: center;
+    justify-content: center;
+    background-color: rgba(0, 0, 0, 0.969);
 }

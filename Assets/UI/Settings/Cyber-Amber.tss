@@ -4,8 +4,8 @@
 
 :root {
     --color-bg-main: rgb(10, 10, 12);
-    --color-bg-panel: rgba(255, 174, 0, 0.03);
-    --color-bg-header: rgba(255, 174, 0, 0.08);
+    --color-bg-panel: rgba(255, 174, 0, 0.004);
+    --color-bg-header: rgba(255, 174, 0, 0.01);
 
     --color-accent: rgb(255, 174, 0); /* Naranja Ámbar */
     --color-accent-hover: rgb(255, 210, 115);
@@ -14,9 +14,9 @@
     --color-text-dim: rgb(150, 140, 130);
     --color-text-dark: rgb(20, 15, 0);
 
-    --border-subtle: rgba(255, 174, 0, 0.15);
-    --border-strong: rgba(255, 174, 0, 0.4);
+    --border-subtle: rgba(255, 174, 0, 0.025);
+    --border-strong: rgba(255, 174, 0, 0.147);
 
     --unity-cursor-color: #FFC000;
-    --unity-selection-color: rgba(255, 192, 0, 0.3);
+    --unity-selection-color: rgba(255, 192, 0, 0.085);
 }

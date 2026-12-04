@@ -4,8 +4,8 @@
 
 :root {
     --color-bg-main: rgb(18, 20, 24);
-    --color-bg-panel: rgba(100, 200, 255, 0.04);
-    --color-bg-header: rgba(100, 200, 255, 0.1);
+    --color-bg-panel: rgba(100, 200, 255, 0.006);
+    --color-bg-header: rgba(100, 200, 255, 0.02);
 
     --color-accent: rgb(0, 180, 255); /* Azul Eléctrico */
     --color-accent-hover: rgb(160, 230, 255);
@@ -14,9 +14,9 @@
     --color-text-dim: rgb(110, 125, 140);
     --color-text-dark: rgb(0, 20, 40);
 
-    --border-subtle: rgba(0, 180, 255, 0.1);
-    --border-strong: rgba(0, 180, 255, 0.3);
+    --border-subtle: rgba(0, 180, 255, 0.02);
+    --border-strong: rgba(0, 180, 255, 0.102);
 
     --unity-cursor-color: rgb(0, 180, 255); 
-    --unity-selection-color: rgba(0, 180, 255, 0.3);
+    --unity-selection-color: rgba(0, 180, 255, 0.102);
 }

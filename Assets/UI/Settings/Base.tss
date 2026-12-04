@@ -33,7 +33,7 @@
 }
 
 .unity-base-dropdown__item:hover {
-    background-color: rgba(255, 204, 0, 0.15) !important;
+    background-color: rgba(255, 204, 0, 0.027) !important;
     color: var(--color-accent) !important;
     translate: 5px 0;
 }

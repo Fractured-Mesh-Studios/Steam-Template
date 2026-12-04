@@ -5,8 +5,8 @@
 :root {
     /* Colores de Fondo */
     --color-bg-main: rgb(12, 14, 20);                 /* Azul muy oscuro */
-    --color-bg-panel: rgba(255, 255, 255, 0.035);     /* Panel suave */
-    --color-bg-header: rgba(255, 255, 255, 0.07);     /* Header destacado */
+    --color-bg-panel: rgba(255, 255, 255, 0.004);     /* Panel suave */
+    --color-bg-header: rgba(255, 255, 255, 0.009);     /* Header destacado */
 
     /* Colores de Acento */
     --color-accent: rgb(96, 165, 250);                /* Azul moderno */
@@ -18,9 +18,9 @@
     --color-text-dark: rgb(15, 18, 25);               /* Para botones claros */
 
     /* Bordes y Líneas */
-    --border-subtle: rgba(255, 255, 255, 0.08);
-    --border-strong: rgba(96, 165, 250, 0.35);
+    --border-subtle: rgba(255, 255, 255, 0.01);
+    --border-strong: rgba(96, 165, 250, 0.128);
 
     --unity-cursor-color: rgb(96, 165, 250); 
-    --unity-selection-color: rgba(96, 165, 250, 0.3);
+    --unity-selection-color: rgba(96, 165, 250, 0.098);
 }

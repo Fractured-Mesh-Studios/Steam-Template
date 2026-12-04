@@ -2,8 +2,7 @@ using System;
 using System.Collections.Generic;
 using System.Linq;
 using UnityEngine;
-using UnityEngine.Rendering;
-using UnityEngine.Rendering.Universal;
+using UnityEngine.InputSystem;
 using UnityEngine.UIElements;
 using CoreEngine;
 
@@ -11,59 +10,9 @@ namespace UI
 {
     public class OptionsView : BaseView
     {
-        [Header("URP Settings")]
-        [SerializeField] private UniversalRenderPipelineAsset[] qualityLevels;
-
-        private const string PREFS_QUALITY = "Options.Quality";
-        private const string PREFS_RESOLUTION = "Options.Resolution";
-        private const string PREFS_FULLSCREEN = "Options.Fullscreen";
-        private const string PREFS_DISPLAY_MODE = "Options.DisplayMode";
-
-        private static readonly (string name, FullScreenMode mode)[] DisplayModes =
-        {
-            ("Fullscreen", FullScreenMode.ExclusiveFullScreen),
-            ("Borderless", FullScreenMode.FullScreenWindow),
-            ("Windowed", FullScreenMode.Windowed),
-        };
-        private const string PREFS_VSYNC = "Options.VSync";
-        private const string PREFS_ANTIALIASING = "Options.AntiAliasing";
-        private const string PREFS_SHADOWS = "Options.Shadows";
-
-        private AudioManager audioManager => AudioManager.instance;
-
-        #region UI Elements - Graphics
-        private Button closeButton => GetElement<Button>("Close");
-        private Button applyButton => GetElement<Button>("ApplyButton");
-        private DropdownField qualityDropdown => GetElement<DropdownField>("QualityDropdown");
-        private DropdownField resolutionDropdown => GetElement<DropdownField>("ResolutionDropdown");
-        private Toggle fullscreenToggle => GetElement<Toggle>("FullscreenToggle");
-        private DropdownField displayModeDropdown => GetElement<DropdownField>("DisplayModeDropdown");
-        private Toggle vsyncToggle => GetElement<Toggle>("VsyncToggle");
-        private DropdownField antialiasingDropdown => GetElement<DropdownField>("AntialiasingDropdown");
-        private DropdownField shadowsDropdown => GetElement<DropdownField>("ShadowsDropdown");
-        private DropdownField themeDropdown => GetElement<DropdownField>("ThemeDropdown");
-        #endregion
-
-        private ThemeService themeService => CoreEngine.ServiceLocator.GetService<ThemeService>();
-
-        #region UI Elements - Audio
-        private Slider masterVolumeSlider => GetElement<Slider>("MasterVolumeSlider");
-        private Slider musicVolumeSlider => GetElement<Slider>("MusicVolumeSlider");
-        private Slider effectVolumeSlider => GetElement<Slider>("EffectVolumeSlider");
-        private Slider voiceVolumeSlider => GetElement<Slider>("VoiceVolumeSlider");
-        private Slider interfaceVolumeSlider => GetElement<Slider>("InterfaceVolumeSlider");
-
-        private Label masterVolumeLabel => GetElement<Label>("MasterVolumeLabel");
-        private Label musicVolumeLabel => GetElement<Label>("MusicVolumeLabel");
-        private Label effectVolumeLabel => GetElement<Label>("EffectVolumeLabel");
-        private Label voiceVolumeLabel => GetElement<Label>("VoiceVolumeLabel");
-        private Label interfaceVolumeLabel => GetElement<Label>("InterfaceVolumeLabel");
-        #endregion
-
-        private Resolution[] availableResolutions;
-        private int currentResolutionIndex;
-
+        private const string CUSTOM_QUALITY = "Custom";
         private const string TAB_ACTIVE_CLASS = "tab-btn-active";
+
         private static readonly (string tab, string section, string title)[] Tabs =
         {
             ("TabVideo", "VideoSection", "VIDEO SETTINGS"),
@@ -71,429 +20,331 @@ namespace UI
             ("TabControls", "ControlsSection", "CONTROLS SETTINGS"),
             ("TabNetwork", "NetworkSection", "NETWORK SETTINGS"),
         };
-        private readonly Dictionary<Button, Action> tabHandlers = new Dictionary<Button, Action>();
 
-        private void ShowTab(int index)
+        private static readonly (string name, FullScreenMode mode)[] DisplayModes =
         {
-            for (int i = 0; i < Tabs.Length; i++)
-            {
-                var button = GetElement<Button>(Tabs[i].tab);
-                var section = GetElement<VisualElement>(Tabs[i].section);
-                bool active = i == index;
-                button?.EnableInClassList(TAB_ACTIVE_CLASS, active);
-                if (section != null) section.style.display = active ? DisplayStyle.Flex : DisplayStyle.None;
-            }
+            ("Fullscreen", FullScreenMode.ExclusiveFullScreen),
+            ("Borderless", FullScreenMode.FullScreenWindow),
+            ("Windowed", FullScreenMode.Windowed),
+        };
 
-            var title = GetElement<Label>("SectionTitle");
-            if (title != null) title.text = Tabs[index].title;
-        }
-
-        private void RegisterTabCallbacks()
+        private static readonly (string name, int fps)[] FrameLimits =
         {
-            for (int i = 0; i < Tabs.Length; i++)
-            {
-                var button = GetElement<Button>(Tabs[i].tab);
-                if (button == null) continue;
-                int index = i;
-                Action handler = () => ShowTab(index);
-                button.clicked += handler;
-                tabHandlers[button] = handler;
-            }
-            ShowTab(0);
-        }
+            ("Unlimited", -1), ("30 FPS", 30), ("60 FPS", 60), ("120 FPS", 120), ("144 FPS", 144), ("240 FPS", 240),
+        };
 
-        private void UnregisterTabCallbacks()
+        private static readonly (AudioCategory category, string name)[] Volumes =
         {
-            foreach (var pair in tabHandlers)
-                pair.Key.clicked -= pair.Value;
-            tabHandlers.Clear();
-        }
+            (AudioCategory.Master, "MasterVolume"),
+            (AudioCategory.Music, "MusicVolume"),
+            (AudioCategory.Effect, "EffectVolume"),
+            (AudioCategory.Voice, "VoiceVolume"),
+            (AudioCategory.Interface, "InterfaceVolume"),
+        };
+
+        private static readonly List<string> AntiAliasingNames = new List<string> { "Off", "FXAA", "SMAA", "TAA", "MSAA 2x", "MSAA 4x", "MSAA 8x" };
+        private static readonly List<string> ShadowNames = new List<string> { "Off", "Low", "Medium", "High", "Ultra" };
+        private static readonly List<string> TextureNames = new List<string> { "Low", "Medium", "High" };
+
+        private AudioManager audioManager => AudioManager.instance;
+        private ThemeService themeService => ServiceLocator.GetService<ThemeService>();
+
+        #region UI Elements
+        private DropdownField displayModeDropdown => GetElement<DropdownField>("DisplayModeDropdown");
+        private DropdownField qualityDropdown => GetElement<DropdownField>("QualityDropdown");
+        private DropdownField resolutionDropdown => GetElement<DropdownField>("ResolutionDropdown");
+        private DropdownField antialiasingDropdown => GetElement<DropdownField>("AntialiasingDropdown");
+        private DropdownField shadowsDropdown => GetElement<DropdownField>("ShadowsDropdown");
+        private DropdownField texturesDropdown => GetElement<DropdownField>("TexturesDropdown");
+        private DropdownField frameLimitDropdown => GetElement<DropdownField>("FrameLimitDropdown");
+        private DropdownField themeDropdown => GetElement<DropdownField>("ThemeDropdown");
+        private Toggle fullscreenToggle => GetElement<Toggle>("FullscreenToggle");
+        private Toggle vsyncToggle => GetElement<Toggle>("VsyncToggle");
+        private Toggle ambientOcclusionToggle => GetElement<Toggle>("AmbientOcclusionToggle");
+        private Slider renderScaleSlider => GetElement<Slider>("RenderScaleSlider");
+        private Label renderScaleLabel => GetElement<Label>("RenderScaleLabel");
+        private Slider sensitivitySlider => GetElement<Slider>("SensitivitySlider");
+        private Label sensitivityLabel => GetElement<Label>("SensitivityLabel");
+        private Toggle invertYToggle => GetElement<Toggle>("InvertYToggle");
+        private VisualElement rebindOverlay => GetElement<VisualElement>("RebindOverlay");
+        #endregion
+
+        private readonly List<Action> unbinders = new List<Action>();
+        private readonly List<(Button button, InputAction action, int binding)> bindingButtons = new List<(Button, InputAction, int)>();
+        private List<Vector2Int> resolutions = new List<Vector2Int>();
+        private int currentTab;
 
         public override void OnEnableSafe()
         {
-            RegisterTabCallbacks();
-            InitializeGraphicsOptions();
-            InitializeAudioOptions();
-            RegisterCallbacks();
-            LoadSettings();
+            InitializeChoices();
+            CreateBindingRows();
+            RefreshAll();
+            BindCallbacks();
+            ShowTab(0);
         }
 
         public override void OnDisableSafe()
         {
-            UnregisterTabCallbacks();
-            UnregisterCallbacks();
+            ControlsOptions.CancelRebind();
+            foreach (Action unbind in unbinders) unbind();
+            unbinders.Clear();
+            PlayerPrefs.Save();
         }
 
         #region Initialization
-        private void InitializeGraphicsOptions()
+        private void InitializeChoices()
         {
-            InitializeQualityLevels();
-            InitializeResolutions();
-            InitializeAntiAliasing();
-            InitializeShadows();
-            InitializeThemes();
-            InitializeDisplayModes();
-        }
+            var current = new Vector2Int(Screen.width, Screen.height);
+            resolutions = Screen.resolutions
+                .Select(r => new Vector2Int(r.width, r.height))
+                .Append(current)
+                .Distinct()
+                .OrderByDescending(r => r.x)
+                .ThenByDescending(r => r.y)
+                .ToList();
 
-        private void InitializeDisplayModes()
-        {
-            if (displayModeDropdown == null) return;
+            resolutionDropdown.choices = resolutions.Select(r => $"{r.x} x {r.y}").ToList();
+            resolutionDropdown.SetValueWithoutNotify(resolutionDropdown.choices[resolutions.IndexOf(current)]);
+
             displayModeDropdown.choices = DisplayModes.Select(d => d.name).ToList();
-            displayModeDropdown.SetValueWithoutNotify(DisplayModes[GetDisplayModeIndex(Screen.fullScreenMode)].name);
+            antialiasingDropdown.choices = AntiAliasingNames;
+            shadowsDropdown.choices = ShadowNames;
+            texturesDropdown.choices = TextureNames;
+            frameLimitDropdown.choices = FrameLimits.Select(f => f.name).ToList();
         }
 
-        private static int GetDisplayModeIndex(FullScreenMode mode)
+        private void BindCallbacks()
+        {
+            for (int i = 0; i < Tabs.Length; i++)
+            {
+                int index = i;
+                BindClick(Tabs[i].tab, () => ShowTab(index));
+            }
+            BindClick("Close", () => controller.Prev());
+            BindClick("ApplyButton", OnApplyClick);
+            BindClick("RestoreButton", OnRestoreClick);
+
+            BindDropdown(qualityDropdown, i => { if (i < QualitySettings.count) GraphicsOptions.Quality = i; });
+            BindDropdown(antialiasingDropdown, i => GraphicsOptions.AntiAliasing = (AntiAliasingOption)i);
+            BindDropdown(shadowsDropdown, i => GraphicsOptions.Shadows = (ShadowOption)i);
+            BindDropdown(texturesDropdown, i => GraphicsOptions.Textures = (TextureOption)i);
+            BindDropdown(frameLimitDropdown, i => GraphicsOptions.FrameLimit = FrameLimits[i].fps);
+            BindDropdown(themeDropdown, i => themeService?.SetTheme(i));
+            BindDropdown(displayModeDropdown, i => SetDisplayMode(i));
+
+            Bind<bool>(fullscreenToggle, value => SetDisplayMode(value ? 0 : 2));
+            Bind<bool>(vsyncToggle, value => { GraphicsOptions.VSync = value; RefreshGraphics(); });
+            Bind<bool>(ambientOcclusionToggle, value => { GraphicsOptions.AmbientOcclusion = value; RefreshGraphics(); });
+            Bind<float>(renderScaleSlider, value => { GraphicsOptions.RenderScale = Mathf.RoundToInt(value); RefreshGraphics(); });
+
+            Bind<float>(sensitivitySlider, value => { ControlsOptions.MouseSensitivity = value; RefreshControls(); });
+            Bind<bool>(invertYToggle, value => ControlsOptions.InvertY = value);
+
+            foreach (var (category, name) in Volumes)
+            {
+                Bind<float>(GetElement<Slider>(name + "Slider"), value =>
+                {
+                    if (audioManager == null) return;
+                    audioManager.SetVolume(category, value, true);
+                    SetVolumeLabel(name, value);
+                });
+            }
+        }
+
+        private void CreateBindingRows()
+        {
+            var list = GetElement<VisualElement>("BindingsList");
+            list.Clear();
+            bindingButtons.Clear();
+
+            foreach (var (action, binding, label) in ControlsOptions.GetBindings())
+            {
+                var row = new VisualElement();
+                row.AddToClassList("option-row");
+
+                var title = new Label(label.ToUpperInvariant());
+                title.AddToClassList("option-name");
+                row.Add(title);
+
+                var button = new Button(() => OnRebindClick(action, binding, label));
+                button.AddToClassList("btn-flat");
+                button.AddToClassList("btn-outline");
+                button.AddToClassList("option-field");
+                row.Add(button);
+
+                list.Add(row);
+                bindingButtons.Add((button, action, binding));
+            }
+        }
+
+        private void BindClick(string elementName, Action action)
+        {
+            var button = GetElement<Button>(elementName);
+            button.clicked += action;
+            unbinders.Add(() => button.clicked -= action);
+        }
+
+        private void Bind<T>(INotifyValueChanged<T> field, Action<T> action)
+        {
+            EventCallback<ChangeEvent<T>> callback = evt => action(evt.newValue);
+            field.RegisterValueChangedCallback(callback);
+            unbinders.Add(() => field.UnregisterValueChangedCallback(callback));
+        }
+
+        private void BindDropdown(DropdownField dropdown, Action<int> action)
+        {
+            Bind<string>(dropdown, value =>
+            {
+                int index = dropdown.choices.IndexOf(value);
+                if (index < 0) return;
+                action(index);
+                RefreshGraphics();
+            });
+        }
+        #endregion
+
+        #region Refresh
+        private void RefreshAll()
+        {
+            RefreshGraphics();
+            RefreshDisplayMode(Screen.fullScreenMode);
+            RefreshTheme();
+            RefreshAudio();
+            RefreshControls();
+        }
+
+        private void RefreshControls()
+        {
+            sensitivitySlider.SetValueWithoutNotify(ControlsOptions.MouseSensitivity);
+            sensitivityLabel.text = ControlsOptions.MouseSensitivity.ToString("0.00");
+            invertYToggle.SetValueWithoutNotify(ControlsOptions.InvertY);
+            foreach (var (button, action, binding) in bindingButtons)
+                button.text = action.GetBindingDisplayString(binding).ToUpperInvariant();
+        }
+
+        private void RefreshGraphics()
+        {
+            List<string> qualityNames = QualitySettings.names.ToList();
+            bool custom = GraphicsOptions.IsCustom;
+            if (custom) qualityNames.Add(CUSTOM_QUALITY);
+            qualityDropdown.choices = qualityNames;
+            qualityDropdown.SetValueWithoutNotify(custom ? CUSTOM_QUALITY : qualityNames[GraphicsOptions.Quality]);
+
+            antialiasingDropdown.SetValueWithoutNotify(AntiAliasingNames[(int)GraphicsOptions.AntiAliasing]);
+            shadowsDropdown.SetValueWithoutNotify(ShadowNames[(int)GraphicsOptions.Shadows]);
+            texturesDropdown.SetValueWithoutNotify(TextureNames[(int)GraphicsOptions.Textures]);
+            ambientOcclusionToggle.SetValueWithoutNotify(GraphicsOptions.AmbientOcclusion);
+            renderScaleSlider.SetValueWithoutNotify(GraphicsOptions.RenderScale);
+            renderScaleLabel.text = $"{GraphicsOptions.RenderScale}%";
+
+            vsyncToggle.SetValueWithoutNotify(GraphicsOptions.VSync);
+            int limit = Mathf.Max(0, Array.FindIndex(FrameLimits, f => f.fps == GraphicsOptions.FrameLimit));
+            frameLimitDropdown.SetValueWithoutNotify(FrameLimits[limit].name);
+            frameLimitDropdown.SetEnabled(!GraphicsOptions.VSync);
+        }
+
+        private void RefreshDisplayMode(FullScreenMode mode)
         {
             if (mode == FullScreenMode.MaximizedWindow) mode = FullScreenMode.Windowed;
-            int index = Array.FindIndex(DisplayModes, d => d.mode == mode);
-            return index < 0 ? 0 : index;
+            int index = Mathf.Max(0, Array.FindIndex(DisplayModes, d => d.mode == mode));
+            displayModeDropdown.SetValueWithoutNotify(DisplayModes[index].name);
+            fullscreenToggle.SetValueWithoutNotify(mode != FullScreenMode.Windowed);
         }
 
-        private void InitializeThemes()
+        private void RefreshTheme()
         {
-            if (themeDropdown == null) return;
-            var service = themeService;
-            if (service == null || service.Count == 0)
-            {
-                themeDropdown.SetEnabled(false);
-                return;
-            }
-            themeDropdown.SetEnabled(true);
+            ThemeService service = themeService;
+            bool available = service != null && service.Count > 0;
+            themeDropdown.SetEnabled(available);
+            if (!available) return;
+
             themeDropdown.choices = service.GetThemeNames();
             themeDropdown.SetValueWithoutNotify(service.CurrentIndex >= 0 ? themeDropdown.choices[service.CurrentIndex] : null);
         }
 
-        private void InitializeQualityLevels()
-        {
-            var qualityNames = QualitySettings.names.ToList();
-            qualityDropdown.choices = qualityNames;
-            qualityDropdown.index = QualitySettings.GetQualityLevel();
-        }
-
-        private void InitializeResolutions()
-        {
-            availableResolutions = Screen.resolutions
-                .Where(r => r.refreshRate == Screen.currentResolution.refreshRate)
-                .Distinct()
-                .OrderByDescending(r => r.width)
-                .ToArray();
-
-            var resolutionStrings = availableResolutions
-                .Select(r => $"{r.width} x {r.height}")
-                .ToList();
-
-            resolutionDropdown.choices = resolutionStrings;
-
-            currentResolutionIndex = FindCurrentResolutionIndex();
-            resolutionDropdown.index = currentResolutionIndex;
-        }
-
-        private int FindCurrentResolutionIndex()
-        {
-            for (int i = 0; i < availableResolutions.Length; i++)
-            {
-                if (availableResolutions[i].width == Screen.currentResolution.width &&
-                    availableResolutions[i].height == Screen.currentResolution.height)
-                {
-                    return i;
-                }
-            }
-            return 0;
-        }
-
-        private void InitializeAntiAliasing()
-        {
-            antialiasingDropdown.choices = new List<string> { "Off", "2x", "4x", "8x" };
-            antialiasingDropdown.index = GetCurrentAAIndex();
-        }
-
-        private void InitializeShadows()
-        {
-            shadowsDropdown.choices = new List<string> { "Disabled", "Hard Only", "All" };
-            shadowsDropdown.index = (int)QualitySettings.shadows;
-        }
-
-        private void InitializeAudioOptions()
+        private void RefreshAudio()
         {
             if (audioManager == null) return;
-
-            SetupAudioSlider(masterVolumeSlider, masterVolumeLabel, AudioCategory.Master);
-            SetupAudioSlider(musicVolumeSlider, musicVolumeLabel, AudioCategory.Music);
-            SetupAudioSlider(effectVolumeSlider, effectVolumeLabel, AudioCategory.Effect);
-            SetupAudioSlider(voiceVolumeSlider, voiceVolumeLabel, AudioCategory.Voice);
-            SetupAudioSlider(interfaceVolumeSlider, interfaceVolumeLabel, AudioCategory.Interface);
-        }
-
-        private void SetupAudioSlider(Slider slider, Label label, AudioCategory category)
-        {
-            slider.lowValue = 0f;
-            slider.highValue = 1f;
-
-            float volume = audioManager.GetVolume(category);
-            slider.value = volume;
-            UpdateVolumeLabel(label, volume);
-        }
-        #endregion
-
-        #region Callbacks Registration
-        private void RegisterCallbacks()
-        {
-            closeButton.clicked += OnCloseClick;
-            applyButton.clicked += OnApplyClick;
-
-            qualityDropdown.RegisterValueChangedCallback(OnQualityChanged);
-            resolutionDropdown.RegisterValueChangedCallback(OnResolutionChanged);
-            fullscreenToggle.RegisterValueChangedCallback(OnFullscreenChanged);
-            vsyncToggle.RegisterValueChangedCallback(OnVsyncChanged);
-            antialiasingDropdown.RegisterValueChangedCallback(OnAntialiasingChanged);
-            shadowsDropdown.RegisterValueChangedCallback(OnShadowsChanged);
-            themeDropdown?.RegisterValueChangedCallback(OnThemeChanged);
-            displayModeDropdown?.RegisterValueChangedCallback(OnDisplayModeChanged);
-
-            masterVolumeSlider.RegisterValueChangedCallback(evt => OnVolumeChanged(evt, AudioCategory.Master, masterVolumeLabel));
-            musicVolumeSlider.RegisterValueChangedCallback(evt => OnVolumeChanged(evt, AudioCategory.Music, musicVolumeLabel));
-            effectVolumeSlider.RegisterValueChangedCallback(evt => OnVolumeChanged(evt, AudioCategory.Effect, effectVolumeLabel));
-            voiceVolumeSlider.RegisterValueChangedCallback(evt => OnVolumeChanged(evt, AudioCategory.Voice, voiceVolumeLabel));
-            interfaceVolumeSlider.RegisterValueChangedCallback(evt => OnVolumeChanged(evt, AudioCategory.Interface, interfaceVolumeLabel));
-        }
-
-        private void UnregisterCallbacks()
-        {
-            closeButton.clicked -= OnCloseClick;
-            applyButton.clicked -= OnApplyClick;
-
-            qualityDropdown.UnregisterValueChangedCallback(OnQualityChanged);
-            resolutionDropdown.UnregisterValueChangedCallback(OnResolutionChanged);
-            fullscreenToggle.UnregisterValueChangedCallback(OnFullscreenChanged);
-            vsyncToggle.UnregisterValueChangedCallback(OnVsyncChanged);
-            antialiasingDropdown.UnregisterValueChangedCallback(OnAntialiasingChanged);
-            shadowsDropdown.UnregisterValueChangedCallback(OnShadowsChanged);
-            themeDropdown?.UnregisterValueChangedCallback(OnThemeChanged);
-            displayModeDropdown?.UnregisterValueChangedCallback(OnDisplayModeChanged);
-
-            masterVolumeSlider.UnregisterValueChangedCallback(evt => OnVolumeChanged(evt, AudioCategory.Master, masterVolumeLabel));
-            musicVolumeSlider.UnregisterValueChangedCallback(evt => OnVolumeChanged(evt, AudioCategory.Music, musicVolumeLabel));
-            effectVolumeSlider.UnregisterValueChangedCallback(evt => OnVolumeChanged(evt, AudioCategory.Effect, effectVolumeLabel));
-            voiceVolumeSlider.UnregisterValueChangedCallback(evt => OnVolumeChanged(evt, AudioCategory.Voice, voiceVolumeLabel));
-            interfaceVolumeSlider.UnregisterValueChangedCallback(evt => OnVolumeChanged(evt, AudioCategory.Interface, interfaceVolumeLabel));
-        }
-        #endregion
-
-        #region Graphics Callbacks
-        private void OnQualityChanged(ChangeEvent<string> evt)
-        {
-            int qualityIndex = qualityDropdown.choices.IndexOf(evt.newValue);
-            QualitySettings.SetQualityLevel(qualityIndex);
-            PlayerPrefs.SetInt(PREFS_QUALITY, qualityIndex);
-        }
-
-        private void OnResolutionChanged(ChangeEvent<string> evt)
-        {
-            currentResolutionIndex = resolutionDropdown.choices.IndexOf(evt.newValue);
-            PlayerPrefs.SetInt(PREFS_RESOLUTION, currentResolutionIndex);
-        }
-
-        private void OnFullscreenChanged(ChangeEvent<bool> evt)
-        {
-            Screen.fullScreen = evt.newValue;
-            displayModeDropdown?.SetValueWithoutNotify(DisplayModes[evt.newValue ? 0 : 2].name);
-            PlayerPrefs.SetInt(PREFS_DISPLAY_MODE, evt.newValue ? 0 : 2);
-            PlayerPrefs.SetInt(PREFS_FULLSCREEN, evt.newValue ? 1 : 0);
-        }
-
-        private void OnVsyncChanged(ChangeEvent<bool> evt)
-        {
-            QualitySettings.vSyncCount = evt.newValue ? 1 : 0;
-            PlayerPrefs.SetInt(PREFS_VSYNC, evt.newValue ? 1 : 0);
-        }
-
-        private void OnAntialiasingChanged(ChangeEvent<string> evt)
-        {
-            int aaIndex = antialiasingDropdown.choices.IndexOf(evt.newValue);
-            ApplyAntiAliasing(aaIndex);
-            PlayerPrefs.SetInt(PREFS_ANTIALIASING, aaIndex);
-        }
-
-        private void OnShadowsChanged(ChangeEvent<string> evt)
-        {
-            int shadowIndex = shadowsDropdown.choices.IndexOf(evt.newValue);
-            QualitySettings.shadows = (UnityEngine.ShadowQuality)shadowIndex;
-            PlayerPrefs.SetInt(PREFS_SHADOWS, shadowIndex);
-        }
-
-        private void OnDisplayModeChanged(ChangeEvent<string> evt)
-        {
-            int index = displayModeDropdown.choices.IndexOf(evt.newValue);
-            if (index < 0) return;
-            ApplyDisplayMode(index);
-            PlayerPrefs.SetInt(PREFS_DISPLAY_MODE, index);
-        }
-
-        private void ApplyDisplayMode(int index)
-        {
-            FullScreenMode mode = DisplayModes[index].mode;
-            Screen.fullScreenMode = mode;
-            fullscreenToggle?.SetValueWithoutNotify(mode != FullScreenMode.Windowed);
-        }
-
-        private void OnThemeChanged(ChangeEvent<string> evt)
-        {
-            int themeIndex = themeDropdown.choices.IndexOf(evt.newValue);
-            if (themeIndex >= 0) themeService?.SetTheme(themeIndex);
-        }
-
-        private void ApplyAntiAliasing(int index)
-        {
-            var pipeline = QualitySettings.renderPipeline as UniversalRenderPipelineAsset;
-            if (pipeline != null)
+            foreach (var (category, name) in Volumes)
             {
-                int msaaValue = index switch
-                {
-                    0 => 1,
-                    1 => 2,
-                    2 => 4,
-                    3 => 8,
-                    _ => 1
-                };
-                pipeline.msaaSampleCount = msaaValue;
+                float volume = audioManager.GetVolume(category);
+                GetElement<Slider>(name + "Slider").SetValueWithoutNotify(volume);
+                SetVolumeLabel(name, volume);
             }
         }
 
-        private int GetCurrentAAIndex()
+        private void SetVolumeLabel(string name, float volume)
         {
-            var pipeline = QualitySettings.renderPipeline as UniversalRenderPipelineAsset;
-            if (pipeline != null)
-            {
-                return pipeline.msaaSampleCount switch
-                {
-                    1 => 0,
-                    2 => 1,
-                    4 => 2,
-                    8 => 3,
-                    _ => 0
-                };
-            }
-            return 0;
+            GetElement<Label>(name + "Label").text = $"{Mathf.RoundToInt(volume * 100)}%";
         }
         #endregion
 
-        #region Audio Callbacks
-        private void OnVolumeChanged(ChangeEvent<float> evt, AudioCategory category, Label label)
+        #region Actions
+        private void ShowTab(int index)
         {
-            if (audioManager != null)
+            currentTab = index;
+            for (int i = 0; i < Tabs.Length; i++)
             {
-                audioManager.SetVolume(category, evt.newValue, true);
-                UpdateVolumeLabel(label, evt.newValue);
+                bool active = i == index;
+                GetElement<Button>(Tabs[i].tab).EnableInClassList(TAB_ACTIVE_CLASS, active);
+                GetElement<VisualElement>(Tabs[i].section).style.display = active ? DisplayStyle.Flex : DisplayStyle.None;
             }
+            GetElement<Label>("SectionTitle").text = Tabs[index].title;
         }
 
-        private void UpdateVolumeLabel(Label label, float volume)
+        private void SetDisplayMode(int index)
         {
-            label.text = $"{Mathf.RoundToInt(volume * 100)}%";
-        }
-        #endregion
-
-        #region Button Callbacks
-        private void OnCloseClick()
-        {
-            controller.Prev();
+            Screen.fullScreenMode = DisplayModes[index].mode;
+            RefreshDisplayMode(DisplayModes[index].mode);
         }
 
         private void OnApplyClick()
         {
-            ApplyResolution();
-            SaveSettings();
+            int index = resolutionDropdown.choices.IndexOf(resolutionDropdown.value);
+            int mode = displayModeDropdown.choices.IndexOf(displayModeDropdown.value);
+            if (index >= 0) Screen.SetResolution(resolutions[index].x, resolutions[index].y, DisplayModes[mode].mode);
+
+            PlayerPrefs.Save();
             notification.ShowNotification("Settings Applied", "Your settings have been saved successfully", 2f);
         }
 
-        private void ApplyResolution()
+        private void OnRestoreClick()
         {
-            if (currentResolutionIndex >= 0 && currentResolutionIndex < availableResolutions.Length)
+            switch (Tabs[currentTab].section)
             {
-                Resolution resolution = availableResolutions[currentResolutionIndex];
-                Screen.SetResolution(resolution.width, resolution.height, Screen.fullScreen);
+                case "VideoSection":
+                    GraphicsOptions.ResetToDefaults();
+                    break;
+                case "AudioSection":
+                    if (audioManager == null) return;
+                    foreach (var (category, _) in Volumes) audioManager.SetVolume(category, audioManager.defaultVolume, true);
+                    break;
+                case "ControlsSection":
+                    ControlsOptions.ResetToDefaults();
+                    break;
+                default:
+                    return;
             }
-        }
-        #endregion
 
-        #region Save/Load
-        private void SaveSettings()
-        {
             PlayerPrefs.Save();
+            RefreshAll();
+            notification.ShowNotification("Defaults Restored", "This section is back to its recommended values", 2f);
         }
 
-        private void LoadSettings()
+        private void OnRebindClick(InputAction action, int binding, string label)
         {
-            LoadGraphicsSettings();
-            LoadAudioSettings();
-        }
+            // La capa tapa la ventana para que la tecla o el clic elegido no active otro control.
+            VisualElement overlay = rebindOverlay;
+            GetElement<Label>("RebindLabel").text = $"PRESS A KEY FOR {label.ToUpperInvariant()}";
+            overlay.style.display = DisplayStyle.Flex;
+            overlay.Focus();
 
-        private void LoadGraphicsSettings()
-        {
-            if (PlayerPrefs.HasKey(PREFS_QUALITY))
+            ControlsOptions.StartRebind(action, binding, () =>
             {
-                int quality = PlayerPrefs.GetInt(PREFS_QUALITY);
-                QualitySettings.SetQualityLevel(quality);
-                qualityDropdown.index = quality;
-            }
-
-            if (PlayerPrefs.HasKey(PREFS_RESOLUTION))
-            {
-                currentResolutionIndex = PlayerPrefs.GetInt(PREFS_RESOLUTION);
-                resolutionDropdown.index = currentResolutionIndex;
-            }
-
-            if (PlayerPrefs.HasKey(PREFS_FULLSCREEN))
-            {
-                bool fullscreen = PlayerPrefs.GetInt(PREFS_FULLSCREEN) == 1;
-                fullscreenToggle.value = fullscreen;
-            }
-            else
-            {
-                fullscreenToggle.value = Screen.fullScreen;
-            }
-
-            if (displayModeDropdown != null && PlayerPrefs.HasKey(PREFS_DISPLAY_MODE))
-            {
-                int modeIndex = Mathf.Clamp(PlayerPrefs.GetInt(PREFS_DISPLAY_MODE), 0, DisplayModes.Length - 1);
-                displayModeDropdown.SetValueWithoutNotify(DisplayModes[modeIndex].name);
-                ApplyDisplayMode(modeIndex);
-            }
-
-            if (PlayerPrefs.HasKey(PREFS_VSYNC))
-            {
-                bool vsync = PlayerPrefs.GetInt(PREFS_VSYNC) == 1;
-                vsyncToggle.value = vsync;
-            }
-            else
-            {
-                vsyncToggle.value = QualitySettings.vSyncCount > 0;
-            }
-
-            if (PlayerPrefs.HasKey(PREFS_ANTIALIASING))
-            {
-                int aa = PlayerPrefs.GetInt(PREFS_ANTIALIASING);
-                antialiasingDropdown.index = aa;
-            }
-
-            if (PlayerPrefs.HasKey(PREFS_SHADOWS))
-            {
-                int shadows = PlayerPrefs.GetInt(PREFS_SHADOWS);
-                shadowsDropdown.index = shadows;
-            }
-        }
-
-        private void LoadAudioSettings()
-        {
-            if (audioManager == null) return;
-
-            masterVolumeSlider.value = audioManager.GetVolume(AudioCategory.Master);
-            musicVolumeSlider.value = audioManager.GetVolume(AudioCategory.Music);
-            effectVolumeSlider.value = audioManager.GetVolume(AudioCategory.Effect);
-            voiceVolumeSlider.value = audioManager.GetVolume(AudioCategory.Voice);
-            interfaceVolumeSlider.value = audioManager.GetVolume(AudioCategory.Interface);
+                overlay.style.display = DisplayStyle.None;
+                RefreshControls();
+            });
         }
         #endregion
     }
 }
-
