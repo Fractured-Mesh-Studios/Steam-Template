@@ -1,0 +1,94 @@
+/* Estructura del Modal */
+.modal-backdrop {
+    flex-grow: 1;
+    background-color: rgba(0, 0, 0, 0.85);
+    align-items: center;
+    justify-content: center;
+}
+
+.modal-window {
+    width: 500px;
+    background-color: var(--color-bg-main);
+    border-width: 1px;
+    border-color: var(--border-subtle);
+    padding: 30px;
+}
+
+.modal-header {
+    margin-bottom: 25px;
+}
+
+.modal-title {
+    color: var(--color-text-main);
+    font-size: 20px;
+    -unity-font-style: bold;
+    letter-spacing: 3px;
+}
+
+.header-line {
+    height: 2px;
+    width: 40px;
+    background-color: var(--color-accent);
+    margin-top: 8px;
+}
+
+.modal-body {
+    margin-bottom: 30px;
+}
+
+/* Filas del Formulario */
+.form-row {
+    margin-bottom: 15px;
+}
+
+.form-row-double {
+    flex-direction: row;
+    justify-content: space-between;
+    margin-bottom: 15px;
+}
+
+.form-row-double > * {
+    flex-grow: 1;
+    margin-right: 5px;
+}
+
+/* Personalización de Inputs (Refinado) */
+.input-flat, .enum-flat, .integer-flat {
+    color: var(--color-text-dim);
+    font-size: 11px;
+    -unity-font-style: bold;
+}
+
+/* Estilo para las cajas de entrada de Unity */
+.input-flat #unity-text-input, 
+.enum-flat .unity-enum-field__input, 
+.integer-flat .unity-integer-field__input {
+    background-color: var(--color-bg-panel);
+    border-color: var(--border-strong);
+    border-width: 0;
+    border-bottom-width: 2px; /* Solo línea inferior para un look más limpio */
+    padding: 8px;
+    color: var(--color-text-main);
+    margin-top: 5px;
+    border-radius: 0;
+}
+
+/* Efecto Focus: Cuando el usuario hace clic para escribir */
+.input-flat #unity-text-input:focus,
+.enum-flat .unity-enum-field__input:focus,
+.integer-flat .unity-integer-field__input:focus {
+    border-bottom-color: var(--color-accent);
+    background-color: var(--color-bg-header);
+}
+
+/* Footer */
+.modal-footer {
+    flex-direction: row;
+    justify-content: flex-end;
+}
+
+/* Re-utilización de tus botones con un pequeño ajuste de margen */
+.modal-footer .btn-flat {
+    margin-left: 10px;
+    margin-right: 0;
+}

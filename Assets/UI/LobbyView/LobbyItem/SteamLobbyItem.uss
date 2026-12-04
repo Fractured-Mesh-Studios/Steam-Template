@@ -1,0 +1,70 @@
+/* Contenedor del Item */
+.item-container {
+    flex-direction: row;
+    align-items: center;
+    height: 60px;
+    background-color: var(--color-bg-panel);
+    margin-bottom: 4px;
+    padding: 0 15px;
+    border-left-width: 2px;
+    border-left-color: transparent;
+    transition-duration: 0.1s;
+}
+
+/* Efecto al pasar el mouse por encima de la fila */
+.item-container:hover {
+    background-color: rgba(255, 255, 255, 0.08);
+    border-left-color: var(--color-accent);
+}
+
+.item-content {
+    flex-direction: row;
+    align-items: center;
+}
+
+.item-icon {
+    width: 36px;
+    height: 36px;
+    background-color: rgba(255, 255, 255, 0.1);
+    border-radius: 2px;
+    flex-shrink: 0;
+}
+
+.text-group {
+    margin-left: 12px;
+}
+
+.item-title {
+    font-size: 14px;
+    -unity-font-style: bold;
+    color: var(--color-text-main);
+}
+
+.item-subtitle {
+    font-size: 10px;
+    color: var(--color-accent);
+    -unity-font-style: bold;
+    opacity: 0.7;
+}
+
+.item-map-text {
+    color: var(--color-text-dim);
+    font-size: 12px;
+}
+
+.item-stat-text {
+    color: var(--color-text-main);
+    font-size: 13px;
+    -unity-font-style: bold;
+}
+
+.item-ping-text {
+    color: var(--color-accent);
+    font-size: 11px;
+    margin-bottom: 2px;
+}
+
+.item-actions {
+    align-items: center;
+    justify-content: center;
+}

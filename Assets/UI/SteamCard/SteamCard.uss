@@ -1,0 +1,104 @@
+/* SteamCard.uss */
+
+.steam-card {
+    flex-direction: row;
+    align-items: center;
+    background-color: var(--color-bg-panel);
+    padding: 12px 18px;
+    border-right-width: 3px;
+    border-right-color: var(--color-accent);
+    border-width: 1px;
+    border-color: var(--border-subtle);
+}
+
+/* Info Central */
+.steam-info {
+    align-items: flex-end;
+    margin-right: 15px;
+    min-width: 120px;
+}
+
+.steam-name-text {
+    color: var(--color-text-main);
+    font-size: 16px;
+    -unity-font-style: bold;
+}
+
+.steam-status-group {
+    flex-direction: row;
+    align-items: center;
+}
+
+.status-indicator {
+    width: 6px;
+    height: 6px;
+    background-color: var(--color-accent);
+    border-radius: 3px;
+    margin-right: 6px;
+}
+
+.steam-friends-text {
+    color: var(--color-text-dim);
+    font-size: 10px;
+    -unity-font-style: bold;
+}
+
+/* Badge de Nivel */
+.steam-badge-container {
+    align-items: center;
+    justify-content: center;
+    margin-right: 15px;
+    padding-right: 15px;
+    border-right-width: 1px;
+    border-right-color: var(--border-subtle);
+}
+
+.lvl-label {
+    font-size: 8px;
+    color: var(--color-text-dim);
+    -unity-font-style: bold;
+}
+
+.lvl-number {
+    font-size: 18px;
+    color: var(--color-accent);
+    -unity-font-style: bold;
+}
+
+
+
+/* Barra de XP */
+.xp-bar-container {
+    width: 100%;
+    height: 3px;
+    background-color: rgba(255, 255, 255, 0.1);
+    margin: 4px 0;
+    overflow: hidden;
+}
+
+.xp-bar-fill {
+    height: 100%;
+    background-color: var(--color-accent);
+}
+
+/* Avatar con Notificación */
+.steam-avatar-frame {
+    width: 48px;
+    height: 48px;
+    background-color: rgba(255, 255, 255, 0.05);
+    border-width: 1px;
+    border-color: var(--border-strong);
+    position: relative;
+}
+
+.notification-dot {
+    position: absolute;
+    top: -4px;
+    right: -4px;
+    width: 12px;
+    height: 12px;
+    background-color: rgb(255, 50, 50);
+    border-radius: 6px;
+    border-width: 2px;
+    border-color: var(--color-bg-main);
+}

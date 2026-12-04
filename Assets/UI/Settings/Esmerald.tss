@@ -1,0 +1,29 @@
+@import url("unity-theme://default");
+@import url("Base.tss");
+
+
+/* GlobalTheme.uss */
+:root {
+    /* Colores de Fondo */
+    --color-bg-main: rgb(15, 15, 15);
+    --color-bg-panel: rgba(255, 255, 255, 0.02);
+    --color-bg-header: rgba(255, 255, 255, 0.05);
+    --color-bg-base: rgba(210,210,210, 0.8);
+
+    /* Colores de Acento (Cambiá estos para cambiar el look del juego) */
+    --color-accent: rgb(0, 255, 157);
+    --color-accent-hover: rgb(200, 255, 230);
+
+    /* Colores de Texto */
+    --color-text-main: rgb(255, 255, 255);
+    --color-text-dim: rgb(120, 120, 120);
+    --color-text-dark: rgb(10, 10, 10);
+
+    /* Bordes y Líneas */
+    --border-subtle: rgba(255, 255, 255, 0.1);
+    --border-strong: rgba(255, 255, 255, 0.2);
+
+    --unity-cursor-color: rgb(0, 255, 157); 
+    --unity-selection-color: rgba(0, 255, 157, 0.3);
+}
+

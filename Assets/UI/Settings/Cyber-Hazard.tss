@@ -1,0 +1,27 @@
+@import url("unity-theme://default");
+@import url("Base.tss");
+
+
+/* GlobalTheme.uss - Cyber Hazard */
+:root {
+    /* Colores de Fondo - Un poco más cálidos para que el amarillo no 'flote' */
+    --color-bg-main: rgb(12, 12, 10);
+    --color-bg-panel: rgba(255, 204, 0, 0.02);
+    --color-bg-header: rgba(255, 204, 0, 0.06);
+
+    /* Colores de Acento - Amarillo Oro/Aviso */
+    --color-accent: rgb(255, 204, 0); 
+    --color-accent-hover: rgb(255, 230, 100);
+
+    /* Colores de Texto */
+    --color-text-main: rgb(255, 255, 255);
+    --color-text-dim: rgb(140, 140, 130);
+    --color-text-dark: rgb(20, 18, 0);
+
+    /* Bordes y Líneas */
+    --border-subtle: rgba(255, 204, 0, 0.1);
+    --border-strong: rgba(255, 204, 0, 0.3);
+
+    --unity-cursor-color: #F9E012;
+    --unity-selection-color: rgba(249, 224, 18, 0.3);
+}

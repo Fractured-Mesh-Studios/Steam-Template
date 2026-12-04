@@ -1,0 +1,103 @@
+.unity-base-dropdown__container-outer
+{
+    background-color: var(--color-bg-main);
+    border-width: 2px;
+    border-color: var(--color-accent);
+    border-radius: 0;
+
+    margin-top: 4px;
+}
+
+.unity-base-dropdown__container-inner {
+
+    background-color: var(--color-bg-main);
+    border-width: 2px;
+    
+    border-radius: 0;
+    margin-top: 0px;
+    margin-bottom: 0px;
+
+    opacity: 1;
+    scale: 1;
+    transition-property: opacity, scale;
+    transition-duration: 0.2s;
+    padding: 0px;
+}
+
+.unity-base-dropdown__item {
+    padding: 8px 12px;
+    flex-shrink: 0;
+    flex-grow: 0;
+    color: var(--color-text-main);
+    background-color: transparent;
+}
+
+.unity-base-dropdown__item:hover {
+    background-color: rgba(255, 204, 0, 0.15) !important;
+    color: var(--color-accent) !important;
+    translate: 5px 0;
+}
+
+.unity-base-dropdown__label--selected {
+    color: var(--color-accent);
+    -unity-font-style: bold;
+}
+
+.unity-base-dropdown__checkmark
+{
+    background-image: none;
+    background-color: var(--color-bg-main);
+    border-color: var(--color-accent);
+    border-width: 2px;
+}
+
+/*
+.unity-base-dropdown__item-content
+{
+
+}
+*/
+/* Scrollbars del popup de dropdown (estilo de Scroll.uss) */
+.unity-base-dropdown .unity-scroller--horizontal {
+    display: none;
+}
+
+.unity-base-dropdown .unity-scroller--vertical {
+    width: 12px;
+    background-color: var(--color-bg-main);
+}
+
+.unity-base-dropdown .unity-scroller .unity-base-slider__tracker {
+    background-color: var(--color-bg-main);
+    border-width: 1px;
+    border-color: var(--border-strong);
+    border-radius: 0;
+}
+
+.unity-base-dropdown .unity-scroller .unity-base-slider__dragger {
+    border-width: 1px;
+    border-color: var(--color-accent);
+    border-radius: 0;
+    background-color: var(--color-accent);
+}
+
+.unity-base-dropdown .unity-scroller .unity-base-slider__dragger:hover {
+    background-color: var(--color-accent-hover);
+}
+
+.unity-base-dropdown .unity-scroller .unity-base-slider__dragger-border {
+    background-color: rgba(0, 0, 0, 0);
+    border-width: 0;
+}
+
+.unity-base-dropdown .unity-scroller .unity-repeat-button {
+    border-width: 1px;
+    border-color: var(--color-accent);
+    border-radius: 0;
+    background-color: var(--color-bg-main);
+    -unity-background-image-tint-color: var(--color-accent);
+}
+
+.unity-base-dropdown .unity-scroller .unity-repeat-button:hover {
+    background-color: var(--color-bg-header);
+}

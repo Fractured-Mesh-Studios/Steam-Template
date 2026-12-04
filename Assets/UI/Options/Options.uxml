@@ -1,0 +1,129 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" noNamespaceSchemaLocation="../../../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI/Code/Options/Options.uss?fileID=7433441132597879392&amp;guid=151661ae864e37d459d22af087af0b93&amp;type=3#Options"/>
+    <Style src="project://database/Assets/UI - Framework/Code/Runtime/Base/Base.uss?fileID=7433441132597879392&amp;guid=35e4a8c183d2369428f9e7564f082501&amp;type=3#Base"/>
+    <Style src="project://database/Assets/UI - Framework/Code/Runtime/Components/Dropdown/Dropdown.uss?fileID=7433441132597879392&amp;guid=77431db7e80a84948a8d535834fe8c9e&amp;type=3#Dropdown"/>
+    <Style src="project://database/Assets/UI - Framework/Code/Runtime/Components/Toggle/ToggleBase.uss?fileID=7433441132597879392&amp;guid=15f0b6592902ca148880e88d5370c531&amp;type=3#ToggleBase"/>
+    <Style src="project://database/Assets/UI - Framework/Code/Runtime/Components/Toggle/ToggleRect.uss?fileID=7433441132597879392&amp;guid=5f9b086f4d01c674f9f593fe6c74e7df&amp;type=3#ToggleRect"/>
+    <Style src="project://database/Assets/UI - Framework/Code/Runtime/Components/InputField/Slider.uss?fileID=7433441132597879392&amp;guid=5f5cd6625cc743147a8fb3a30d4d30a0&amp;type=3#Slider"/>
+    <ui:VisualElement class="screen-root">
+        <ui:VisualElement class="options-container">
+            <ui:VisualElement class="options-sidebar">
+                <ui:Label text="SETTINGS" class="sidebar-title"/>
+                <ui:VisualElement class="tab-buttons-group">
+                    <ui:Button text="VIDEO" name="TabVideo" class="tab-btn tab-btn-active"/>
+                    <ui:Button text="AUDIO" name="TabAudio" class="tab-btn"/>
+                    <ui:Button text="CONTROLS" name="TabControls" class="tab-btn"/>
+                    <ui:Button text="NETWORK" name="TabNetwork" class="tab-btn"/>
+                </ui:VisualElement>
+                <ui:Button text="BACK" name="Close" class="btn-flat btn-outline btn-back"/>
+            </ui:VisualElement>
+            <ui:VisualElement class="options-main-content">
+                <ui:Label text="VIDEO SETTINGS" name="SectionTitle" class="section-header-title"/>
+                <ui:VisualElement class="divider-horizontal"/>
+                <ui:ScrollView class="options-scroll">
+                    <ui:VisualElement name="VideoSection">
+                    <ui:VisualElement class="option-row">
+                        <ui:VisualElement class="option-info">
+                            <ui:Label text="DISPLAY MODE" class="option-name"/>
+                            <ui:Label text="Set the window mode for the application." class="option-desc"/>
+                        </ui:VisualElement>
+                        <ui:DropdownField name="DisplayModeDropdown" class="option-field modern-dropdown"/>
+                    </ui:VisualElement>
+                    <ui:VisualElement class="option-row">
+                        <ui:VisualElement class="option-info">
+                            <ui:Label text="QUALITY" class="option-name"/>
+                            <ui:Label text="Overall graphics quality level." class="option-desc"/>
+                        </ui:VisualElement>
+                        <ui:DropdownField name="QualityDropdown" class="option-field modern-dropdown"/>
+                    </ui:VisualElement>
+                    <ui:VisualElement class="option-row">
+                        <ui:VisualElement class="option-info">
+                            <ui:Label text="RESOLUTION" class="option-name"/>
+                            <ui:Label text="Screen resolution." class="option-desc"/>
+                        </ui:VisualElement>
+                        <ui:DropdownField name="ResolutionDropdown" class="option-field modern-dropdown"/>
+                    </ui:VisualElement>
+                    <ui:VisualElement class="option-row">
+                        <ui:VisualElement class="option-info">
+                            <ui:Label text="FULLSCREEN" class="option-name"/>
+                            <ui:Label text="Run the game in fullscreen." class="option-desc"/>
+                        </ui:VisualElement>
+                        <ui:Toggle name="FullscreenToggle" class="option-field modern-toggle-rect"/>
+                    </ui:VisualElement>
+                    <ui:VisualElement class="option-row">
+                        <ui:VisualElement class="option-info">
+                            <ui:Label text="VSYNC" class="option-name"/>
+                            <ui:Label text="Synchronize frame rate with the monitor." class="option-desc"/>
+                        </ui:VisualElement>
+                        <ui:Toggle name="VsyncToggle" class="option-field modern-toggle-rect"/>
+                    </ui:VisualElement>
+                    <ui:VisualElement class="option-row">
+                        <ui:VisualElement class="option-info">
+                            <ui:Label text="ANTI-ALIASING" class="option-name"/>
+                            <ui:Label text="MSAA sample count." class="option-desc"/>
+                        </ui:VisualElement>
+                        <ui:DropdownField name="AntialiasingDropdown" class="option-field modern-dropdown"/>
+                    </ui:VisualElement>
+                    <ui:VisualElement class="option-row">
+                        <ui:VisualElement class="option-info">
+                            <ui:Label text="SHADOWS" class="option-name"/>
+                            <ui:Label text="Shadow quality." class="option-desc"/>
+                        </ui:VisualElement>
+                        <ui:DropdownField name="ShadowsDropdown" class="option-field modern-dropdown"/>
+                    </ui:VisualElement>
+                    <ui:VisualElement class="option-row">
+                        <ui:VisualElement class="option-info">
+                            <ui:Label text="THEME" class="option-name"/>
+                            <ui:Label text="Interface color theme." class="option-desc"/>
+                        </ui:VisualElement>
+                        <ui:DropdownField name="ThemeDropdown" class="option-field modern-dropdown"/>
+                    </ui:VisualElement>
+                    </ui:VisualElement>
+                    <ui:VisualElement name="AudioSection" style="display: none;">
+                    <ui:VisualElement class="option-row">
+                        <ui:VisualElement class="option-info">
+                            <ui:Label text="MASTER VOLUME" class="option-name"/>
+                            <ui:Label text="Global volume of the game." name="MasterVolumeLabel" class="option-desc"/>
+                        </ui:VisualElement>
+                        <ui:Slider low-value="0" high-value="1" name="MasterVolumeSlider" class="option-field"/>
+                    </ui:VisualElement>
+                    <ui:VisualElement class="option-row">
+                        <ui:VisualElement class="option-info">
+                            <ui:Label text="MUSIC VOLUME" class="option-name"/>
+                            <ui:Label text="Music volume." name="MusicVolumeLabel" class="option-desc"/>
+                        </ui:VisualElement>
+                        <ui:Slider low-value="0" high-value="1" name="MusicVolumeSlider" class="option-field"/>
+                    </ui:VisualElement>
+                    <ui:VisualElement class="option-row">
+                        <ui:VisualElement class="option-info">
+                            <ui:Label text="EFFECTS VOLUME" class="option-name"/>
+                            <ui:Label text="Sound effects volume." name="EffectVolumeLabel" class="option-desc"/>
+                        </ui:VisualElement>
+                        <ui:Slider low-value="0" high-value="1" name="EffectVolumeSlider" class="option-field"/>
+                    </ui:VisualElement>
+                    <ui:VisualElement class="option-row">
+                        <ui:VisualElement class="option-info">
+                            <ui:Label text="VOICE VOLUME" class="option-name"/>
+                            <ui:Label text="Voice chat volume." name="VoiceVolumeLabel" class="option-desc"/>
+                        </ui:VisualElement>
+                        <ui:Slider low-value="0" high-value="1" name="VoiceVolumeSlider" class="option-field"/>
+                    </ui:VisualElement>
+                    <ui:VisualElement class="option-row">
+                        <ui:VisualElement class="option-info">
+                            <ui:Label text="INTERFACE VOLUME" class="option-name"/>
+                            <ui:Label text="UI sounds volume." name="InterfaceVolumeLabel" class="option-desc"/>
+                        </ui:VisualElement>
+                        <ui:Slider low-value="0" high-value="1" name="InterfaceVolumeSlider" class="option-field"/>
+                    </ui:VisualElement>
+                    </ui:VisualElement>
+                    <ui:VisualElement name="ControlsSection" style="display: none;"/>
+                    <ui:VisualElement name="NetworkSection" style="display: none;"/>
+                </ui:ScrollView>
+                <ui:VisualElement class="options-action-footer">
+                    <ui:Button text="RESTORE DEFAULTS" class="btn-flat btn-outline"/>
+                    <ui:Button text="APPLY CHANGES" name="ApplyButton" class="btn-flat btn-accent" style="padding-left: 15px;"/>
+                </ui:VisualElement>
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

@@ -1,0 +1,22 @@
+@import url("unity-theme://default");
+@import url("Base.tss");
+
+
+:root {
+    --color-bg-main: rgb(12, 5, 5);
+    --color-bg-panel: rgba(255, 45, 45, 0.03);
+    --color-bg-header: rgba(255, 45, 45, 0.07);
+
+    --color-accent: rgb(255, 45, 45); /* Rojo Sangre */
+    --color-accent-hover: rgb(255, 120, 120);
+
+    --color-text-main: rgb(255, 240, 240);
+    --color-text-dim: rgb(140, 100, 100);
+    --color-text-dark: rgb(30, 0, 0);
+
+    --border-subtle: rgba(255, 45, 45, 0.15);
+    --border-strong: rgba(255, 45, 45, 0.35);
+
+    --unity-cursor-color: rgb(255, 45, 45);
+    --unity-selection-color: rgba(255, 45, 45, 0.3);
+}

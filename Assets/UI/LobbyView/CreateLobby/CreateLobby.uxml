@@ -1,0 +1,29 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" noNamespaceSchemaLocation="../../../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/Steam/UI/Base/Base.uss?fileID=7433441132597879392&amp;guid=35e4a8c183d2369428f9e7564f082501&amp;type=3#Base" />
+    <Style src="project://database/Assets/Steam/UI/Lobby/CreateLobby/CreateLobby.uss?fileID=7433441132597879392&amp;guid=6e41bad2767bf914f824aa840cd5418f&amp;type=3#CreateLobby" />
+    <Style src="project://database/Assets/Steam/UI/Base/BaseModal.uss?fileID=7433441132597879392&amp;guid=5471c09e6e4fb604695ef33eca5c0f09&amp;type=3#BaseModal" />
+    <ui:VisualElement name="Modal" class="modal-backdrop">
+        <ui:VisualElement class="modal-window">
+            <ui:VisualElement class="modal-header">
+                <ui:Label text="CREATE NEW LOBBY" class="modal-title" />
+                <ui:VisualElement class="header-line" />
+            </ui:VisualElement>
+            <ui:VisualElement class="modal-body">
+                <ui:VisualElement class="form-row">
+                    <ui:TextField label="LOBBY NAME" placeholder-text="Alpha Squad HQ" name="LobbyName" class="input-flat" />
+                </ui:VisualElement>
+                <ui:VisualElement class="form-row">
+                    <ui:TextField label="PASSWORD" placeholder-text="Optional" name="LobbyPass" password="true" class="input-flat" />
+                </ui:VisualElement>
+                <ui:VisualElement class="form-row-double">
+                    <ui:EnumField label="LOBBY TYPE" name="LobbyType" class="enum-flat" />
+                    <ui:IntegerField label="MAX PLAYERS" value="8" name="MaxPlayers" class="integer-flat" />
+                </ui:VisualElement>
+            </ui:VisualElement>
+            <ui:VisualElement name="Buttons" class="modal-footer">
+                <ui:Button text="CANCEL" name="CancelBtn" class="btn-flat btn-outline" />
+                <ui:Button text="INITIALIZE LOBBY" name="CreateBtn" class="btn-flat btn-accent" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

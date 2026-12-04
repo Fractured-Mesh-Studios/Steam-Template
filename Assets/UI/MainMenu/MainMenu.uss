@@ -1,0 +1,92 @@
+.main-menu-root {
+    flex-grow: 1;
+    justify-content: space-between;
+    align-items: center;
+    padding: 50px;
+}
+
+.menu-header-group {
+    align-items: center;
+    margin-bottom: 50px;
+    flex-shrink: 0;
+}
+
+.game-title-text {
+    font-size: 60px;
+    -unity-font-style: bold;
+    color: var(--color-text-main);
+    letter-spacing: 10px;
+    margin-bottom: 5px;
+}
+
+.game-version-text {
+    font-size: 14px;
+    color: var(--color-text-dim);
+    letter-spacing: 2px;
+}
+
+.menu-button-group {
+    flex-direction: column;
+    align-items: stretch;
+    width: 300px;
+    flex-grow: 1;
+    justify-content: center;
+    margin-bottom: 50px;
+}
+
+.menu-btn {
+    height: 50px;
+    margin-bottom: 10px;
+    font-size: 16px;
+    -unity-font-style: bold;
+    background-color: rgb(35, 35, 35);
+    color: var(--color-text-main);
+    border-width: 0;
+    border-radius: 0;
+    -unity-text-align: middle-center;
+}
+
+.menu-btn:hover {
+    background-color: rgb(50, 50, 50);
+    border-left-width: 4px;
+    border-left-color: var(--color-accent);
+    padding-left: 16px;
+}
+
+.menu-btn.btn-accent {
+    background-color: var(--color-accent);
+    color: var(--color-text-dark);
+}
+
+.menu-btn.btn-accent:hover {
+    background-color: var(--color-accent-hover);
+    border-left-color: var(--color-accent);
+}
+
+.menu-btn.btn-outline {
+    background-color: rgba(0, 0, 0, 0);
+    border-width: 1px;
+    border-color: var(--border-strong);
+    color: var(--color-text-dim);
+}
+
+.menu-btn.btn-outline:hover {
+    border-left-color: var(--color-text-dim);
+}
+
+.menu-footer-group {
+    align-items: center;
+    flex-shrink: 0;
+}
+
+.copyright-text {
+    font-size: 10px;
+    color: var(--color-text-dim);
+    margin-bottom: 5px;
+}
+
+.divider-line {
+    width: 150px;
+    height: 1px;
+    background-color: var(--border-subtle);
+}

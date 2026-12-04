@@ -1,0 +1,21 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" noNamespaceSchemaLocation="../../../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/Steam/UI/Lobby/LobbyItem/SteamLobbyItem.uss?fileID=7433441132597879392&amp;guid=eff6c2779c649bd4c943beaf9f4bde3f&amp;type=3#SteamLobbyItem"/>
+    <Style src="project://database/Assets/Steam/UI/Base/Base.uss?fileID=7433441132597879392&amp;guid=35e4a8c183d2369428f9e7564f082501&amp;type=3#Base"/>
+    <ui:VisualElement name="LobbyItem" class="item-container" style="justify-content: space-between; align-items: stretch; align-self: auto; align-content: auto;">
+        <ui:VisualElement name="MainInfo" class="col-wide item-content">
+            <ui:Image name="Icon" source="project://database/Assets/Mirror/Examples/TopDownShooter/Textures/Player.png?fileID=2800000&amp;guid=1b7f974b645a6411a8b794e135abc4f6&amp;type=3#Player" class="item-icon"/>
+            <ui:VisualElement class="text-group">
+                <ui:Label text="[AR] Official Server #1" name="Name" class="item-title"/>
+                <ui:Label text="DEATHMATCH" name="GameMode" class="item-subtitle"/>
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:VisualElement class="col-medium" style="align-self: center;">
+            <ui:Label text="Dust_2" name="MapName" class="item-map-text"/>
+        </ui:VisualElement>
+        <ui:VisualElement class="col-small" style="align-self: center;">
+            <ui:Label text="12 / 16" name="Players" class="item-stat-text"/>
+        </ui:VisualElement>
+        <ui:Label text="45ms" name="Ping" class="item-ping-text" style="align-self: center;"/>
+        <ui:Button text="JOIN" name="Join" class="btn-flat btn-accent" style="align-self: center; -unity-text-align: middle-center;"/>
+    </ui:VisualElement>
+</ui:UXML>
