@@ -1,0 +1,131 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: Messages_en
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.StringTable
+  m_LocaleId:
+    m_Code: en
+  m_SharedData: {fileID: 11400000, guid: 8f76141ed9a6b5340976b2cae7795ca2, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 340635648
+    m_Localized: CONFIRM
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607168
+    m_Localized: CANCEL
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607169
+    m_Localized: Connecting
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607170
+    m_Localized: Joining {0}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607171
+    m_Localized: Disconnected
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607172
+    m_Localized: The host closed the room or the connection was lost
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607173
+    m_Localized: Could not connect to the host
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607174
+    m_Localized: Could not create the room
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607175
+    m_Localized: Could not join
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607176
+    m_Localized: The room is full
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607177
+    m_Localized: The room no longer exists
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607178
+    m_Localized: The room is not accepting players
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607179
+    m_Localized: The room is not ready yet, try again
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607180
+    m_Localized: Steam is not running
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607181
+    m_Localized: Open Steam and restart the game
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607182
+    m_Localized: No matches found
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607183
+    m_Localized: Try again later or create your own room
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607184
+    m_Localized: Different game version (host {0}, you {1})
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607185
+    m_Localized: The match has already started
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607186
+    m_Localized: You were kicked from this room
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607187
+    m_Localized: You are not in the Steam lobby of this room
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607188
+    m_Localized: Wrong password
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607189
+    m_Localized: Generic failure.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607190
+    m_Localized: No network connection.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607191
+    m_Localized: Operation timed out.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607192
+    m_Localized: Access is denied.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607193
+    m_Localized: Quota or limit exceeded.
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

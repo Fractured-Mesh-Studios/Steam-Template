@@ -7,7 +7,7 @@
     --color-bg-panel: rgba(255, 174, 0, 0.004);
     --color-bg-header: rgba(255, 174, 0, 0.01);
 
-    --color-accent: rgb(255, 174, 0); /* Naranja Ámbar */
+    --color-accent: rgb(255, 174, 0); /* Amber orange */
     --color-accent-hover: rgb(255, 210, 115);
 
     --color-text-main: rgb(255, 255, 255);

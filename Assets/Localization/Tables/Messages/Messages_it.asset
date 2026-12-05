@@ -1,0 +1,131 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: Messages_it
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.StringTable
+  m_LocaleId:
+    m_Code: it
+  m_SharedData: {fileID: 11400000, guid: 8f76141ed9a6b5340976b2cae7795ca2, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 340635648
+    m_Localized: CONFERMA
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607168
+    m_Localized: ANNULLA
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607169
+    m_Localized: CONNESSIONE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607170
+    m_Localized: Accesso a {0}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607171
+    m_Localized: DISCONNESSO
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607172
+    m_Localized: "L'host ha chiuso la stanza o la connessione \xE8 stata persa"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607173
+    m_Localized: Impossibile connettersi all'host
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607174
+    m_Localized: IMPOSSIBILE CREARE LA STANZA
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607175
+    m_Localized: IMPOSSIBILE ENTRARE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607176
+    m_Localized: "La stanza \xE8 piena"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607177
+    m_Localized: "La stanza non esiste pi\xF9"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607178
+    m_Localized: La stanza non accetta giocatori
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607179
+    m_Localized: "La stanza non \xE8 ancora pronta, riprova"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607180
+    m_Localized: "STEAM NON \xC8 IN ESECUZIONE"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607181
+    m_Localized: Apri Steam e riavvia il gioco
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607182
+    m_Localized: NESSUNA PARTITA TROVATA
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607183
+    m_Localized: "Riprova pi\xF9 tardi o crea la tua stanza"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607184
+    m_Localized: Versione del gioco diversa (host {0}, tu {1})
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607185
+    m_Localized: "La partita \xE8 gi\xE0 iniziata"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607186
+    m_Localized: Sei stato espulso da questa stanza
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607187
+    m_Localized: Non sei nella lobby Steam di questa stanza
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607188
+    m_Localized: Password errata
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607189
+    m_Localized: Steam ha restituito un errore.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607190
+    m_Localized: Nessuna connessione di rete.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607191
+    m_Localized: Tempo di attesa scaduto.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607192
+    m_Localized: Accesso negato.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607193
+    m_Localized: Limite superato.
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

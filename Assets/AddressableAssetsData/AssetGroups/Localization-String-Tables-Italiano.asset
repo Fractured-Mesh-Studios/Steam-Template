@@ -1,0 +1,66 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: Localization-String-Tables-Italiano
+  m_EditorClassIdentifier: Unity.Addressables.Editor::UnityEditor.AddressableAssets.Settings.AddressableAssetGroup
+  m_GroupName: Localization-String-Tables-Italiano
+  m_GUID: ff81d8e3b5f0cc146b06f9dbd132accf
+  m_SerializeEntries:
+  - m_GUID: 00a1fc751fdc0cd4ba04d8342141f78b
+    m_Address: Messages_it
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-it
+    - Preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 0d12eca427a3e4b4fa04972088dde404
+    m_Address: Lobby_it
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-it
+    - Preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 476052f54f866ce4ca661a062cdedae4
+    m_Address: Loading_it
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-it
+    - Preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6c59a478dec6df44cbaf8f1d81f2f9e8
+    m_Address: Room_it
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-it
+    - Preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ac2520c3dc1c09a48b08d2389c3280ac
+    m_Address: Options_it
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-it
+    - Preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c3d0b6ed047a0b748a20c4ed881b1cbc
+    m_Address: MainMenu_it
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-it
+    - Preload
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 1
+  m_Settings: {fileID: 11400000, guid: af968b7fed429a74082c7408dcf66a47, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: 2a9387460f525ee4ba7155ec45ee6bda, type: 2}
+    - {fileID: 11400000, guid: ee68ca549b8ff4b4d9088b355ebbc5ac, type: 2}
+    - {fileID: 11400000, guid: 78a9b696425dc0d448f4977d72d82a62, type: 2}

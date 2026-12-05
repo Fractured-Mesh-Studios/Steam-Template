@@ -6,8 +6,8 @@ using UnityEngine.InputSystem;
 namespace UI
 {
     /// <summary>
-    /// Aplica y guarda las opciones de control sobre el asset GameControls. Todo lo que lea ese asset
-    /// recibe las teclas reasignadas y la sensibilidad sin código adicional.
+    /// Applies and saves the control options on the GameControls asset. Anything that reads that asset
+    /// gets the rebound keys and the sensitivity without extra code.
     /// </summary>
     public static class ControlsOptions
     {
@@ -69,7 +69,7 @@ namespace UI
             Initialize();
         }
 
-        /// <summary>Teclas que el jugador puede reasignar.</summary>
+        /// <summary>Keys that the player can rebind.</summary>
         public static IEnumerable<(InputAction action, int binding, string label)> GetBindings()
         {
             foreach (InputAction action in Map.actions)
@@ -124,7 +124,7 @@ namespace UI
             operation?.Cancel();
         }
 
-        // Si la tecla ya estaba en uso, la otra acción recibe la tecla que quedó libre.
+        // If the key was already in use, the other action gets the key that was freed.
         private static void SwapDuplicate(InputAction action, int binding, string previousPath)
         {
             string newPath = action.bindings[binding].effectivePath;

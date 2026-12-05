@@ -53,6 +53,7 @@ public class SteamManager : Singleton<SteamManager>
 	{
 		// Only one instance of SteamManager at a time!
 		base.Awake();
+		if (s_instance != this || LocalMode.Enabled) return;
 
         if (s_EverInitialized) {
 			// This is almost always an error.

@@ -1,0 +1,355 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: Options_en
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.StringTable
+  m_LocaleId:
+    m_Code: en
+  m_SharedData: {fileID: 11400000, guid: 9284b49cc35ddcb47bd2d378e6344df0, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 336441344
+    m_Localized: SETTINGS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 353218560
+    m_Localized: VIDEO
+    m_Metadata:
+      m_Items: []
+  - m_Id: 353218561
+    m_Localized: AUDIO
+    m_Metadata:
+      m_Items: []
+  - m_Id: 353218562
+    m_Localized: CONTROLS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 353218563
+    m_Localized: NETWORK
+    m_Metadata:
+      m_Items: []
+  - m_Id: 353218564
+    m_Localized: BACK
+    m_Metadata:
+      m_Items: []
+  - m_Id: 353218565
+    m_Localized: VIDEO SETTINGS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 353218566
+    m_Localized: AUDIO SETTINGS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 353218567
+    m_Localized: CONTROLS SETTINGS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 353218568
+    m_Localized: NETWORK SETTINGS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412864
+    m_Localized: LANGUAGE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412865
+    m_Localized: Language of the game texts.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412866
+    m_Localized: DISPLAY MODE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412867
+    m_Localized: Set the window mode for the application.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412868
+    m_Localized: QUALITY
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412869
+    m_Localized: Overall graphics quality level.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412870
+    m_Localized: RESOLUTION
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412871
+    m_Localized: Screen resolution.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412872
+    m_Localized: FULLSCREEN
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412873
+    m_Localized: Run the game in fullscreen.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412874
+    m_Localized: VSYNC
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412875
+    m_Localized: Synchronize frame rate with the monitor.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412876
+    m_Localized: FRAME RATE LIMIT
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412877
+    m_Localized: Maximum frames per second. Only used when VSync is off.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412878
+    m_Localized: RENDER SCALE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412879
+    m_Localized: ANTI-ALIASING
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412880
+    m_Localized: Edge smoothing method.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412881
+    m_Localized: SHADOWS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412882
+    m_Localized: Shadow quality.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412883
+    m_Localized: AMBIENT OCCLUSION
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412884
+    m_Localized: Soft contact shadows in corners and creases.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412885
+    m_Localized: TEXTURES
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412886
+    m_Localized: Texture resolution. Higher values use more video memory.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412887
+    m_Localized: THEME
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412888
+    m_Localized: Interface color theme.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412889
+    m_Localized: MASTER VOLUME
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412890
+    m_Localized: MUSIC VOLUME
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412891
+    m_Localized: EFFECTS VOLUME
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412892
+    m_Localized: VOICE VOLUME
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412893
+    m_Localized: INTERFACE VOLUME
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412894
+    m_Localized: MOUSE SENSITIVITY
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412895
+    m_Localized: INVERT Y AXIS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412896
+    m_Localized: Moving up looks down.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412897
+    m_Localized: MAXIMUM PING
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412898
+    m_Localized: Hides rooms that are too far away.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412899
+    m_Localized: CONNECTION INFO
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412900
+    m_Localized: Shows ping and packet loss in rooms and matches.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412901
+    m_Localized: STEAM REGION
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412902
+    m_Localized: Measuring...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412903
+    m_Localized: Unknown
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412904
+    m_Localized: Local
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412905
+    m_Localized: Steam is not running
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412906
+    m_Localized: RESTORE DEFAULTS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412907
+    m_Localized: APPLY CHANGES
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412908
+    m_Localized: PRESS A KEY FOR {0}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412909
+    m_Localized: Press Escape to cancel.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412910
+    m_Localized: Fullscreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412911
+    m_Localized: Borderless
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412912
+    m_Localized: Windowed
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412913
+    m_Localized: Unlimited
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412914
+    m_Localized: Off
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412915
+    m_Localized: Very Low
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412916
+    m_Localized: Low
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412917
+    m_Localized: Medium
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412918
+    m_Localized: High
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412919
+    m_Localized: Very High
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412920
+    m_Localized: Ultra
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412921
+    m_Localized: Custom
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412922
+    m_Localized: MOVE FORWARD
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412923
+    m_Localized: MOVE BACK
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412924
+    m_Localized: MOVE LEFT
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412925
+    m_Localized: MOVE RIGHT
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412926
+    m_Localized: JUMP
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412927
+    m_Localized: SPRINT
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412928
+    m_Localized: CROUCH
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412929
+    m_Localized: INTERACT
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412930
+    m_Localized: ATTACK
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412931
+    m_Localized: AIM
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412932
+    m_Localized: RELOAD
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412933
+    m_Localized: Settings Applied
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412934
+    m_Localized: Your settings have been saved successfully
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412935
+    m_Localized: Defaults Restored
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412936
+    m_Localized: This section is back to its recommended values
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

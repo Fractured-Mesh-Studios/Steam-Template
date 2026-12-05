@@ -11,7 +11,6 @@ GameObject:
   - component: {fileID: 3981877160337245289}
   - component: {fileID: 7302739328096104955}
   - component: {fileID: 1609751627324204540}
-  - component: {fileID: 2515368644854100347}
   - component: {fileID: 1202574375911124067}
   - component: {fileID: 4493014291687056206}
   m_Layer: 0
@@ -73,22 +72,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   lobbyItem: {fileID: 9197481963319205126, guid: 4a1071472aa1dc34f876e75b282a37e1, type: 3}
---- !u!114 &2515368644854100347
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2373002107083395427}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: dd644913196e2794084932d1a8dde582, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  OnLobbysUpdate:
-    m_PersistentCalls:
-      m_Calls: []
-  m_mode: Normal Match
 --- !u!114 &1202574375911124067
 MonoBehaviour:
   m_ObjectHideFlags: 0

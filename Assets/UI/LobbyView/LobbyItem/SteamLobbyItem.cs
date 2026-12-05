@@ -1,68 +1,31 @@
+using System;
 using UnityEngine;
 using UnityEngine.UIElements;
 
 namespace UI
 {
-    public abstract class BaseElement 
+    /// <summary>Row of the room list.</summary>
+    public static class SteamLobbyItem
     {
-        public abstract void SetVisualElements(VisualElement root);
-    }
-
-    public class SteamLobbyItem : BaseElement
-    {
-        // Referencias a los elementos del UI
-        private VisualElement _icon;
-        private Label _nameLabel;
-        private Label _gameModeLabel;
-        private Label _mapNameLabel;
-        private Label _playersLabel;
-        private Label _pingLabel;
-        private Button _joinButton;
-
-        // Constructor: Aquí "enlazamos" el C# con el UXML
-        public override void SetVisualElements(VisualElement root)
+        public static void Bind(VisualElement root, Lobby lobby, Action onJoin)
         {
-            _icon = root.Q<VisualElement>("Icon");
-            _nameLabel = root.Q<Label>("Name");
-            _gameModeLabel = root.Q<Label>("GameMode");
-            _mapNameLabel = root.Q<Label>("MapName");
-            _playersLabel = root.Q<Label>("Players");
-            _pingLabel = root.Q<Label>("Ping");
-            _joinButton = root.Q<Button>("Join");
+            root.Q<Label>("Name").text = lobby.locked ? L10n.Get("Lobby", "{0} [LOCKED]", lobby.name) : lobby.name;
+            root.Q<Label>("GameMode").text = L10n.Get("Lobby", lobby.mode);
+            root.Q<Label>("MapName").text = lobby.map;
+            root.Q<Label>("Players").text = lobby.maxPlayers > 0 ? $"{lobby.players}/{lobby.maxPlayers}" : "-";
+
+            var ping = root.Q<Label>("Ping");
+            ping.text = lobby.ping < 0 ? "-" : $"{lobby.ping}ms";
+            ping.style.color = GetPingColor(lobby.ping);
+
+            root.Q<Button>("Join").clicked += onJoin;
         }
 
-        // Método para actualizar todos los datos a la vez
-        public void UpdateData(string serverName, string mode, string map, int currentPlayers, int maxPlayers, int pingValue, Sprite mapIcon)
+        private static Color GetPingColor(int ping)
         {
-            // Textos básicos
-            _nameLabel.text = serverName;
-            _gameModeLabel.text = mode;
-            _mapNameLabel.text = $"Map: {map}";
-            _playersLabel.text = $"{currentPlayers} / {maxPlayers}";
-
-            // Actualizar Ping con color dinámico
-            _pingLabel.text = $"{pingValue}ms";
-            _pingLabel.style.color = GetPingColor(pingValue);
-
-            // Actualizar Icono (si usas Sprites)
-            if (mapIcon != null)
-            {
-                _icon.style.backgroundImage = new StyleBackground(mapIcon);
-            }
-
-            // Configurar el botón (puedes pasar un callback aquí)
-            _joinButton.clicked += () => {
-                Debug.Log($"Intentando unir al servidor: {serverName}");
-                // Lógica de Steam para unirse aquí
-            };
-        }
-
-        // Lógica visual extra: Color del ping según latencia
-        private Color GetPingColor(int ping)
-        {
-            if (ping < 80) return Color.green;      // Buena conexión
-            if (ping < 150) return Color.yellow;    // Conexión regular
-            return new Color(1f, 0.3f, 0.3f);       // Conexión mala (Rojo suave)
+            if (ping < 80) return Color.green;
+            if (ping < 150) return Color.yellow;
+            return new Color(1f, 0.3f, 0.3f);
         }
     }
 }

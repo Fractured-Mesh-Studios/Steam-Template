@@ -1,0 +1,152 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b11a58205ec3474ca216360e9fa74a8, type: 3}
+  m_Name: Lobby Shared Data
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.SharedTableData
+  m_TableCollectionName: Lobby
+  m_TableCollectionNameGuidString: c13a26a9ab482ea46a1283d4ad907c2a
+  m_Entries:
+  - m_Id: 390967296
+    m_Key: OPERATIONS / NETWORK
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407744512
+    m_Key: AVAILABLE SESSIONS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407744513
+    m_Key: IDENTIFIER
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407744514
+    m_Key: LOCATION
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407744515
+    m_Key: CAPACITY
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407744516
+    m_Key: LATENCY
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407744517
+    m_Key: CLOSE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407744518
+    m_Key: REFRESH
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407744519
+    m_Key: All modes
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407744520
+    m_Key: FIND MATCH
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407744521
+    m_Key: CANCEL SEARCH
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407744522
+    m_Key: INITIALIZE LOBBY
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407744523
+    m_Key: PASSWORD REQUIRED
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407744524
+    m_Key: PASSWORD
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407744525
+    m_Key: CANCEL
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407744526
+    m_Key: JOIN
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407744527
+    m_Key: '{0} [LOCKED]'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407744528
+    m_Key: Local game
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407744529
+    m_Key: Local
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407744530
+    m_Key: Normal Match
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407744531
+    m_Key: CREATE NEW LOBBY
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407744532
+    m_Key: LOBBY NAME
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407744533
+    m_Key: Alpha Squad HQ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407744534
+    m_Key: Optional
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407744535
+    m_Key: GAME MODE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407744536
+    m_Key: LOBBY TYPE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407744537
+    m_Key: MAX PLAYERS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407744538
+    m_Key: Public
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407744539
+    m_Key: Private
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407744540
+    m_Key: FriendsOnly
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407744541
+    m_Key: '{0}''s room'
+    m_Metadata:
+      m_Items: []
+  m_Metadata:
+    m_Items: []
+  m_KeyGenerator:
+    rid: 3627629821519724584
+  references:
+    version: 2
+    RefIds:
+    - rid: 3627629821519724584
+      type: {class: DistributedUIDGenerator, ns: UnityEngine.Localization.Tables, asm: Unity.Localization}
+      data:
+        m_CustomEpoch: 1796427413479

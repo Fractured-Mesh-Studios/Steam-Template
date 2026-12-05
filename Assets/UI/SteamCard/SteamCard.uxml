@@ -2,7 +2,11 @@
     <Style src="project://database/Assets/Steam/UI/SteamCard/SteamCard.uss?fileID=7433441132597879392&amp;guid=8748c28c63773c54a9fd97b6160fa429&amp;type=3#SteamCard" />
     <ui:VisualElement name="SteamProfile" class="steam-card" style="justify-content: space-between; align-items: center; align-self: auto;">
         <ui:VisualElement class="steam-badge-container">
-            <ui:Label text="LVL" class="lvl-label" />
+            <ui:Label text="LVL" class="lvl-label">
+                <Bindings>
+                    <UnityEngine.Localization.LocalizedString property="text" table="MainMenu" entry="LVL"/>
+                </Bindings>
+            </ui:Label>
             <ui:Label text="42" name="SteamLevel" class="lvl-number" />
         </ui:VisualElement>
         <ui:VisualElement class="steam-info">

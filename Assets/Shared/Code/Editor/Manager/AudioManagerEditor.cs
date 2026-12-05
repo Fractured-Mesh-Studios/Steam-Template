@@ -118,7 +118,7 @@ namespace CoreEditor
             AudioMixer mixer = (AudioMixer)mixerProp.objectReferenceValue;
             AudioMixerGroup[] groups = mixer.FindMatchingGroups("");
 
-            // --- ENUM -> MIXER (faltantes)
+            // --- ENUM -> MIXER (missing)
             foreach (AudioCategory category in Enum.GetValues(typeof(AudioCategory)))
             {
                 bool found = groups.Any(g =>
@@ -128,7 +128,7 @@ namespace CoreEditor
                     missingCategories.Add(category);
             }
 
-            // --- MIXER -> ENUM (sobrantes)
+            // --- MIXER -> ENUM (extra)
             foreach (var group in groups)
             {
                 bool existsInEnum = Enum.GetNames(typeof(AudioCategory))
@@ -201,7 +201,7 @@ namespace CoreEditor
             {
                 message += "Missing AudioMixerGroups (defined in enum but not in mixer):\n";
                 foreach (var category in missingCategories)
-                    message += $"   • {category}\n";
+                    message += $"   â€¢ {category}\n";
 
                 message += "\n";
             }
@@ -210,7 +210,7 @@ namespace CoreEditor
             {
                 message += "Extra AudioMixerGroups (exist in mixer but not in enum):\n";
                 foreach (var group in extraGroups)
-                    message += $"   • {group}\n";
+                    message += $"   â€¢ {group}\n";
 
                 message += "\n";
             }
@@ -273,7 +273,7 @@ namespace CoreEditor
             //
 
             EditorGUILayout.BeginVertical("Box");
-            EditorGUILayout.LabelField("Requiered Exposed Parameters: ");
+            EditorGUILayout.LabelField("Required Exposed Parameters: ");
             foreach (var param in categoryParam)
             {
                 var key = param.Key;
@@ -321,7 +321,7 @@ namespace CoreEditor
             {
                 msg += "Muted:\n";
                 foreach (var c in muted)
-                    msg += $"   • {c}\n";
+                    msg += $"   â€¢ {c}\n";
                 msg += "\n";
             }
 
@@ -329,7 +329,7 @@ namespace CoreEditor
             {
                 msg += "Low volume:\n";
                 foreach (var c in low)
-                    msg += $"   • {c}\n";
+                    msg += $"   â€¢ {c}\n";
             }
 
             EditorGUILayout.HelpBox(msg, MessageType.Warning);

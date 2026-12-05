@@ -1,0 +1,147 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: Lobby_pt-BR
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.StringTable
+  m_LocaleId:
+    m_Code: pt-BR
+  m_SharedData: {fileID: 11400000, guid: c13a26a9ab482ea46a1283d4ad907c2a, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 390967296
+    m_Localized: "OPERA\xC7\xD5ES / REDE"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407744512
+    m_Localized: "SALAS DISPON\xCDVEIS"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407744513
+    m_Localized: SALA
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407744514
+    m_Localized: MAPA
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407744515
+    m_Localized: JOGADORES
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407744516
+    m_Localized: "LAT\xCANCIA"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407744517
+    m_Localized: FECHAR
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407744518
+    m_Localized: ATUALIZAR
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407744519
+    m_Localized: Todos os modos
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407744520
+    m_Localized: BUSCAR PARTIDA
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407744521
+    m_Localized: CANCELAR BUSCA
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407744522
+    m_Localized: CRIAR SALA
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407744523
+    m_Localized: "SENHA NECESS\xC1RIA"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407744524
+    m_Localized: SENHA
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407744525
+    m_Localized: CANCELAR
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407744526
+    m_Localized: ENTRAR
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407744527
+    m_Localized: '{0} [BLOQUEADA]'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407744528
+    m_Localized: Partida local
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407744529
+    m_Localized: Local
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407744530
+    m_Localized: Partida normal
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407744531
+    m_Localized: CRIAR NOVA SALA
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407744532
+    m_Localized: NOME DA SALA
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407744533
+    m_Localized: "QG do Esquadr\xE3o Alfa"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407744534
+    m_Localized: Opcional
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407744535
+    m_Localized: MODO DE JOGO
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407744536
+    m_Localized: TIPO
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407744537
+    m_Localized: "M\xC1X. JOGADORES"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407744538
+    m_Localized: "P\xFAblica"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407744539
+    m_Localized: Privada
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407744540
+    m_Localized: "S\xF3 amigos"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407744541
+    m_Localized: Sala de {0}
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

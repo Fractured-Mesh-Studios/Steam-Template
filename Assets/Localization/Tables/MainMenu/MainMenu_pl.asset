@@ -1,0 +1,103 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: MainMenu_pl
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.StringTable
+  m_LocaleId:
+    m_Code: pl
+  m_SharedData: {fileID: 11400000, guid: 7c49fd2d776d4b84a9e94f497b8b9255, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 2119020544
+    m_Localized: GRAJ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2160963584
+    m_Localized: GRA WIELOOSOBOWA
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2160963585
+    m_Localized: OPCJE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2160963586
+    m_Localized: "WYJD\u0179 Z GRY"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2160963587
+    m_Localized: WERSJA {0}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2160963588
+    m_Localized: "Tytu\u0142 gry i aktualna wersja."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2160963589
+    m_Localized: "Znajd\u017A szybk\u0105 gr\u0119 online"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2160963590
+    m_Localized: "Znajd\u017A lub utw\xF3rz gr\u0119 online"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2160963591
+    m_Localized: Opcje
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2160963592
+    m_Localized: "Wyjd\u017A z gry"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2160963593
+    m_Localized: "WYJD\u0179 Z GRY"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2160963594
+    m_Localized: "Czy na pewno chcesz wyj\u015B\u0107?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2160963595
+    m_Localized: URUCHAMIANIE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2160963596
+    m_Localized: "Zaraz rozpocznie si\u0119 nowa gra"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2160963597
+    m_Localized: "Otw\xF3rz"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2160963598
+    m_Localized: Zamknij
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2160963599
+    m_Localized: "Przywitaj si\u0119"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2160963600
+    m_Localized: POZ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2160963601
+    m_Localized: TRYB OFFLINE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2160963602
+    m_Localized: 'ZNAJOMI ONLINE: {0}'
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

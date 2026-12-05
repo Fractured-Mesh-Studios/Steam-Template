@@ -1,0 +1,131 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: Messages_es
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.StringTable
+  m_LocaleId:
+    m_Code: es
+  m_SharedData: {fileID: 11400000, guid: 8f76141ed9a6b5340976b2cae7795ca2, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 340635648
+    m_Localized: CONFIRMAR
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607168
+    m_Localized: CANCELAR
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607169
+    m_Localized: CONECTANDO
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607170
+    m_Localized: Entrando a {0}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607171
+    m_Localized: DESCONECTADO
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607172
+    m_Localized: "El anfitri\xF3n cerr\xF3 la sala o se perdi\xF3 la conexi\xF3n"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607173
+    m_Localized: "No se pudo conectar con el anfitri\xF3n"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607174
+    m_Localized: NO SE PUDO CREAR LA SALA
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607175
+    m_Localized: NO SE PUDO ENTRAR
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607176
+    m_Localized: "La sala est\xE1 llena"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607177
+    m_Localized: La sala ya no existe
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607178
+    m_Localized: La sala no acepta jugadores
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607179
+    m_Localized: "La sala todav\xEDa no est\xE1 lista, int\xE9ntalo de nuevo"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607180
+    m_Localized: "STEAM NO EST\xC1 ABIERTO"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607181
+    m_Localized: Abre Steam y reinicia el juego
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607182
+    m_Localized: NO SE ENCONTRARON PARTIDAS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607183
+    m_Localized: "Int\xE9ntalo m\xE1s tarde o crea tu propia sala"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607184
+    m_Localized: "Versi\xF3n del juego distinta (anfitri\xF3n {0}, t\xFA {1})"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607185
+    m_Localized: "La partida ya comenz\xF3"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607186
+    m_Localized: Te expulsaron de esta sala
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607187
+    m_Localized: "No est\xE1s en la sala de Steam de esta partida"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607188
+    m_Localized: "Contrase\xF1a incorrecta"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607189
+    m_Localized: "Steam devolvi\xF3 un error."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607190
+    m_Localized: "No hay conexi\xF3n a la red."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607191
+    m_Localized: "Se agot\xF3 el tiempo de espera."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607192
+    m_Localized: Acceso denegado.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607193
+    m_Localized: "Se super\xF3 el l\xEDmite permitido."
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

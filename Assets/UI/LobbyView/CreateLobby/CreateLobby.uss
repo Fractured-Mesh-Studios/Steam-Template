@@ -1,4 +1,4 @@
-/* Estructura del Modal */
+/* Modal structure */
 .modal-backdrop {
     flex-grow: 1;
     background-color: rgba(0, 0, 0, 0.969);
@@ -36,7 +36,7 @@
     margin-bottom: 30px;
 }
 
-/* Filas del Formulario */
+/* Form rows */
 .form-row {
     margin-bottom: 15px;
 }
@@ -52,30 +52,30 @@
     margin-right: 5px;
 }
 
-/* Personalización de Inputs (Refinado) */
+/* Input customization */
 .input-flat, .enum-flat, .integer-flat {
     color: var(--color-text-dim);
     font-size: 11px;
     -unity-font-style: bold;
 }
 
-/* Estilo para las cajas de entrada de Unity */
+/* Style for Unity input boxes */
 .input-flat #unity-text-input, 
-.enum-flat .unity-enum-field__input, 
+.enum-flat .unity-base-popup-field__input, 
 .integer-flat .unity-integer-field__input {
     background-color: var(--color-bg-panel);
     border-color: var(--border-strong);
     border-width: 0;
-    border-bottom-width: 2px; /* Solo línea inferior para un look más limpio */
+    border-bottom-width: 2px; /* Bottom line only, for a cleaner look */
     padding: 8px;
     color: var(--color-text-main);
     margin-top: 5px;
     border-radius: 0;
 }
 
-/* Efecto Focus: Cuando el usuario hace clic para escribir */
+/* Focus effect: when the user clicks to type */
 .input-flat #unity-text-input:focus,
-.enum-flat .unity-enum-field__input:focus,
+.enum-flat .unity-base-popup-field__input:focus,
 .integer-flat .unity-integer-field__input:focus {
     border-bottom-color: var(--color-accent);
     background-color: var(--color-bg-header);
@@ -87,8 +87,12 @@
     justify-content: flex-end;
 }
 
-/* Re-utilización de tus botones con un pequeño ajuste de margen */
+/* Reuses the shared buttons with a small margin adjustment */
 .modal-footer .btn-flat {
     margin-left: 10px;
     margin-right: 0;
+}
+
+.form-row-double .unity-base-field__label {
+    min-width: 90px;
 }

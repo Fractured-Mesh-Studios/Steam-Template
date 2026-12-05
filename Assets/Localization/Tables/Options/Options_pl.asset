@@ -1,0 +1,357 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: Options_pl
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.StringTable
+  m_LocaleId:
+    m_Code: pl
+  m_SharedData: {fileID: 11400000, guid: 9284b49cc35ddcb47bd2d378e6344df0, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 336441344
+    m_Localized: USTAWIENIA
+    m_Metadata:
+      m_Items: []
+  - m_Id: 353218560
+    m_Localized: OBRAZ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 353218561
+    m_Localized: "D\u0179WI\u0118K"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 353218562
+    m_Localized: STEROWANIE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 353218563
+    m_Localized: "SIE\u0106"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 353218564
+    m_Localized: WSTECZ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 353218565
+    m_Localized: USTAWIENIA OBRAZU
+    m_Metadata:
+      m_Items: []
+  - m_Id: 353218566
+    m_Localized: "USTAWIENIA D\u0179WI\u0118KU"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 353218567
+    m_Localized: USTAWIENIA STEROWANIA
+    m_Metadata:
+      m_Items: []
+  - m_Id: 353218568
+    m_Localized: USTAWIENIA SIECI
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412864
+    m_Localized: "J\u0118ZYK"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412865
+    m_Localized: "J\u0119zyk tekst\xF3w w grze."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412866
+    m_Localized: "TRYB WY\u015AWIETLANIA"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412867
+    m_Localized: "Okre\u015Bla spos\xF3b wy\u015Bwietlania okna gry."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412868
+    m_Localized: "JAKO\u015A\u0106"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412869
+    m_Localized: "Og\xF3lny poziom jako\u015Bci grafiki."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412870
+    m_Localized: "ROZDZIELCZO\u015A\u0106"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412871
+    m_Localized: "Rozdzielczo\u015B\u0107 ekranu."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412872
+    m_Localized: "PE\u0141NY EKRAN"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412873
+    m_Localized: "Wy\u015Bwietla gr\u0119 na pe\u0142nym ekranie."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412874
+    m_Localized: VSYNC
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412875
+    m_Localized: "Synchronizuje liczb\u0119 klatek z monitorem."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412876
+    m_Localized: LIMIT KLATEK
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412877
+    m_Localized: "Maksymalna liczba klatek na sekund\u0119. Dzia\u0142a tylko przy
+      wy\u0142\u0105czonym VSync."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412878
+    m_Localized: SKALA RENDEROWANIA
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412879
+    m_Localized: "WYG\u0141ADZANIE KRAW\u0118DZI"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412880
+    m_Localized: "Metoda wyg\u0142adzania kraw\u0119dzi."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412881
+    m_Localized: CIENIE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412882
+    m_Localized: "Jako\u015B\u0107 cieni."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412883
+    m_Localized: OKLUZJA OTOCZENIA
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412884
+    m_Localized: "Mi\u0119kkie cienie w k\u0105tach i zag\u0142\u0119bieniach."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412885
+    m_Localized: TEKSTURY
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412886
+    m_Localized: "Rozdzielczo\u015B\u0107 tekstur. Wy\u017Csze warto\u015Bci zu\u017Cywaj\u0105
+      wi\u0119cej pami\u0119ci karty graficznej."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412887
+    m_Localized: MOTYW
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412888
+    m_Localized: Motyw kolorystyczny interfejsu.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412889
+    m_Localized: "G\u0141O\u015ANO\u015A\u0106 OG\xD3LNA"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412890
+    m_Localized: "G\u0141O\u015ANO\u015A\u0106 MUZYKI"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412891
+    m_Localized: "G\u0141O\u015ANO\u015A\u0106 EFEKT\xD3W"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412892
+    m_Localized: "G\u0141O\u015ANO\u015A\u0106 G\u0141OSU"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412893
+    m_Localized: "G\u0141O\u015ANO\u015A\u0106 INTERFEJSU"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412894
+    m_Localized: "CZU\u0141O\u015A\u0106 MYSZY"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412895
+    m_Localized: "ODWR\xD3\u0106 O\u015A Y"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412896
+    m_Localized: "Ruch w g\xF3r\u0119 kieruje wzrok w d\xF3\u0142."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412897
+    m_Localized: MAKSYMALNY PING
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412898
+    m_Localized: "Ukrywa zbyt odleg\u0142e pokoje."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412899
+    m_Localized: "DANE PO\u0141\u0104CZENIA"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412900
+    m_Localized: "Pokazuje ping i utrat\u0119 pakiet\xF3w w pokojach i grach."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412901
+    m_Localized: REGION STEAM
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412902
+    m_Localized: Mierzenie...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412903
+    m_Localized: Nieznany
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412904
+    m_Localized: Lokalnie
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412905
+    m_Localized: Steam nie jest uruchomiony
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412906
+    m_Localized: "PRZYWR\xD3\u0106 DOMY\u015ALNE"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412907
+    m_Localized: ZASTOSUJ ZMIANY
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412908
+    m_Localized: "NACI\u015ANIJ KLAWISZ DLA: {0}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412909
+    m_Localized: "Naci\u015Bnij Escape, aby anulowa\u0107."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412910
+    m_Localized: "Pe\u0142ny ekran"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412911
+    m_Localized: Bez ramek
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412912
+    m_Localized: W oknie
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412913
+    m_Localized: Bez limitu
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412914
+    m_Localized: "Wy\u0142\u0105czone"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412915
+    m_Localized: Bardzo niskie
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412916
+    m_Localized: Niskie
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412917
+    m_Localized: "\u015Arednie"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412918
+    m_Localized: Wysokie
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412919
+    m_Localized: Bardzo wysokie
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412920
+    m_Localized: Ultra
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412921
+    m_Localized: "W\u0142asne"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412922
+    m_Localized: DO PRZODU
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412923
+    m_Localized: "DO TY\u0141U"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412924
+    m_Localized: W LEWO
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412925
+    m_Localized: W PRAWO
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412926
+    m_Localized: SKOK
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412927
+    m_Localized: SPRINT
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412928
+    m_Localized: KUCANIE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412929
+    m_Localized: INTERAKCJA
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412930
+    m_Localized: ATAK
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412931
+    m_Localized: CELOWANIE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412932
+    m_Localized: "PRZE\u0141ADOWANIE"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412933
+    m_Localized: ZASTOSOWANO USTAWIENIA
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412934
+    m_Localized: "Ustawienia zosta\u0142y zapisane"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412935
+    m_Localized: "PRZYWR\xD3CONO DOMY\u015ALNE"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412936
+    m_Localized: "Ta sekcja ma zn\xF3w zalecane warto\u015Bci"
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

@@ -4,22 +4,22 @@
 
 /* GlobalTheme.uss */
 :root {
-    /* Colores de Fondo */
+    /* Background colors */
     --color-bg-main: rgb(15, 15, 15);
     --color-bg-panel: rgba(255, 255, 255, 0.004);
     --color-bg-header: rgba(255, 255, 255, 0.006);
     --color-bg-base: rgba(210, 210, 210, 0.629);
 
-    /* Colores de Acento (Cambiá estos para cambiar el look del juego) */
+    /* Accent colors (change these to change the look of the game) */
     --color-accent: rgb(0, 255, 157);
     --color-accent-hover: rgb(200, 255, 230);
 
-    /* Colores de Texto */
+    /* Text colors */
     --color-text-main: rgb(255, 255, 255);
     --color-text-dim: rgb(120, 120, 120);
     --color-text-dark: rgb(10, 10, 10);
 
-    /* Bordes y Líneas */
+    /* Borders and lines */
     --border-subtle: rgba(255, 255, 255, 0.016);
     --border-strong: rgba(255, 255, 255, 0.045);
 

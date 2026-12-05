@@ -7,7 +7,7 @@
     --color-bg-panel: rgba(100, 200, 255, 0.006);
     --color-bg-header: rgba(100, 200, 255, 0.02);
 
-    --color-accent: rgb(0, 180, 255); /* Azul Eléctrico */
+    --color-accent: rgb(0, 180, 255); /* Electric blue */
     --color-accent-hover: rgb(160, 230, 255);
 
     --color-text-main: rgb(240, 245, 255);

@@ -1,0 +1,147 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: Lobby_de
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.StringTable
+  m_LocaleId:
+    m_Code: de
+  m_SharedData: {fileID: 11400000, guid: c13a26a9ab482ea46a1283d4ad907c2a, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 390967296
+    m_Localized: "EINS\xC4TZE / NETZWERK"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407744512
+    m_Localized: "VERF\xDCGBARE LOBBYS"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407744513
+    m_Localized: LOBBY
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407744514
+    m_Localized: KARTE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407744515
+    m_Localized: SPIELER
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407744516
+    m_Localized: LATENZ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407744517
+    m_Localized: SCHLIESSEN
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407744518
+    m_Localized: AKTUALISIEREN
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407744519
+    m_Localized: Alle Modi
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407744520
+    m_Localized: SPIEL SUCHEN
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407744521
+    m_Localized: SUCHE ABBRECHEN
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407744522
+    m_Localized: LOBBY ERSTELLEN
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407744523
+    m_Localized: PASSWORT ERFORDERLICH
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407744524
+    m_Localized: PASSWORT
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407744525
+    m_Localized: ABBRECHEN
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407744526
+    m_Localized: BEITRETEN
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407744527
+    m_Localized: '{0} [GESPERRT]'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407744528
+    m_Localized: Lokales Spiel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407744529
+    m_Localized: Lokal
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407744530
+    m_Localized: Normales Spiel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407744531
+    m_Localized: NEUE LOBBY ERSTELLEN
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407744532
+    m_Localized: LOBBYNAME
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407744533
+    m_Localized: Hauptquartier Alpha
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407744534
+    m_Localized: Optional
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407744535
+    m_Localized: SPIELMODUS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407744536
+    m_Localized: TYP
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407744537
+    m_Localized: MAX. SPIELER
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407744538
+    m_Localized: "\xD6ffentlich"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407744539
+    m_Localized: Privat
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407744540
+    m_Localized: Nur Freunde
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407744541
+    m_Localized: Lobby von {0}
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

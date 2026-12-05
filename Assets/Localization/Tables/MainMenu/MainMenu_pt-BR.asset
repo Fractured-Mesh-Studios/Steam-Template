@@ -1,0 +1,103 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: MainMenu_pt-BR
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.StringTable
+  m_LocaleId:
+    m_Code: pt-BR
+  m_SharedData: {fileID: 11400000, guid: 7c49fd2d776d4b84a9e94f497b8b9255, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 2119020544
+    m_Localized: JOGAR
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2160963584
+    m_Localized: MULTIJOGADOR
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2160963585
+    m_Localized: "OP\xC7\xD5ES"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2160963586
+    m_Localized: SAIR DO JOGO
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2160963587
+    m_Localized: "VERS\xC3O {0}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2160963588
+    m_Localized: "T\xEDtulo do jogo e vers\xE3o atual."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2160963589
+    m_Localized: "Encontrar uma partida r\xE1pida online"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2160963590
+    m_Localized: Encontrar ou criar uma partida online
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2160963591
+    m_Localized: "Op\xE7\xF5es"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2160963592
+    m_Localized: Sair do jogo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2160963593
+    m_Localized: SAIR DO JOGO
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2160963594
+    m_Localized: Tem certeza de que deseja sair?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2160963595
+    m_Localized: INICIANDO
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2160963596
+    m_Localized: "Uma nova partida est\xE1 prestes a come\xE7ar"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2160963597
+    m_Localized: Abrir
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2160963598
+    m_Localized: Fechar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2160963599
+    m_Localized: "Dizer ol\xE1"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2160963600
+    m_Localized: "N\xCDV"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2160963601
+    m_Localized: MODO OFFLINE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2160963602
+    m_Localized: 'AMIGOS ONLINE: {0}'
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

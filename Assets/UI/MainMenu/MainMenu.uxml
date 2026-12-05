@@ -2,15 +2,31 @@
     <ui:Template name="Preferences" src="project://database/Assets/UI/Code/ContextMenu/Example/Preferences.uxml?fileID=9197481963319205126&amp;guid=a310b3ffdbb27ab47ac2052c60560877&amp;type=3#Preferences"/>
     <Style src="project://database/Assets/UI/Code/MainMenu/MainMenu.uss?fileID=7433441132597879392&amp;guid=b93cf26ce2a758e43a95ff2f25c7e12c&amp;type=3#MainMenu"/>
     <ui:VisualElement class="main-menu-root">
-        <ui:VisualElement tooltip="Lorem ipsum dolor sit amet consectetur adipiscing elit nam fames, facilisis enim dui arcu fusce etiam nulla odio. Tortor sapien nam sagittis fringilla nullam suscipit dui porta curae lobortis pharetra cubilia enim fermentum vehicula, ultrices ad egestas donec cum neque netus rutrum ornare tempor montes orci libero. Ante integer mi eget eleifend aenean est lacinia curabitur pharetra cursus, dictum diam leo turpis sem libero natoque dictumst." class="menu-header-group">
+        <ui:VisualElement tooltip="Game title and current version." class="menu-header-group">
             <ui:Label text="GAME TITLE" class="game-title-text"/>
-            <ui:Label text="VERSION 1.0.0" class="game-version-text"/>
+            <ui:Label text="VERSION 1.0.0" name="Version" class="game-version-text"/>
         </ui:VisualElement>
         <ui:VisualElement class="menu-button-group">
-            <ui:Button text="PLAY" name="PlayButton" tooltip="Find Quick Match Online" class="menu-btn btn-accent"/>
-            <ui:Button text="MULTIPLAYER" name="MultiplayerButton" tooltip="Find Or Create Match Online" class="menu-btn"/>
-            <ui:Button text="OPTIONS" name="OptionsButton" tooltip="Options" class="menu-btn"/>
-            <ui:Button text="EXIT GAME" name="ExitButton" tooltip="Exit The Game" class="menu-btn btn-outline"/>
+            <ui:Button text="PLAY" name="PlayButton" tooltip="Find Quick Match Online" class="menu-btn btn-accent">
+                <Bindings>
+                    <UnityEngine.Localization.LocalizedString property="text" table="MainMenu" entry="PLAY"/>
+                </Bindings>
+            </ui:Button>
+            <ui:Button text="MULTIPLAYER" name="MultiplayerButton" tooltip="Find Or Create Match Online" class="menu-btn">
+                <Bindings>
+                    <UnityEngine.Localization.LocalizedString property="text" table="MainMenu" entry="MULTIPLAYER"/>
+                </Bindings>
+            </ui:Button>
+            <ui:Button text="OPTIONS" name="OptionsButton" tooltip="Options" class="menu-btn">
+                <Bindings>
+                    <UnityEngine.Localization.LocalizedString property="text" table="MainMenu" entry="OPTIONS"/>
+                </Bindings>
+            </ui:Button>
+            <ui:Button text="EXIT GAME" name="ExitButton" tooltip="Exit The Game" class="menu-btn btn-outline">
+                <Bindings>
+                    <UnityEngine.Localization.LocalizedString property="text" table="MainMenu" entry="EXIT GAME"/>
+                </Bindings>
+            </ui:Button>
         </ui:VisualElement>
         <ui:VisualElement class="menu-footer-group">
             <ui:Label text="2023 MY AWESOME STUDIO" name="Studio" class="copyright-text"/>

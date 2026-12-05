@@ -8,8 +8,8 @@ using UnityEngine.Rendering.Universal;
 using Object = UnityEngine.Object;
 
 /// <summary>
-/// Las opciones gráficas modifican los assets de URP y QualitySettings. En un build no importa, pero en
-/// el editor esos cambios quedarían guardados: acá se restauran al salir de Play Mode.
+/// The graphics options modify the URP assets and QualitySettings. In a build this does not matter, but in
+/// the editor those changes would be saved: they are restored here when leaving Play Mode.
 /// </summary>
 [InitializeOnLoad]
 public static class GraphicsPlayModeGuard

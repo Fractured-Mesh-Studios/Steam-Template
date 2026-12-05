@@ -29,6 +29,10 @@
     border-color: var(--border-subtle);
 }
 
+.lobby-scroll {
+    flex-grow: 1;
+}
+
 .table-header {
     flex-direction: row;
     padding: 12px 20px;
@@ -85,4 +89,41 @@
 
 .actions-left {
     flex-direction: row;
+}
+
+.mode-filter {
+    width: 200px;
+    margin: 0;
+}
+
+.password-prompt {
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    align-items: center;
+    justify-content: center;
+    background-color: rgba(0, 0, 0, 0.969);
+}
+
+.password-window {
+    width: 420px;
+    padding: 30px;
+    background-color: var(--color-bg-main);
+    border-width: 1px;
+    border-color: var(--border-strong);
+}
+
+.password-title {
+    margin-bottom: 20px;
+    font-size: 20px;
+    -unity-font-style: bold;
+    color: var(--color-text-main);
+}
+
+.password-buttons {
+    flex-direction: row;
+    justify-content: flex-end;
+    margin-top: 25px;
 }

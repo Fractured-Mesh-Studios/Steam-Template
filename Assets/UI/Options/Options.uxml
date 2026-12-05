@@ -8,14 +8,38 @@
     <ui:VisualElement class="screen-root">
         <ui:VisualElement class="options-container">
             <ui:VisualElement class="options-sidebar">
-                <ui:Label text="SETTINGS" class="sidebar-title"/>
+                <ui:Label text="SETTINGS" class="sidebar-title">
+                    <Bindings>
+                        <UnityEngine.Localization.LocalizedString property="text" table="Options" entry="SETTINGS"/>
+                    </Bindings>
+                </ui:Label>
                 <ui:VisualElement class="tab-buttons-group">
-                    <ui:Button text="VIDEO" name="TabVideo" class="tab-btn tab-btn-active"/>
-                    <ui:Button text="AUDIO" name="TabAudio" class="tab-btn"/>
-                    <ui:Button text="CONTROLS" name="TabControls" class="tab-btn"/>
-                    <ui:Button text="NETWORK" name="TabNetwork" class="tab-btn"/>
+                    <ui:Button text="VIDEO" name="TabVideo" class="tab-btn tab-btn-active">
+                        <Bindings>
+                            <UnityEngine.Localization.LocalizedString property="text" table="Options" entry="VIDEO"/>
+                        </Bindings>
+                    </ui:Button>
+                    <ui:Button text="AUDIO" name="TabAudio" class="tab-btn">
+                        <Bindings>
+                            <UnityEngine.Localization.LocalizedString property="text" table="Options" entry="AUDIO"/>
+                        </Bindings>
+                    </ui:Button>
+                    <ui:Button text="CONTROLS" name="TabControls" class="tab-btn">
+                        <Bindings>
+                            <UnityEngine.Localization.LocalizedString property="text" table="Options" entry="CONTROLS"/>
+                        </Bindings>
+                    </ui:Button>
+                    <ui:Button text="NETWORK" name="TabNetwork" class="tab-btn">
+                        <Bindings>
+                            <UnityEngine.Localization.LocalizedString property="text" table="Options" entry="NETWORK"/>
+                        </Bindings>
+                    </ui:Button>
                 </ui:VisualElement>
-                <ui:Button text="BACK" name="Close" class="btn-flat btn-outline btn-back"/>
+                <ui:Button text="BACK" name="Close" class="btn-flat btn-outline btn-back">
+                    <Bindings>
+                        <UnityEngine.Localization.LocalizedString property="text" table="Options" entry="BACK"/>
+                    </Bindings>
+                </ui:Button>
             </ui:VisualElement>
             <ui:VisualElement class="options-main-content">
                 <ui:Label text="VIDEO SETTINGS" name="SectionTitle" class="section-header-title"/>
@@ -24,85 +48,192 @@
                     <ui:VisualElement name="VideoSection">
                     <ui:VisualElement class="option-row">
                         <ui:VisualElement class="option-info">
-                            <ui:Label text="DISPLAY MODE" class="option-name"/>
-                            <ui:Label text="Set the window mode for the application." class="option-desc"/>
+                            <ui:Label text="LANGUAGE" class="option-name">
+                                <Bindings>
+                                    <UnityEngine.Localization.LocalizedString property="text" table="Options" entry="LANGUAGE"/>
+                                </Bindings>
+                            </ui:Label>
+                            <ui:Label text="Language of the game texts." class="option-desc">
+                                <Bindings>
+                                    <UnityEngine.Localization.LocalizedString property="text" table="Options" entry="Language of the game texts."/>
+                                </Bindings>
+                            </ui:Label>
+                        </ui:VisualElement>
+                        <ui:DropdownField name="LanguageDropdown" class="option-field modern-dropdown"/>
+                    </ui:VisualElement>
+                    <ui:VisualElement class="option-row">
+                        <ui:VisualElement class="option-info">
+                            <ui:Label text="DISPLAY MODE" class="option-name">
+                                <Bindings>
+                                    <UnityEngine.Localization.LocalizedString property="text" table="Options" entry="DISPLAY MODE"/>
+                                </Bindings>
+                            </ui:Label>
+                            <ui:Label text="Set the window mode for the application." class="option-desc">
+                                <Bindings>
+                                    <UnityEngine.Localization.LocalizedString property="text" table="Options" entry="Set the window mode for the application."/>
+                                </Bindings>
+                            </ui:Label>
                         </ui:VisualElement>
                         <ui:DropdownField name="DisplayModeDropdown" class="option-field modern-dropdown"/>
                     </ui:VisualElement>
                     <ui:VisualElement class="option-row">
                         <ui:VisualElement class="option-info">
-                            <ui:Label text="QUALITY" class="option-name"/>
-                            <ui:Label text="Overall graphics quality level." class="option-desc"/>
+                            <ui:Label text="QUALITY" class="option-name">
+                                <Bindings>
+                                    <UnityEngine.Localization.LocalizedString property="text" table="Options" entry="QUALITY"/>
+                                </Bindings>
+                            </ui:Label>
+                            <ui:Label text="Overall graphics quality level." class="option-desc">
+                                <Bindings>
+                                    <UnityEngine.Localization.LocalizedString property="text" table="Options" entry="Overall graphics quality level."/>
+                                </Bindings>
+                            </ui:Label>
                         </ui:VisualElement>
                         <ui:DropdownField name="QualityDropdown" class="option-field modern-dropdown"/>
                     </ui:VisualElement>
                     <ui:VisualElement class="option-row">
                         <ui:VisualElement class="option-info">
-                            <ui:Label text="RESOLUTION" class="option-name"/>
-                            <ui:Label text="Screen resolution." class="option-desc"/>
+                            <ui:Label text="RESOLUTION" class="option-name">
+                                <Bindings>
+                                    <UnityEngine.Localization.LocalizedString property="text" table="Options" entry="RESOLUTION"/>
+                                </Bindings>
+                            </ui:Label>
+                            <ui:Label text="Screen resolution." class="option-desc">
+                                <Bindings>
+                                    <UnityEngine.Localization.LocalizedString property="text" table="Options" entry="Screen resolution."/>
+                                </Bindings>
+                            </ui:Label>
                         </ui:VisualElement>
                         <ui:DropdownField name="ResolutionDropdown" class="option-field modern-dropdown"/>
                     </ui:VisualElement>
                     <ui:VisualElement class="option-row">
                         <ui:VisualElement class="option-info">
-                            <ui:Label text="FULLSCREEN" class="option-name"/>
-                            <ui:Label text="Run the game in fullscreen." class="option-desc"/>
+                            <ui:Label text="FULLSCREEN" class="option-name">
+                                <Bindings>
+                                    <UnityEngine.Localization.LocalizedString property="text" table="Options" entry="FULLSCREEN"/>
+                                </Bindings>
+                            </ui:Label>
+                            <ui:Label text="Run the game in fullscreen." class="option-desc">
+                                <Bindings>
+                                    <UnityEngine.Localization.LocalizedString property="text" table="Options" entry="Run the game in fullscreen."/>
+                                </Bindings>
+                            </ui:Label>
                         </ui:VisualElement>
                         <ui:Toggle name="FullscreenToggle" class="option-field modern-toggle-rect"/>
                     </ui:VisualElement>
                     <ui:VisualElement class="option-row">
                         <ui:VisualElement class="option-info">
-                            <ui:Label text="VSYNC" class="option-name"/>
-                            <ui:Label text="Synchronize frame rate with the monitor." class="option-desc"/>
+                            <ui:Label text="VSYNC" class="option-name">
+                                <Bindings>
+                                    <UnityEngine.Localization.LocalizedString property="text" table="Options" entry="VSYNC"/>
+                                </Bindings>
+                            </ui:Label>
+                            <ui:Label text="Synchronize frame rate with the monitor." class="option-desc">
+                                <Bindings>
+                                    <UnityEngine.Localization.LocalizedString property="text" table="Options" entry="Synchronize frame rate with the monitor."/>
+                                </Bindings>
+                            </ui:Label>
                         </ui:VisualElement>
                         <ui:Toggle name="VsyncToggle" class="option-field modern-toggle-rect"/>
                     </ui:VisualElement>
                     <ui:VisualElement class="option-row">
                         <ui:VisualElement class="option-info">
-                            <ui:Label text="FRAME RATE LIMIT" class="option-name"/>
-                            <ui:Label text="Maximum frames per second. Only used when VSync is off." class="option-desc"/>
+                            <ui:Label text="FRAME RATE LIMIT" class="option-name">
+                                <Bindings>
+                                    <UnityEngine.Localization.LocalizedString property="text" table="Options" entry="FRAME RATE LIMIT"/>
+                                </Bindings>
+                            </ui:Label>
+                            <ui:Label text="Maximum frames per second. Only used when VSync is off." class="option-desc">
+                                <Bindings>
+                                    <UnityEngine.Localization.LocalizedString property="text" table="Options" entry="Maximum frames per second. Only used when VSync is off."/>
+                                </Bindings>
+                            </ui:Label>
                         </ui:VisualElement>
                         <ui:DropdownField name="FrameLimitDropdown" class="option-field modern-dropdown"/>
                     </ui:VisualElement>
                     <ui:VisualElement class="option-row">
                         <ui:VisualElement class="option-info">
-                            <ui:Label text="RENDER SCALE" class="option-name"/>
+                            <ui:Label text="RENDER SCALE" class="option-name">
+                                <Bindings>
+                                    <UnityEngine.Localization.LocalizedString property="text" table="Options" entry="RENDER SCALE"/>
+                                </Bindings>
+                            </ui:Label>
                             <ui:Label text="100%" name="RenderScaleLabel" class="option-desc"/>
                         </ui:VisualElement>
                         <ui:Slider low-value="50" high-value="100" name="RenderScaleSlider" class="option-field"/>
                     </ui:VisualElement>
                     <ui:VisualElement class="option-row">
                         <ui:VisualElement class="option-info">
-                            <ui:Label text="ANTI-ALIASING" class="option-name"/>
-                            <ui:Label text="Edge smoothing method." class="option-desc"/>
+                            <ui:Label text="ANTI-ALIASING" class="option-name">
+                                <Bindings>
+                                    <UnityEngine.Localization.LocalizedString property="text" table="Options" entry="ANTI-ALIASING"/>
+                                </Bindings>
+                            </ui:Label>
+                            <ui:Label text="Edge smoothing method." class="option-desc">
+                                <Bindings>
+                                    <UnityEngine.Localization.LocalizedString property="text" table="Options" entry="Edge smoothing method."/>
+                                </Bindings>
+                            </ui:Label>
                         </ui:VisualElement>
                         <ui:DropdownField name="AntialiasingDropdown" class="option-field modern-dropdown"/>
                     </ui:VisualElement>
                     <ui:VisualElement class="option-row">
                         <ui:VisualElement class="option-info">
-                            <ui:Label text="SHADOWS" class="option-name"/>
-                            <ui:Label text="Shadow quality." class="option-desc"/>
+                            <ui:Label text="SHADOWS" class="option-name">
+                                <Bindings>
+                                    <UnityEngine.Localization.LocalizedString property="text" table="Options" entry="SHADOWS"/>
+                                </Bindings>
+                            </ui:Label>
+                            <ui:Label text="Shadow quality." class="option-desc">
+                                <Bindings>
+                                    <UnityEngine.Localization.LocalizedString property="text" table="Options" entry="Shadow quality."/>
+                                </Bindings>
+                            </ui:Label>
                         </ui:VisualElement>
                         <ui:DropdownField name="ShadowsDropdown" class="option-field modern-dropdown"/>
                     </ui:VisualElement>
                     <ui:VisualElement class="option-row">
                         <ui:VisualElement class="option-info">
-                            <ui:Label text="AMBIENT OCCLUSION" class="option-name"/>
-                            <ui:Label text="Soft contact shadows in corners and creases." class="option-desc"/>
+                            <ui:Label text="AMBIENT OCCLUSION" class="option-name">
+                                <Bindings>
+                                    <UnityEngine.Localization.LocalizedString property="text" table="Options" entry="AMBIENT OCCLUSION"/>
+                                </Bindings>
+                            </ui:Label>
+                            <ui:Label text="Soft contact shadows in corners and creases." class="option-desc">
+                                <Bindings>
+                                    <UnityEngine.Localization.LocalizedString property="text" table="Options" entry="Soft contact shadows in corners and creases."/>
+                                </Bindings>
+                            </ui:Label>
                         </ui:VisualElement>
                         <ui:Toggle name="AmbientOcclusionToggle" class="option-field modern-toggle-rect"/>
                     </ui:VisualElement>
                     <ui:VisualElement class="option-row">
                         <ui:VisualElement class="option-info">
-                            <ui:Label text="TEXTURES" class="option-name"/>
-                            <ui:Label text="Texture resolution. Higher values use more video memory." class="option-desc"/>
+                            <ui:Label text="TEXTURES" class="option-name">
+                                <Bindings>
+                                    <UnityEngine.Localization.LocalizedString property="text" table="Options" entry="TEXTURES"/>
+                                </Bindings>
+                            </ui:Label>
+                            <ui:Label text="Texture resolution. Higher values use more video memory." class="option-desc">
+                                <Bindings>
+                                    <UnityEngine.Localization.LocalizedString property="text" table="Options" entry="Texture resolution. Higher values use more video memory."/>
+                                </Bindings>
+                            </ui:Label>
                         </ui:VisualElement>
                         <ui:DropdownField name="TexturesDropdown" class="option-field modern-dropdown"/>
                     </ui:VisualElement>
                     <ui:VisualElement class="option-row">
                         <ui:VisualElement class="option-info">
-                            <ui:Label text="THEME" class="option-name"/>
-                            <ui:Label text="Interface color theme." class="option-desc"/>
+                            <ui:Label text="THEME" class="option-name">
+                                <Bindings>
+                                    <UnityEngine.Localization.LocalizedString property="text" table="Options" entry="THEME"/>
+                                </Bindings>
+                            </ui:Label>
+                            <ui:Label text="Interface color theme." class="option-desc">
+                                <Bindings>
+                                    <UnityEngine.Localization.LocalizedString property="text" table="Options" entry="Interface color theme."/>
+                                </Bindings>
+                            </ui:Label>
                         </ui:VisualElement>
                         <ui:DropdownField name="ThemeDropdown" class="option-field modern-dropdown"/>
                     </ui:VisualElement>
@@ -110,35 +241,55 @@
                     <ui:VisualElement name="AudioSection" style="display: none;">
                     <ui:VisualElement class="option-row">
                         <ui:VisualElement class="option-info">
-                            <ui:Label text="MASTER VOLUME" class="option-name"/>
+                            <ui:Label text="MASTER VOLUME" class="option-name">
+                                <Bindings>
+                                    <UnityEngine.Localization.LocalizedString property="text" table="Options" entry="MASTER VOLUME"/>
+                                </Bindings>
+                            </ui:Label>
                             <ui:Label text="Global volume of the game." name="MasterVolumeLabel" class="option-desc"/>
                         </ui:VisualElement>
                         <ui:Slider low-value="0" high-value="1" name="MasterVolumeSlider" class="option-field"/>
                     </ui:VisualElement>
                     <ui:VisualElement class="option-row">
                         <ui:VisualElement class="option-info">
-                            <ui:Label text="MUSIC VOLUME" class="option-name"/>
+                            <ui:Label text="MUSIC VOLUME" class="option-name">
+                                <Bindings>
+                                    <UnityEngine.Localization.LocalizedString property="text" table="Options" entry="MUSIC VOLUME"/>
+                                </Bindings>
+                            </ui:Label>
                             <ui:Label text="Music volume." name="MusicVolumeLabel" class="option-desc"/>
                         </ui:VisualElement>
                         <ui:Slider low-value="0" high-value="1" name="MusicVolumeSlider" class="option-field"/>
                     </ui:VisualElement>
                     <ui:VisualElement class="option-row">
                         <ui:VisualElement class="option-info">
-                            <ui:Label text="EFFECTS VOLUME" class="option-name"/>
+                            <ui:Label text="EFFECTS VOLUME" class="option-name">
+                                <Bindings>
+                                    <UnityEngine.Localization.LocalizedString property="text" table="Options" entry="EFFECTS VOLUME"/>
+                                </Bindings>
+                            </ui:Label>
                             <ui:Label text="Sound effects volume." name="EffectVolumeLabel" class="option-desc"/>
                         </ui:VisualElement>
                         <ui:Slider low-value="0" high-value="1" name="EffectVolumeSlider" class="option-field"/>
                     </ui:VisualElement>
                     <ui:VisualElement class="option-row">
                         <ui:VisualElement class="option-info">
-                            <ui:Label text="VOICE VOLUME" class="option-name"/>
+                            <ui:Label text="VOICE VOLUME" class="option-name">
+                                <Bindings>
+                                    <UnityEngine.Localization.LocalizedString property="text" table="Options" entry="VOICE VOLUME"/>
+                                </Bindings>
+                            </ui:Label>
                             <ui:Label text="Voice chat volume." name="VoiceVolumeLabel" class="option-desc"/>
                         </ui:VisualElement>
                         <ui:Slider low-value="0" high-value="1" name="VoiceVolumeSlider" class="option-field"/>
                     </ui:VisualElement>
                     <ui:VisualElement class="option-row">
                         <ui:VisualElement class="option-info">
-                            <ui:Label text="INTERFACE VOLUME" class="option-name"/>
+                            <ui:Label text="INTERFACE VOLUME" class="option-name">
+                                <Bindings>
+                                    <UnityEngine.Localization.LocalizedString property="text" table="Options" entry="INTERFACE VOLUME"/>
+                                </Bindings>
+                            </ui:Label>
                             <ui:Label text="UI sounds volume." name="InterfaceVolumeLabel" class="option-desc"/>
                         </ui:VisualElement>
                         <ui:Slider low-value="0" high-value="1" name="InterfaceVolumeSlider" class="option-field"/>
@@ -147,31 +298,96 @@
                     <ui:VisualElement name="ControlsSection" style="display: none;">
                     <ui:VisualElement class="option-row">
                         <ui:VisualElement class="option-info">
-                            <ui:Label text="MOUSE SENSITIVITY" class="option-name"/>
+                            <ui:Label text="MOUSE SENSITIVITY" class="option-name">
+                                <Bindings>
+                                    <UnityEngine.Localization.LocalizedString property="text" table="Options" entry="MOUSE SENSITIVITY"/>
+                                </Bindings>
+                            </ui:Label>
                             <ui:Label text="1.00" name="SensitivityLabel" class="option-desc"/>
                         </ui:VisualElement>
                         <ui:Slider low-value="0.1" high-value="3" name="SensitivitySlider" class="option-field"/>
                     </ui:VisualElement>
                     <ui:VisualElement class="option-row">
                         <ui:VisualElement class="option-info">
-                            <ui:Label text="INVERT Y AXIS" class="option-name"/>
-                            <ui:Label text="Moving up looks down." class="option-desc"/>
+                            <ui:Label text="INVERT Y AXIS" class="option-name">
+                                <Bindings>
+                                    <UnityEngine.Localization.LocalizedString property="text" table="Options" entry="INVERT Y AXIS"/>
+                                </Bindings>
+                            </ui:Label>
+                            <ui:Label text="Moving up looks down." class="option-desc">
+                                <Bindings>
+                                    <UnityEngine.Localization.LocalizedString property="text" table="Options" entry="Moving up looks down."/>
+                                </Bindings>
+                            </ui:Label>
                         </ui:VisualElement>
                         <ui:Toggle name="InvertYToggle" class="option-field modern-toggle-rect"/>
                     </ui:VisualElement>
                     <ui:VisualElement name="BindingsList"/>
                     </ui:VisualElement>
-                    <ui:VisualElement name="NetworkSection" style="display: none;"/>
+                    <ui:VisualElement name="NetworkSection" style="display: none;">
+                    <ui:VisualElement class="option-row">
+                        <ui:VisualElement class="option-info">
+                            <ui:Label text="MAXIMUM PING" class="option-name">
+                                <Bindings>
+                                    <UnityEngine.Localization.LocalizedString property="text" table="Options" entry="MAXIMUM PING"/>
+                                </Bindings>
+                            </ui:Label>
+                            <ui:Label text="Hides rooms that are too far away." class="option-desc">
+                                <Bindings>
+                                    <UnityEngine.Localization.LocalizedString property="text" table="Options" entry="Hides rooms that are too far away."/>
+                                </Bindings>
+                            </ui:Label>
+                        </ui:VisualElement>
+                        <ui:DropdownField name="MaxPingDropdown" class="option-field modern-dropdown"/>
+                    </ui:VisualElement>
+                    <ui:VisualElement class="option-row">
+                        <ui:VisualElement class="option-info">
+                            <ui:Label text="CONNECTION INFO" class="option-name">
+                                <Bindings>
+                                    <UnityEngine.Localization.LocalizedString property="text" table="Options" entry="CONNECTION INFO"/>
+                                </Bindings>
+                            </ui:Label>
+                            <ui:Label text="Shows ping and packet loss in rooms and matches." class="option-desc">
+                                <Bindings>
+                                    <UnityEngine.Localization.LocalizedString property="text" table="Options" entry="Shows ping and packet loss in rooms and matches."/>
+                                </Bindings>
+                            </ui:Label>
+                        </ui:VisualElement>
+                        <ui:Toggle name="ShowStatsToggle" class="option-field modern-toggle-rect"/>
+                    </ui:VisualElement>
+                    <ui:VisualElement class="option-row">
+                        <ui:VisualElement class="option-info">
+                            <ui:Label text="STEAM REGION" class="option-name">
+                                <Bindings>
+                                    <UnityEngine.Localization.LocalizedString property="text" table="Options" entry="STEAM REGION"/>
+                                </Bindings>
+                            </ui:Label>
+                            <ui:Label text="Measuring..." name="RegionLabel" class="option-desc"/>
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+                    </ui:VisualElement>
                 </ui:ScrollView>
                 <ui:VisualElement class="options-action-footer">
-                    <ui:Button text="RESTORE DEFAULTS" name="RestoreButton" class="btn-flat btn-outline"/>
-                    <ui:Button text="APPLY CHANGES" name="ApplyButton" class="btn-flat btn-accent" style="padding-left: 15px;"/>
+                    <ui:Button text="RESTORE DEFAULTS" name="RestoreButton" class="btn-flat btn-outline">
+                        <Bindings>
+                            <UnityEngine.Localization.LocalizedString property="text" table="Options" entry="RESTORE DEFAULTS"/>
+                        </Bindings>
+                    </ui:Button>
+                    <ui:Button text="APPLY CHANGES" name="ApplyButton" class="btn-flat btn-accent" style="padding-left: 15px;">
+                        <Bindings>
+                            <UnityEngine.Localization.LocalizedString property="text" table="Options" entry="APPLY CHANGES"/>
+                        </Bindings>
+                    </ui:Button>
                 </ui:VisualElement>
             </ui:VisualElement>
         </ui:VisualElement>
         <ui:VisualElement name="RebindOverlay" focusable="true" class="rebind-overlay" style="display: none;">
             <ui:Label text="PRESS A KEY" name="RebindLabel" class="section-header-title"/>
-            <ui:Label text="Press Escape to cancel." class="option-desc"/>
+            <ui:Label text="Press Escape to cancel." class="option-desc">
+                <Bindings>
+                    <UnityEngine.Localization.LocalizedString property="text" table="Options" entry="Press Escape to cancel."/>
+                </Bindings>
+            </ui:Label>
         </ui:VisualElement>
     </ui:VisualElement>
 </ui:UXML>

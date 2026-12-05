@@ -1,0 +1,83 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: Room_tr
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.StringTable
+  m_LocaleId:
+    m_Code: tr
+  m_SharedData: {fileID: 11400000, guid: 761b38d552db8414b95c71fe7bcf3b8d, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 349024256
+    m_Localized: BEKLEME ODASI
+    m_Metadata:
+      m_Items: []
+  - m_Id: 369995776
+    m_Localized: 'OYUNCULAR: {0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 369995777
+    m_Localized: AYRIL
+    m_Metadata:
+      m_Items: []
+  - m_Id: 369995778
+    m_Localized: DAVET ET
+    m_Metadata:
+      m_Items: []
+  - m_Id: 369995779
+    m_Localized: HAZIR
+    m_Metadata:
+      m_Items: []
+  - m_Id: 369995780
+    m_Localized: "HAZIR DE\u011E\u0130L"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 369995781
+    m_Localized: "MA\xC7I BA\u015ELAT"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 369995782
+    m_Localized: KURUCU
+    m_Metadata:
+      m_Items: []
+  - m_Id: 369995783
+    m_Localized: TAKIM {0}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 369995784
+    m_Localized: AT
+    m_Metadata:
+      m_Items: []
+  - m_Id: 369995785
+    m_Localized: '{0} (SEN)'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 369995786
+    m_Localized: Oyuncu {0}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 369995787
+    m_Localized: "ODAYA D\xD6N"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 369995788
+    m_Localized: PING {0} ms
+    m_Metadata:
+      m_Items: []
+  - m_Id: 369995789
+    m_Localized: KAYIP %{0}
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

@@ -1,0 +1,385 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: Options_ru
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.StringTable
+  m_LocaleId:
+    m_Code: ru
+  m_SharedData: {fileID: 11400000, guid: 9284b49cc35ddcb47bd2d378e6344df0, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 336441344
+    m_Localized: "\u041D\u0410\u0421\u0422\u0420\u041E\u0419\u041A\u0418"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 353218560
+    m_Localized: "\u0412\u0418\u0414\u0415\u041E"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 353218561
+    m_Localized: "\u0417\u0412\u0423\u041A"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 353218562
+    m_Localized: "\u0423\u041F\u0420\u0410\u0412\u041B\u0415\u041D\u0418\u0415"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 353218563
+    m_Localized: "\u0421\u0415\u0422\u042C"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 353218564
+    m_Localized: "\u041D\u0410\u0417\u0410\u0414"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 353218565
+    m_Localized: "\u041D\u0410\u0421\u0422\u0420\u041E\u0419\u041A\u0418 \u0412\u0418\u0414\u0415\u041E"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 353218566
+    m_Localized: "\u041D\u0410\u0421\u0422\u0420\u041E\u0419\u041A\u0418 \u0417\u0412\u0423\u041A\u0410"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 353218567
+    m_Localized: "\u041D\u0410\u0421\u0422\u0420\u041E\u0419\u041A\u0418 \u0423\u041F\u0420\u0410\u0412\u041B\u0415\u041D\u0418\u042F"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 353218568
+    m_Localized: "\u041D\u0410\u0421\u0422\u0420\u041E\u0419\u041A\u0418 \u0421\u0415\u0422\u0418"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412864
+    m_Localized: "\u042F\u0417\u042B\u041A"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412865
+    m_Localized: "\u042F\u0437\u044B\u043A \u0442\u0435\u043A\u0441\u0442\u0430 \u0432
+      \u0438\u0433\u0440\u0435."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412866
+    m_Localized: "\u0420\u0415\u0416\u0418\u041C \u042D\u041A\u0420\u0410\u041D\u0410"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412867
+    m_Localized: "\u041E\u043F\u0440\u0435\u0434\u0435\u043B\u044F\u0435\u0442, \u043A\u0430\u043A
+      \u043E\u0442\u043E\u0431\u0440\u0430\u0436\u0430\u0435\u0442\u0441\u044F \u043E\u043A\u043D\u043E
+      \u0438\u0433\u0440\u044B."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412868
+    m_Localized: "\u041A\u0410\u0427\u0415\u0421\u0422\u0412\u041E"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412869
+    m_Localized: "\u041E\u0431\u0449\u0438\u0439 \u0443\u0440\u043E\u0432\u0435\u043D\u044C
+      \u043A\u0430\u0447\u0435\u0441\u0442\u0432\u0430 \u0433\u0440\u0430\u0444\u0438\u043A\u0438."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412870
+    m_Localized: "\u0420\u0410\u0417\u0420\u0415\u0428\u0415\u041D\u0418\u0415"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412871
+    m_Localized: "\u0420\u0430\u0437\u0440\u0435\u0448\u0435\u043D\u0438\u0435 \u044D\u043A\u0440\u0430\u043D\u0430."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412872
+    m_Localized: "\u041F\u041E\u041B\u041D\u042B\u0419 \u042D\u041A\u0420\u0410\u041D"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412873
+    m_Localized: "\u0417\u0430\u043F\u0443\u0441\u043A\u0430\u0435\u0442 \u0438\u0433\u0440\u0443
+      \u043D\u0430 \u0432\u0435\u0441\u044C \u044D\u043A\u0440\u0430\u043D."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412874
+    m_Localized: "\u0412\u0415\u0420\u0422. \u0421\u0418\u041D\u0425\u0420\u041E\u041D\u0418\u0417\u0410\u0426\u0418\u042F"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412875
+    m_Localized: "\u0421\u0438\u043D\u0445\u0440\u043E\u043D\u0438\u0437\u0438\u0440\u0443\u0435\u0442
+      \u0447\u0430\u0441\u0442\u043E\u0442\u0443 \u043A\u0430\u0434\u0440\u043E\u0432
+      \u0441 \u043C\u043E\u043D\u0438\u0442\u043E\u0440\u043E\u043C."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412876
+    m_Localized: "\u041B\u0418\u041C\u0418\u0422 \u041A\u0410\u0414\u0420\u041E\u0412"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412877
+    m_Localized: "\u041C\u0430\u043A\u0441\u0438\u043C\u0443\u043C \u043A\u0430\u0434\u0440\u043E\u0432
+      \u0432 \u0441\u0435\u043A\u0443\u043D\u0434\u0443. \u0414\u0435\u0439\u0441\u0442\u0432\u0443\u0435\u0442
+      \u0442\u043E\u043B\u044C\u043A\u043E \u0431\u0435\u0437 \u0432\u0435\u0440\u0442\u0438\u043A\u0430\u043B\u044C\u043D\u043E\u0439
+      \u0441\u0438\u043D\u0445\u0440\u043E\u043D\u0438\u0437\u0430\u0446\u0438\u0438."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412878
+    m_Localized: "\u041C\u0410\u0421\u0428\u0422\u0410\u0411 \u0420\u0415\u041D\u0414\u0415\u0420\u0418\u041D\u0413\u0410"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412879
+    m_Localized: "\u0421\u0413\u041B\u0410\u0416\u0418\u0412\u0410\u041D\u0418\u0415"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412880
+    m_Localized: "\u041C\u0435\u0442\u043E\u0434 \u0441\u0433\u043B\u0430\u0436\u0438\u0432\u0430\u043D\u0438\u044F
+      \u043A\u0440\u0430\u0451\u0432."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412881
+    m_Localized: "\u0422\u0415\u041D\u0418"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412882
+    m_Localized: "\u041A\u0430\u0447\u0435\u0441\u0442\u0432\u043E \u0442\u0435\u043D\u0435\u0439."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412883
+    m_Localized: "\u0417\u0410\u0422\u0415\u041D\u0415\u041D\u0418\u0415 \u041E\u041A\u0420\u0423\u0416\u0415\u041D\u0418\u042F"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412884
+    m_Localized: "\u041C\u044F\u0433\u043A\u0438\u0435 \u0442\u0435\u043D\u0438 \u0432
+      \u0443\u0433\u043B\u0430\u0445 \u0438 \u0441\u043A\u043B\u0430\u0434\u043A\u0430\u0445."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412885
+    m_Localized: "\u0422\u0415\u041A\u0421\u0422\u0423\u0420\u042B"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412886
+    m_Localized: "\u0420\u0430\u0437\u0440\u0435\u0448\u0435\u043D\u0438\u0435 \u0442\u0435\u043A\u0441\u0442\u0443\u0440.
+      \u0412\u044B\u0441\u043E\u043A\u0438\u0435 \u0437\u043D\u0430\u0447\u0435\u043D\u0438\u044F
+      \u0437\u0430\u043D\u0438\u043C\u0430\u044E\u0442 \u0431\u043E\u043B\u044C\u0448\u0435
+      \u0432\u0438\u0434\u0435\u043E\u043F\u0430\u043C\u044F\u0442\u0438."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412887
+    m_Localized: "\u0422\u0415\u041C\u0410"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412888
+    m_Localized: "\u0426\u0432\u0435\u0442\u043E\u0432\u0430\u044F \u0442\u0435\u043C\u0430
+      \u0438\u043D\u0442\u0435\u0440\u0444\u0435\u0439\u0441\u0430."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412889
+    m_Localized: "\u041E\u0411\u0429\u0410\u042F \u0413\u0420\u041E\u041C\u041A\u041E\u0421\u0422\u042C"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412890
+    m_Localized: "\u0413\u0420\u041E\u041C\u041A\u041E\u0421\u0422\u042C \u041C\u0423\u0417\u042B\u041A\u0418"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412891
+    m_Localized: "\u0413\u0420\u041E\u041C\u041A\u041E\u0421\u0422\u042C \u042D\u0424\u0424\u0415\u041A\u0422\u041E\u0412"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412892
+    m_Localized: "\u0413\u0420\u041E\u041C\u041A\u041E\u0421\u0422\u042C \u0413\u041E\u041B\u041E\u0421\u0410"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412893
+    m_Localized: "\u0413\u0420\u041E\u041C\u041A\u041E\u0421\u0422\u042C \u0418\u041D\u0422\u0415\u0420\u0424\u0415\u0419\u0421\u0410"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412894
+    m_Localized: "\u0427\u0423\u0412\u0421\u0422\u0412\u0418\u0422\u0415\u041B\u042C\u041D\u041E\u0421\u0422\u042C
+      \u041C\u042B\u0428\u0418"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412895
+    m_Localized: "\u0418\u041D\u0412\u0415\u0420\u0421\u0418\u042F \u041E\u0421\u0418
+      Y"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412896
+    m_Localized: "\u0414\u0432\u0438\u0436\u0435\u043D\u0438\u0435 \u0432\u0432\u0435\u0440\u0445
+      \u043E\u043F\u0443\u0441\u043A\u0430\u0435\u0442 \u0432\u0437\u0433\u043B\u044F\u0434
+      \u0432\u043D\u0438\u0437."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412897
+    m_Localized: "\u041C\u0410\u041A\u0421\u0418\u041C\u0410\u041B\u042C\u041D\u042B\u0419
+      \u041F\u0418\u041D\u0413"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412898
+    m_Localized: "\u0421\u043A\u0440\u044B\u0432\u0430\u0435\u0442 \u0441\u043B\u0438\u0448\u043A\u043E\u043C
+      \u0443\u0434\u0430\u043B\u0451\u043D\u043D\u044B\u0435 \u043A\u043E\u043C\u043D\u0430\u0442\u044B."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412899
+    m_Localized: "\u0414\u0410\u041D\u041D\u042B\u0415 \u041E \u0421\u041E\u0415\u0414\u0418\u041D\u0415\u041D\u0418\u0418"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412900
+    m_Localized: "\u041F\u043E\u043A\u0430\u0437\u044B\u0432\u0430\u0435\u0442 \u043F\u0438\u043D\u0433
+      \u0438 \u043F\u043E\u0442\u0435\u0440\u044E \u043F\u0430\u043A\u0435\u0442\u043E\u0432
+      \u0432 \u043A\u043E\u043C\u043D\u0430\u0442\u0430\u0445 \u0438 \u0438\u0433\u0440\u0430\u0445."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412901
+    m_Localized: "\u0420\u0415\u0413\u0418\u041E\u041D STEAM"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412902
+    m_Localized: "\u0418\u0437\u043C\u0435\u0440\u0435\u043D\u0438\u0435..."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412903
+    m_Localized: "\u041D\u0435\u0438\u0437\u0432\u0435\u0441\u0442\u043D\u043E"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412904
+    m_Localized: "\u041B\u043E\u043A\u0430\u043B\u044C\u043D\u043E"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412905
+    m_Localized: "Steam \u043D\u0435 \u0437\u0430\u043F\u0443\u0449\u0435\u043D"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412906
+    m_Localized: "\u0421\u0411\u0420\u041E\u0421\u0418\u0422\u042C \u041D\u0410\u0421\u0422\u0420\u041E\u0419\u041A\u0418"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412907
+    m_Localized: "\u041F\u0420\u0418\u041C\u0415\u041D\u0418\u0422\u042C"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412908
+    m_Localized: "\u041D\u0410\u0416\u041C\u0418\u0422\u0415 \u041A\u041B\u0410\u0412\u0418\u0428\u0423
+      \u0414\u041B\u042F: {0}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412909
+    m_Localized: "\u041D\u0430\u0436\u043C\u0438\u0442\u0435 Escape \u0434\u043B\u044F
+      \u043E\u0442\u043C\u0435\u043D\u044B."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412910
+    m_Localized: "\u041F\u043E\u043B\u043D\u044B\u0439 \u044D\u043A\u0440\u0430\u043D"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412911
+    m_Localized: "\u0411\u0435\u0437 \u0440\u0430\u043C\u043A\u0438"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412912
+    m_Localized: "\u0412 \u043E\u043A\u043D\u0435"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412913
+    m_Localized: "\u0411\u0435\u0437 \u043E\u0433\u0440\u0430\u043D\u0438\u0447\u0435\u043D\u0438\u0439"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412914
+    m_Localized: "\u0412\u044B\u043A\u043B."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412915
+    m_Localized: "\u041E\u0447\u0435\u043D\u044C \u043D\u0438\u0437\u043A\u043E\u0435"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412916
+    m_Localized: "\u041D\u0438\u0437\u043A\u043E\u0435"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412917
+    m_Localized: "\u0421\u0440\u0435\u0434\u043D\u0435\u0435"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412918
+    m_Localized: "\u0412\u044B\u0441\u043E\u043A\u043E\u0435"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412919
+    m_Localized: "\u041E\u0447\u0435\u043D\u044C \u0432\u044B\u0441\u043E\u043A\u043E\u0435"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412920
+    m_Localized: "\u0423\u043B\u044C\u0442\u0440\u0430"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412921
+    m_Localized: "\u0414\u0440\u0443\u0433\u043E\u0435"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412922
+    m_Localized: "\u0412\u041F\u0415\u0420\u0401\u0414"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412923
+    m_Localized: "\u041D\u0410\u0417\u0410\u0414"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412924
+    m_Localized: "\u0412\u041B\u0415\u0412\u041E"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412925
+    m_Localized: "\u0412\u041F\u0420\u0410\u0412\u041E"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412926
+    m_Localized: "\u041F\u0420\u042B\u0416\u041E\u041A"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412927
+    m_Localized: "\u0411\u0415\u0413"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412928
+    m_Localized: "\u041F\u0420\u0418\u0421\u0415\u0421\u0422\u042C"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412929
+    m_Localized: "\u0412\u0417\u0410\u0418\u041C\u041E\u0414\u0415\u0419\u0421\u0422\u0412\u0418\u0415"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412930
+    m_Localized: "\u0410\u0422\u0410\u041A\u0410"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412931
+    m_Localized: "\u041F\u0420\u0418\u0426\u0415\u041B"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412932
+    m_Localized: "\u041F\u0415\u0420\u0415\u0417\u0410\u0420\u042F\u0414\u041A\u0410"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412933
+    m_Localized: "\u041D\u0410\u0421\u0422\u0420\u041E\u0419\u041A\u0418 \u041F\u0420\u0418\u041C\u0415\u041D\u0415\u041D\u042B"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412934
+    m_Localized: "\u0412\u0430\u0448\u0438 \u043D\u0430\u0441\u0442\u0440\u043E\u0439\u043A\u0438
+      \u0441\u043E\u0445\u0440\u0430\u043D\u0435\u043D\u044B"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412935
+    m_Localized: "\u041D\u0410\u0421\u0422\u0420\u041E\u0419\u041A\u0418 \u0421\u0411\u0420\u041E\u0428\u0415\u041D\u042B"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412936
+    m_Localized: "\u0412 \u044D\u0442\u043E\u043C \u0440\u0430\u0437\u0434\u0435\u043B\u0435
+      \u0432\u043E\u0441\u0441\u0442\u0430\u043D\u043E\u0432\u043B\u0435\u043D\u044B
+      \u0440\u0435\u043A\u043E\u043C\u0435\u043D\u0434\u0443\u0435\u043C\u044B\u0435
+      \u0437\u043D\u0430\u0447\u0435\u043D\u0438\u044F"
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

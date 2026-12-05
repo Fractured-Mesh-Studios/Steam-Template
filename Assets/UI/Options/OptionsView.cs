@@ -3,6 +3,8 @@ using System.Collections.Generic;
 using System.Linq;
 using UnityEngine;
 using UnityEngine.InputSystem;
+using UnityEngine.Localization;
+using UnityEngine.Localization.Settings;
 using UnityEngine.UIElements;
 using CoreEngine;
 
@@ -33,6 +35,11 @@ namespace UI
             ("Unlimited", -1), ("30 FPS", 30), ("60 FPS", 60), ("120 FPS", 120), ("144 FPS", 144), ("240 FPS", 240),
         };
 
+        private static readonly (string name, int ping)[] PingLimits =
+        {
+            ("Unlimited", 0), ("50 ms", 50), ("100 ms", 100), ("150 ms", 150), ("250 ms", 250),
+        };
+
         private static readonly (AudioCategory category, string name)[] Volumes =
         {
             (AudioCategory.Master, "MasterVolume"),
@@ -50,6 +57,7 @@ namespace UI
         private ThemeService themeService => ServiceLocator.GetService<ThemeService>();
 
         #region UI Elements
+        private DropdownField languageDropdown => GetElement<DropdownField>("LanguageDropdown");
         private DropdownField displayModeDropdown => GetElement<DropdownField>("DisplayModeDropdown");
         private DropdownField qualityDropdown => GetElement<DropdownField>("QualityDropdown");
         private DropdownField resolutionDropdown => GetElement<DropdownField>("ResolutionDropdown");
@@ -66,6 +74,9 @@ namespace UI
         private Slider sensitivitySlider => GetElement<Slider>("SensitivitySlider");
         private Label sensitivityLabel => GetElement<Label>("SensitivityLabel");
         private Toggle invertYToggle => GetElement<Toggle>("InvertYToggle");
+        private DropdownField maxPingDropdown => GetElement<DropdownField>("MaxPingDropdown");
+        private Toggle showStatsToggle => GetElement<Toggle>("ShowStatsToggle");
+        private Label regionLabel => GetElement<Label>("RegionLabel");
         private VisualElement rebindOverlay => GetElement<VisualElement>("RebindOverlay");
         #endregion
 
@@ -81,14 +92,28 @@ namespace UI
             RefreshAll();
             BindCallbacks();
             ShowTab(0);
+            LocalizationSettings.SelectedLocaleChanged += OnLanguageChanged;
         }
 
         public override void OnDisableSafe()
         {
+            LocalizationSettings.SelectedLocaleChanged -= OnLanguageChanged;
             ControlsOptions.CancelRebind();
             foreach (Action unbind in unbinders) unbind();
             unbinders.Clear();
             PlayerPrefs.Save();
+        }
+
+        private static string Translate(string text, params object[] args) => L10n.Get("Options", text, args);
+
+        private static List<string> Translate(IEnumerable<string> texts) => texts.Select(t => Translate(t)).ToList();
+
+        private void OnLanguageChanged(Locale language)
+        {
+            InitializeChoices();
+            CreateBindingRows();
+            RefreshAll();
+            ShowTab(currentTab);
         }
 
         #region Initialization
@@ -106,11 +131,15 @@ namespace UI
             resolutionDropdown.choices = resolutions.Select(r => $"{r.x} x {r.y}").ToList();
             resolutionDropdown.SetValueWithoutNotify(resolutionDropdown.choices[resolutions.IndexOf(current)]);
 
-            displayModeDropdown.choices = DisplayModes.Select(d => d.name).ToList();
-            antialiasingDropdown.choices = AntiAliasingNames;
-            shadowsDropdown.choices = ShadowNames;
-            texturesDropdown.choices = TextureNames;
-            frameLimitDropdown.choices = FrameLimits.Select(f => f.name).ToList();
+            languageDropdown.choices = L10n.Languages.Select(l => l.LocaleName).ToList();
+            languageDropdown.SetValueWithoutNotify(L10n.Language.LocaleName);
+
+            displayModeDropdown.choices = Translate(DisplayModes.Select(d => d.name));
+            antialiasingDropdown.choices = Translate(AntiAliasingNames);
+            shadowsDropdown.choices = Translate(ShadowNames);
+            texturesDropdown.choices = Translate(TextureNames);
+            frameLimitDropdown.choices = Translate(FrameLimits.Select(f => f.name));
+            maxPingDropdown.choices = Translate(PingLimits.Select(p => p.name));
         }
 
         private void BindCallbacks()
@@ -124,6 +153,7 @@ namespace UI
             BindClick("ApplyButton", OnApplyClick);
             BindClick("RestoreButton", OnRestoreClick);
 
+            BindDropdown(languageDropdown, i => L10n.Language = L10n.Languages[i]);
             BindDropdown(qualityDropdown, i => { if (i < QualitySettings.count) GraphicsOptions.Quality = i; });
             BindDropdown(antialiasingDropdown, i => GraphicsOptions.AntiAliasing = (AntiAliasingOption)i);
             BindDropdown(shadowsDropdown, i => GraphicsOptions.Shadows = (ShadowOption)i);
@@ -139,6 +169,11 @@ namespace UI
 
             Bind<float>(sensitivitySlider, value => { ControlsOptions.MouseSensitivity = value; RefreshControls(); });
             Bind<bool>(invertYToggle, value => ControlsOptions.InvertY = value);
+
+            BindDropdown(maxPingDropdown, i => NetworkOptions.MaxPing = PingLimits[i].ping);
+            Bind<bool>(showStatsToggle, value => NetworkOptions.ShowStats = value);
+            IVisualElementScheduledItem region = regionLabel.schedule.Execute(() => regionLabel.text = NetworkStats.Region).Every(1000);
+            unbinders.Add(region.Pause);
 
             foreach (var (category, name) in Volumes)
             {
@@ -162,7 +197,7 @@ namespace UI
                 var row = new VisualElement();
                 row.AddToClassList("option-row");
 
-                var title = new Label(label.ToUpperInvariant());
+                var title = new Label(Translate(label.ToUpperInvariant()));
                 title.AddToClassList("option-name");
                 row.Add(title);
 
@@ -211,6 +246,14 @@ namespace UI
             RefreshTheme();
             RefreshAudio();
             RefreshControls();
+            RefreshNetwork();
+        }
+
+        private void RefreshNetwork()
+        {
+            int limit = Mathf.Max(0, Array.FindIndex(PingLimits, p => p.ping == NetworkOptions.MaxPing));
+            maxPingDropdown.SetValueWithoutNotify(maxPingDropdown.choices[limit]);
+            showStatsToggle.SetValueWithoutNotify(NetworkOptions.ShowStats);
         }
 
         private void RefreshControls()
@@ -224,22 +267,22 @@ namespace UI
 
         private void RefreshGraphics()
         {
-            List<string> qualityNames = QualitySettings.names.ToList();
+            List<string> qualityNames = Translate(QualitySettings.names);
             bool custom = GraphicsOptions.IsCustom;
-            if (custom) qualityNames.Add(CUSTOM_QUALITY);
+            if (custom) qualityNames.Add(Translate(CUSTOM_QUALITY));
             qualityDropdown.choices = qualityNames;
-            qualityDropdown.SetValueWithoutNotify(custom ? CUSTOM_QUALITY : qualityNames[GraphicsOptions.Quality]);
+            qualityDropdown.SetValueWithoutNotify(custom ? qualityNames.Last() : qualityNames[GraphicsOptions.Quality]);
 
-            antialiasingDropdown.SetValueWithoutNotify(AntiAliasingNames[(int)GraphicsOptions.AntiAliasing]);
-            shadowsDropdown.SetValueWithoutNotify(ShadowNames[(int)GraphicsOptions.Shadows]);
-            texturesDropdown.SetValueWithoutNotify(TextureNames[(int)GraphicsOptions.Textures]);
+            antialiasingDropdown.SetValueWithoutNotify(antialiasingDropdown.choices[(int)GraphicsOptions.AntiAliasing]);
+            shadowsDropdown.SetValueWithoutNotify(shadowsDropdown.choices[(int)GraphicsOptions.Shadows]);
+            texturesDropdown.SetValueWithoutNotify(texturesDropdown.choices[(int)GraphicsOptions.Textures]);
             ambientOcclusionToggle.SetValueWithoutNotify(GraphicsOptions.AmbientOcclusion);
             renderScaleSlider.SetValueWithoutNotify(GraphicsOptions.RenderScale);
             renderScaleLabel.text = $"{GraphicsOptions.RenderScale}%";
 
             vsyncToggle.SetValueWithoutNotify(GraphicsOptions.VSync);
             int limit = Mathf.Max(0, Array.FindIndex(FrameLimits, f => f.fps == GraphicsOptions.FrameLimit));
-            frameLimitDropdown.SetValueWithoutNotify(FrameLimits[limit].name);
+            frameLimitDropdown.SetValueWithoutNotify(frameLimitDropdown.choices[limit]);
             frameLimitDropdown.SetEnabled(!GraphicsOptions.VSync);
         }
 
@@ -247,7 +290,7 @@ namespace UI
         {
             if (mode == FullScreenMode.MaximizedWindow) mode = FullScreenMode.Windowed;
             int index = Mathf.Max(0, Array.FindIndex(DisplayModes, d => d.mode == mode));
-            displayModeDropdown.SetValueWithoutNotify(DisplayModes[index].name);
+            displayModeDropdown.SetValueWithoutNotify(displayModeDropdown.choices[index]);
             fullscreenToggle.SetValueWithoutNotify(mode != FullScreenMode.Windowed);
         }
 
@@ -289,7 +332,7 @@ namespace UI
                 GetElement<Button>(Tabs[i].tab).EnableInClassList(TAB_ACTIVE_CLASS, active);
                 GetElement<VisualElement>(Tabs[i].section).style.display = active ? DisplayStyle.Flex : DisplayStyle.None;
             }
-            GetElement<Label>("SectionTitle").text = Tabs[index].title;
+            GetElement<Label>("SectionTitle").text = Translate(Tabs[index].title);
         }
 
         private void SetDisplayMode(int index)
@@ -305,7 +348,7 @@ namespace UI
             if (index >= 0) Screen.SetResolution(resolutions[index].x, resolutions[index].y, DisplayModes[mode].mode);
 
             PlayerPrefs.Save();
-            notification.ShowNotification("Settings Applied", "Your settings have been saved successfully", 2f);
+            notification.ShowNotification(Translate("Settings Applied"), Translate("Your settings have been saved successfully"), 2f);
         }
 
         private void OnRestoreClick()
@@ -322,20 +365,23 @@ namespace UI
                 case "ControlsSection":
                     ControlsOptions.ResetToDefaults();
                     break;
+                case "NetworkSection":
+                    NetworkOptions.ResetToDefaults();
+                    break;
                 default:
                     return;
             }
 
             PlayerPrefs.Save();
             RefreshAll();
-            notification.ShowNotification("Defaults Restored", "This section is back to its recommended values", 2f);
+            notification.ShowNotification(Translate("Defaults Restored"), Translate("This section is back to its recommended values"), 2f);
         }
 
         private void OnRebindClick(InputAction action, int binding, string label)
         {
-            // La capa tapa la ventana para que la tecla o el clic elegido no active otro control.
+            // The overlay covers the window so the chosen key or click does not trigger another control.
             VisualElement overlay = rebindOverlay;
-            GetElement<Label>("RebindLabel").text = $"PRESS A KEY FOR {label.ToUpperInvariant()}";
+            GetElement<Label>("RebindLabel").text = Translate("PRESS A KEY FOR {0}", Translate(label.ToUpperInvariant()));
             overlay.style.display = DisplayStyle.Flex;
             overlay.Focus();
 

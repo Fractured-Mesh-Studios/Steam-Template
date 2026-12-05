@@ -7,7 +7,7 @@
     --color-bg-panel: rgba(255, 45, 45, 0.004);
     --color-bg-header: rgba(255, 45, 45, 0.009);
 
-    --color-accent: rgb(255, 45, 45); /* Rojo Sangre */
+    --color-accent: rgb(255, 45, 45); /* Blood red */
     --color-accent-hover: rgb(255, 120, 120);
 
     --color-text-main: rgb(255, 240, 240);

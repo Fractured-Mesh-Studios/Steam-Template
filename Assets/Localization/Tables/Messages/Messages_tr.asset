@@ -1,0 +1,131 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: Messages_tr
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.StringTable
+  m_LocaleId:
+    m_Code: tr
+  m_SharedData: {fileID: 11400000, guid: 8f76141ed9a6b5340976b2cae7795ca2, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 340635648
+    m_Localized: ONAYLA
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607168
+    m_Localized: "\u0130PTAL"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607169
+    m_Localized: "BA\u011ELANILIYOR"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607170
+    m_Localized: "Kat\u0131l\u0131n\u0131yor: {0}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607171
+    m_Localized: "BA\u011ELANTI KES\u0130LD\u0130"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607172
+    m_Localized: "Kurucu oday\u0131 kapatt\u0131 veya ba\u011Flant\u0131 koptu"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607173
+    m_Localized: "Kurucuya ba\u011Flan\u0131lamad\u0131"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607174
+    m_Localized: "ODA OLU\u015ETURULAMADI"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607175
+    m_Localized: KATILINAMADI
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607176
+    m_Localized: Oda dolu
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607177
+    m_Localized: "Oda art\u0131k mevcut de\u011Fil"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607178
+    m_Localized: Oda oyuncu kabul etmiyor
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607179
+    m_Localized: "Oda hen\xFCz haz\u0131r de\u011Fil, tekrar dene"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607180
+    m_Localized: "STEAM \xC7ALI\u015EMIYOR"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607181
+    m_Localized: "Steam'i a\xE7 ve oyunu yeniden ba\u015Flat"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607182
+    m_Localized: "MA\xC7 BULUNAMADI"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607183
+    m_Localized: "Daha sonra dene veya kendi odan\u0131 olu\u015Ftur"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607184
+    m_Localized: "Farkl\u0131 oyun s\xFCr\xFCm\xFC (kurucu {0}, sen {1})"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607185
+    m_Localized: "Ma\xE7 \xE7oktan ba\u015Flad\u0131"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607186
+    m_Localized: "Bu odadan at\u0131ld\u0131n"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607187
+    m_Localized: "Bu odan\u0131n Steam lobisinde de\u011Filsin"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607188
+    m_Localized: "Yanl\u0131\u015F \u015Fifre"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607189
+    m_Localized: Steam bir hata bildirdi.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607190
+    m_Localized: "A\u011F ba\u011Flant\u0131s\u0131 yok."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607191
+    m_Localized: "\u0130\u015Flem zaman a\u015F\u0131m\u0131na u\u011Frad\u0131."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607192
+    m_Localized: "Eri\u015Fim reddedildi."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607193
+    m_Localized: "S\u0131n\u0131r a\u015F\u0131ld\u0131."
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

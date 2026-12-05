@@ -1,0 +1,38 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI/LobbyView/SteamLobby.uss?fileID=7433441132597879392&amp;guid=124c12e32e3919942809f72d864b8c7e&amp;type=3#SteamLobby"/>
+    <Style src="project://database/Assets/UI/LobbyView/LobbyItem/SteamLobbyItem.uss?fileID=7433441132597879392&amp;guid=eff6c2779c649bd4c943beaf9f4bde3f&amp;type=3#SteamLobbyItem"/>
+    <Style src="project://database/Packages/com.fms.toolkit/Code/Runtime/Base/Base.uss?fileID=7433441132597879392&amp;guid=35e4a8c183d2369428f9e7564f082501&amp;type=3#Base"/>
+    <Style src="project://database/Assets/UI - Framework/Code/Runtime/Components/Dropdown/Dropdown.uss?fileID=7433441132597879392&amp;guid=77431db7e80a84948a8d535834fe8c9e&amp;type=3#Dropdown"/>
+    <ui:VisualElement class="screen-root">
+        <ui:VisualElement class="modern-header">
+            <ui:Label text="WAITING ROOM" class="main-title">
+                <Bindings>
+                    <UnityEngine.Localization.LocalizedString property="text" table="Room" entry="WAITING ROOM"/>
+                </Bindings>
+            </ui:Label>
+            <ui:Label name="Stats" class="sub-title"/>
+        </ui:VisualElement>
+        <ui:VisualElement class="browser-frame">
+            <ui:VisualElement class="table-header">
+                <ui:Label text="PLAYERS" name="PlayerCount"/>
+            </ui:VisualElement>
+            <ui:ScrollView name="Players"/>
+        </ui:VisualElement>
+        <ui:VisualElement class="modern-footer">
+            <ui:VisualElement class="actions-left">
+                <ui:Button text="LEAVE" name="Leave" class="btn-flat btn-outline btn-text">
+                    <Bindings>
+                        <UnityEngine.Localization.LocalizedString property="text" table="Room" entry="LEAVE"/>
+                    </Bindings>
+                </ui:Button>
+                <ui:Button text="INVITE" name="Invite" class="btn-flat btn-text">
+                    <Bindings>
+                        <UnityEngine.Localization.LocalizedString property="text" table="Room" entry="INVITE"/>
+                    </Bindings>
+                </ui:Button>
+                <ui:DropdownField name="Map" class="modern-dropdown mode-filter"/>
+            </ui:VisualElement>
+            <ui:Button text="READY" name="Ready" class="btn-flat btn-accent btn-text"/>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

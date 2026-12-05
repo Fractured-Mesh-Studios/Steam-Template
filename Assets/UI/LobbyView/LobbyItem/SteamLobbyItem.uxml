@@ -16,6 +16,10 @@
             <ui:Label text="12 / 16" name="Players" class="item-stat-text"/>
         </ui:VisualElement>
         <ui:Label text="45ms" name="Ping" class="item-ping-text" style="align-self: center;"/>
-        <ui:Button text="JOIN" name="Join" class="btn-flat btn-accent" style="align-self: center; -unity-text-align: middle-center;"/>
+        <ui:Button text="JOIN" name="Join" class="btn-flat btn-accent" style="align-self: center; -unity-text-align: middle-center;">
+            <Bindings>
+                <UnityEngine.Localization.LocalizedString property="text" table="Lobby" entry="JOIN"/>
+            </Bindings>
+        </ui:Button>
     </ui:VisualElement>
 </ui:UXML>

@@ -327,14 +327,14 @@ public class AudioCategoryEditorWindow : EditorWindow
     {
         if (!File.Exists(GeneratedPath))
         {
-            EditorUtility.DisplayDialog("Detectar", $"No existe {GeneratedPath}", "OK");
+            EditorUtility.DisplayDialog("Detect", $"File not found: {GeneratedPath}", "OK");
             return;
         }
         var text = File.ReadAllText(GeneratedPath);
         var match = Regex.Match(text, @"public\s+enum\s+AudioCategory\s*\{([^}]*)\}", RegexOptions.Singleline);
         if (!match.Success)
         {
-            EditorUtility.DisplayDialog("Detectar", "No se encontró la definición del enum en el archivo generado.", "OK");
+            EditorUtility.DisplayDialog("Detect", "The enum definition was not found in the generated file.", "OK");
             return;
         }
         var body = match.Groups[1].Value;

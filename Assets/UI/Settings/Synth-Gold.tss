@@ -4,21 +4,21 @@
 
 /* GlobalTheme.uss - Synth Gold */
 :root {
-    /* Colores de Fondo - Grises más neutros */
+    /* Background colors - more neutral grays */
     --color-bg-main: rgb(18, 18, 20);
     --color-bg-panel: rgba(230, 255, 80, 0.004);
     --color-bg-header: rgba(230, 255, 80, 0.012);
 
-    /* Colores de Acento - Amarillo Neón Suave */
+    /* Accent colors - soft neon yellow */
     --color-accent: rgb(210, 255, 45); 
     --color-accent-hover: rgb(235, 255, 150);
 
-    /* Colores de Texto */
+    /* Text colors */
     --color-text-main: rgb(245, 245, 240);
     --color-text-dim: rgb(110, 115, 100);
     --color-text-dark: rgb(10, 15, 0);
 
-    /* Bordes y Líneas */
+    /* Borders and lines */
     --border-subtle: rgba(210, 255, 45, 0.012);
     --border-strong: rgba(210, 255, 45, 0.069);
 

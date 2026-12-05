@@ -1,107 +1,97 @@
-using LoggerEngine;
-using System;
-using System.Collections;
+using System.Linq;
 using UnityEngine;
 using UnityEngine.UIElements;
 
 namespace UI
 {
-    [RequireComponent(typeof(SteamLobby))]
     public class SteamLobbyView : BaseView
     {
+        private const string ALL_MODES = "All modes";
+
         [SerializeField]
         private VisualTreeAsset lobbyItem;
 
-        private SteamLobby m_steamLobby;
-        protected SteamLobby steamLobby
-        {
-            get
-            {
-                if (m_steamLobby == null)
-                {
-                    m_steamLobby = GetComponent<SteamLobby>();
-                }
-                return m_steamLobby;
-            }
-        }
+        private static SteamLobby steamLobby => SteamLobby.instance;
 
         private ScrollView scroll;
-        private Button create;
-        private Button refresh;
-        private Button close;
+        private Button findMatch;
+        private DropdownField modeFilter;
+        private VisualElement passwordPrompt;
+        private TextField passwordField;
+        private Lobby selected;
 
-        public override void OnDisableSafe()
-        {
-            create.clicked -= OnClickCreateLobby;
-            refresh.clicked -= OnClickRefreshLobby;
-            close.clicked -= OnClickCloseLobby;
-        }
+        private string SelectedMode => modeFilter.index <= 0 ? "" : GameNetworkManager.instance.gameModes[modeFilter.index - 1];
 
         public override void OnEnableSafe()
         {
-            DebugClient.Log("Enabling Steam Lobby View");
-
             scroll = GetElement<ScrollView>("LobbyList");
+            findMatch = GetElement<Button>("FindMatch");
+            modeFilter = GetElement<DropdownField>("ModeFilter");
+            passwordPrompt = GetElement<VisualElement>("PasswordPrompt");
+            passwordField = GetElement<TextField>("PasswordField");
 
-            create = GetElement<Button>("Create");
-            create.clicked += OnClickCreateLobby;
+            modeFilter.choices = GameNetworkManager.instance.gameModes.Prepend(ALL_MODES).Select(m => L10n.Get("Lobby", m)).ToList();
+            modeFilter.SetValueWithoutNotify(modeFilter.choices[0]);
+            modeFilter.RegisterValueChangedCallback(_ => Refresh());
 
-            refresh = GetElement<Button>("Refresh");
-            refresh.clicked += OnClickRefreshLobby;
+            // The elements are created again every time the window opens, so there is no need to unsubscribe.
+            GetElement<Button>("Create").clicked += () => modalController.Open<CreateLobbyView>();
+            GetElement<Button>("Refresh").clicked += Refresh;
+            GetElement<Button>("Close").clicked += () => controller.Prev();
+            GetElement<Button>("PasswordCancel").clicked += () => ShowPasswordPrompt(false);
+            GetElement<Button>("PasswordJoin").clicked += () =>
+            {
+                ShowPasswordPrompt(false);
+                steamLobby.JoinLobby(selected, passwordField.value);
+            };
+            findMatch.clicked += () =>
+            {
+                if (steamLobby.IsSearching) steamLobby.CancelSearch();
+                else steamLobby.FindMatch(SelectedMode);
+            };
 
-            close = GetElement<Button>("Close");
-            close.clicked += OnClickCloseLobby;
+            steamLobby.OnLobbysUpdate += UpdateLobbies;
+            steamLobby.OnSearchChanged += RefreshSearch;
+            RefreshSearch();
+            Refresh();
         }
 
-        protected void OnEnable()
+        public override void OnDisableSafe()
         {
-            steamLobby.OnLobbysUpdate.AddListener(UpdateLobbies);
+            if (!steamLobby) return;
+            steamLobby.OnLobbysUpdate -= UpdateLobbies;
+            steamLobby.OnSearchChanged -= RefreshSearch;
+            steamLobby.CancelSearch();
         }
 
-        protected void OnDisable()
-        {
-            steamLobby.OnLobbysUpdate.RemoveListener(UpdateLobbies);
-        }
+        private void Refresh() => steamLobby.ReloadLobbyList(SelectedMode);
 
-        private void UpdateLobbies(Lobby[] container)
+        private void RefreshSearch() => findMatch.text = L10n.Get("Lobby", steamLobby.IsSearching ? "CANCEL SEARCH" : "FIND MATCH");
+
+        private void UpdateLobbies(Lobby[] lobbies)
         {
-            foreach (Lobby lb in container) 
+            scroll.Clear();
+            foreach (Lobby lobby in lobbies)
             {
                 VisualElement item = lobbyItem.Instantiate();
-
-                item.Q<Label>("Name").text = lb.name;
-                item.Q<Label>("GameMode").text = lb.mode;
-                item.Q<VisualElement>("Icon").style.backgroundImage = new StyleBackground();
-                item.Q<Label>("MapName").text = lb.map;
-                item.Q<Label>("Players").text = $"{lb.players}/{lb.maxPlayers}";
-                item.Q<Label>("Ping").text = $"{lb.ping}ms";
-
+                SteamLobbyItem.Bind(item, lobby, () => Join(lobby));
                 scroll.Add(item);
             }
         }
 
-        #region Clicks Events
-        private void OnClickCreateLobby()
+        private void Join(Lobby lobby)
         {
-            DebugClient.Log("Opening Modal");
-
-            modalController.Open<CreateLobbyView>();
+            selected = lobby;
+            if (lobby.locked) ShowPasswordPrompt(true);
+            else steamLobby.JoinLobby(lobby);
         }
 
-        private void OnClickCloseLobby()
+        private void ShowPasswordPrompt(bool show)
         {
-            steamLobby.LeaveLobby();
-
-            FindObjectOfType<NotificationService>().ShowNotification("Cancel", "Cancel btn clicked", 2);
-
-            controller.Prev();
+            passwordPrompt.style.display = show ? DisplayStyle.Flex : DisplayStyle.None;
+            if (!show) return;
+            passwordField.value = string.Empty;
+            passwordField.Focus();
         }
-
-        private void OnClickRefreshLobby()
-        {
-            scroll.Clear();
-            steamLobby.ReloadLobbyList();
-        }
-        #endregion
     }
 }

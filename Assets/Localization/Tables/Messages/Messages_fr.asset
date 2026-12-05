@@ -1,0 +1,131 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: Messages_fr
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.StringTable
+  m_LocaleId:
+    m_Code: fr
+  m_SharedData: {fileID: 11400000, guid: 8f76141ed9a6b5340976b2cae7795ca2, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 340635648
+    m_Localized: CONFIRMER
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607168
+    m_Localized: ANNULER
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607169
+    m_Localized: CONNEXION
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607170
+    m_Localized: "Connexion \xE0 {0}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607171
+    m_Localized: "D\xC9CONNECT\xC9"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607172
+    m_Localized: "L'h\xF4te a ferm\xE9 le salon ou la connexion a \xE9t\xE9 perdue"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607173
+    m_Localized: "Impossible de se connecter \xE0 l'h\xF4te"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607174
+    m_Localized: "IMPOSSIBLE DE CR\xC9ER LE SALON"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607175
+    m_Localized: IMPOSSIBLE DE REJOINDRE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607176
+    m_Localized: Le salon est complet
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607177
+    m_Localized: Le salon n'existe plus
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607178
+    m_Localized: Le salon n'accepte plus de joueurs
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607179
+    m_Localized: "Le salon n'est pas encore pr\xEAt, r\xE9essayez"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607180
+    m_Localized: "STEAM N'EST PAS LANC\xC9"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607181
+    m_Localized: "Lancez Steam et red\xE9marrez le jeu"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607182
+    m_Localized: "AUCUNE PARTIE TROUV\xC9E"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607183
+    m_Localized: "R\xE9essayez plus tard ou cr\xE9ez votre salon"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607184
+    m_Localized: "Version du jeu diff\xE9rente (h\xF4te {0}, vous {1})"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607185
+    m_Localized: "La partie a d\xE9j\xE0 commenc\xE9"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607186
+    m_Localized: "Vous avez \xE9t\xE9 expuls\xE9 de ce salon"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607187
+    m_Localized: "Vous n'\xEAtes pas dans le salon Steam de cette partie"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607188
+    m_Localized: Mot de passe incorrect
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607189
+    m_Localized: "Steam a renvoy\xE9 une erreur."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607190
+    m_Localized: "Aucune connexion r\xE9seau."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607191
+    m_Localized: "Le d\xE9lai d'attente est d\xE9pass\xE9."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607192
+    m_Localized: "Acc\xE8s refus\xE9."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607193
+    m_Localized: "La limite autoris\xE9e est d\xE9pass\xE9e."
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

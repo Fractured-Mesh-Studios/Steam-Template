@@ -1,0 +1,63 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: Loading_pl
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.StringTable
+  m_LocaleId:
+    m_Code: pl
+  m_SharedData: {fileID: 11400000, guid: ee2cb9f5560311b438030632f5369639, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 353218560
+    m_Localized: INICJALIZACJA SYSTEMU
+    m_Metadata:
+      m_Items: []
+  - m_Id: 369995776
+    m_Localized: WCZYTYWANIE SCENY...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 369995777
+    m_Localized: "[NACI\u015ANIJ DOWOLNY KLAWISZ, ABY KONTYNUOWA\u0106]"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 369995778
+    m_Localized: "URUCHAMIANIE G\u0141\xD3WNYCH SYSTEM\xD3W..."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 369995779
+    m_Localized: "\u0141\u0104CZENIE ZE STEAMWORKS..."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 369995780
+    m_Localized: "POBIERANIE PROFILU U\u017BYTKOWNIKA..."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 369995781
+    m_Localized: "WCZYTYWANIE SHADER\xD3W..."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 369995782
+    m_Localized: SYNCHRONIZACJA BAZY DANYCH...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 369995783
+    m_Localized: "CZYSZCZENIE PAMI\u0118CI PODR\u0118CZNEJ..."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 369995784
+    m_Localized: PRZYGOTOWYWANIE INTERFEJSU...
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

@@ -1,0 +1,356 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: Options_it
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.StringTable
+  m_LocaleId:
+    m_Code: it
+  m_SharedData: {fileID: 11400000, guid: 9284b49cc35ddcb47bd2d378e6344df0, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 336441344
+    m_Localized: IMPOSTAZIONI
+    m_Metadata:
+      m_Items: []
+  - m_Id: 353218560
+    m_Localized: VIDEO
+    m_Metadata:
+      m_Items: []
+  - m_Id: 353218561
+    m_Localized: AUDIO
+    m_Metadata:
+      m_Items: []
+  - m_Id: 353218562
+    m_Localized: COMANDI
+    m_Metadata:
+      m_Items: []
+  - m_Id: 353218563
+    m_Localized: RETE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 353218564
+    m_Localized: INDIETRO
+    m_Metadata:
+      m_Items: []
+  - m_Id: 353218565
+    m_Localized: IMPOSTAZIONI VIDEO
+    m_Metadata:
+      m_Items: []
+  - m_Id: 353218566
+    m_Localized: IMPOSTAZIONI AUDIO
+    m_Metadata:
+      m_Items: []
+  - m_Id: 353218567
+    m_Localized: IMPOSTAZIONI COMANDI
+    m_Metadata:
+      m_Items: []
+  - m_Id: 353218568
+    m_Localized: IMPOSTAZIONI DI RETE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412864
+    m_Localized: LINGUA
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412865
+    m_Localized: Lingua dei testi del gioco.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412866
+    m_Localized: "MODALIT\xC0 SCHERMO"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412867
+    m_Localized: Imposta come viene mostrata la finestra di gioco.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412868
+    m_Localized: "QUALIT\xC0"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412869
+    m_Localized: "Livello generale di qualit\xE0 grafica."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412870
+    m_Localized: RISOLUZIONE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412871
+    m_Localized: Risoluzione dello schermo.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412872
+    m_Localized: SCHERMO INTERO
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412873
+    m_Localized: Mostra il gioco a schermo intero.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412874
+    m_Localized: VSYNC
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412875
+    m_Localized: Sincronizza i fotogrammi con il monitor.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412876
+    m_Localized: LIMITE FPS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412877
+    m_Localized: Fotogrammi massimi al secondo. Usato solo con VSync disattivato.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412878
+    m_Localized: SCALA DI RENDERING
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412879
+    m_Localized: ANTI-ALIASING
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412880
+    m_Localized: Metodo di smussatura dei bordi.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412881
+    m_Localized: OMBRE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412882
+    m_Localized: "Qualit\xE0 delle ombre."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412883
+    m_Localized: OCCLUSIONE AMBIENTALE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412884
+    m_Localized: Ombre morbide negli angoli e nelle pieghe.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412885
+    m_Localized: TEXTURE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412886
+    m_Localized: "Risoluzione delle texture. Valori pi\xF9 alti usano pi\xF9 memoria
+      video."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412887
+    m_Localized: TEMA
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412888
+    m_Localized: Tema dei colori dell'interfaccia.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412889
+    m_Localized: VOLUME GENERALE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412890
+    m_Localized: VOLUME MUSICA
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412891
+    m_Localized: VOLUME EFFETTI
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412892
+    m_Localized: VOLUME VOCE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412893
+    m_Localized: VOLUME INTERFACCIA
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412894
+    m_Localized: "SENSIBILIT\xC0 DEL MOUSE"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412895
+    m_Localized: INVERTI ASSE Y
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412896
+    m_Localized: Muovendo verso l'alto si guarda in basso.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412897
+    m_Localized: PING MASSIMO
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412898
+    m_Localized: Nasconde le stanze troppo lontane.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412899
+    m_Localized: INFO CONNESSIONE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412900
+    m_Localized: Mostra ping e perdita di pacchetti nelle stanze e nelle partite.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412901
+    m_Localized: REGIONE STEAM
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412902
+    m_Localized: Misurazione...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412903
+    m_Localized: Sconosciuta
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412904
+    m_Localized: Locale
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412905
+    m_Localized: "Steam non \xE8 in esecuzione"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412906
+    m_Localized: RIPRISTINA PREDEFINITI
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412907
+    m_Localized: APPLICA MODIFICHE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412908
+    m_Localized: PREMI UN TASTO PER {0}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412909
+    m_Localized: Premi Esc per annullare.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412910
+    m_Localized: Schermo intero
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412911
+    m_Localized: Senza bordi
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412912
+    m_Localized: Finestra
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412913
+    m_Localized: Illimitato
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412914
+    m_Localized: Disattivato
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412915
+    m_Localized: Molto basso
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412916
+    m_Localized: Basso
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412917
+    m_Localized: Medio
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412918
+    m_Localized: Alto
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412919
+    m_Localized: Molto alto
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412920
+    m_Localized: Ultra
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412921
+    m_Localized: Personalizzato
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412922
+    m_Localized: AVANTI
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412923
+    m_Localized: INDIETRO
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412924
+    m_Localized: SINISTRA
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412925
+    m_Localized: DESTRA
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412926
+    m_Localized: SALTA
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412927
+    m_Localized: SCATTA
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412928
+    m_Localized: ACCOVACCIATI
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412929
+    m_Localized: INTERAGISCI
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412930
+    m_Localized: ATTACCA
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412931
+    m_Localized: MIRA
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412932
+    m_Localized: RICARICA
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412933
+    m_Localized: IMPOSTAZIONI APPLICATE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412934
+    m_Localized: Le impostazioni sono state salvate
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412935
+    m_Localized: VALORI RIPRISTINATI
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412936
+    m_Localized: "Questa sezione \xE8 tornata ai valori consigliati"
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

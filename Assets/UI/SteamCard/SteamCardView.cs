@@ -37,10 +37,10 @@ namespace UI
 
         private void OnEnable()
         {
-            StartCoroutine(OnEnableCouroutine());
+            StartCoroutine(OnEnableCoroutine());
         }
 
-        private IEnumerator OnEnableCouroutine()
+        private IEnumerator OnEnableCoroutine()
         {
             yield return new WaitForSecondsRealtime(0.1f);
 
@@ -50,16 +50,16 @@ namespace UI
             avatarElement = root.Q<VisualElement>("SteamAvatar");
             xpFill = root.Q<VisualElement>("XPFill");
 
-            // 2. Cargar datos si Steam está activo
+            // Load the data if Steam is running
             if (SteamManager.initialized)
             {
                 UpdateSteamData();
             }
             else
             {
-                Debug.LogWarning("Steamworks no está inicializado.");
-                nameLabel.text = "OFFLINE MODE";
-                friendsLabel.text = "0 FRIENDS ONLINE";
+                Debug.LogWarning("Steamworks is not initialized.");
+                nameLabel.text = L10n.Get("MainMenu", "OFFLINE MODE");
+                friendsLabel.text = L10n.Get("MainMenu", "FRIENDS ONLINE: {0}", 0);
                 levelLabel.text = "1";
                 xpFill.style.width = Length.Percent(100);
                 avatarElement.style.backgroundImage = new StyleBackground(defaultAvatar);
@@ -68,15 +68,15 @@ namespace UI
 
         private void UpdateSteamData()
         {
-            // Obtener nombre del usuario
+            // Get the user name
             string personaName = SteamFriends.GetPersonaName();
             nameLabel.text = personaName.ToUpper();
 
-            // Obtener nivel de Steam (Requiere llamar a la API de Steam)
+            // Get the Steam level (requires a Steam API call)
             int level = SteamUser.GetPlayerSteamLevel();
             if (levelLabel != null) levelLabel.text = level.ToString();
 
-            // Obtener amigos online
+            // Get the online friends
             int friendCount = SteamFriends.GetFriendCount(EFriendFlags.k_EFriendFlagImmediate);
             int onlineFriends = 0;
             for (int i = 0; i < friendCount; i++)
@@ -85,22 +85,22 @@ namespace UI
                 if (SteamFriends.GetFriendPersonaState(friendId) != EPersonaState.k_EPersonaStateOffline)
                     onlineFriends++;
             }
-            friendsLabel.text = $"{onlineFriends} FRIENDS ONLINE";
+            friendsLabel.text = L10n.Get("MainMenu", "FRIENDS ONLINE: {0}", onlineFriends);
 
-            // Cargar Avatar
+            // Load the avatar
             StartCoroutine(FetchSteamAvatar());
 
-            // Ejemplo de XP: lo ideal es que esto venga de tu propia base de datos
-            // Aquí lo seteamos al 65% como prueba
+            // Sample XP: ideally this comes from your own database
+            // Set to 65% here as a test
             if (xpFill != null) xpFill.style.width = Length.Percent(65);
         }
 
         private IEnumerator FetchSteamAvatar()
         {
-            // Obtener el handle de la imagen (medium o large)
+            // Get the image handle (medium or large)
             int iImage = SteamFriends.GetMediumFriendAvatar(SteamUser.GetSteamID());
 
-            // Esperar a que Steam procese la imagen
+            // Wait until Steam processes the image
             while (iImage == -1) yield return null;
 
             uint width, height;
@@ -112,7 +112,7 @@ namespace UI
                     Texture2D texture = new Texture2D((int)width, (int)height, TextureFormat.RGBA32, false);
                     texture.LoadRawTextureData(imageRGBA);
 
-                    // Flip vertical porque la textura de Steam viene invertida
+                    // Flip vertically because the Steam texture is upside down
                     texture = FlipTexture(texture);
                     texture.Apply();
 

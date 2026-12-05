@@ -1,0 +1,63 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: Loading_pt-BR
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.StringTable
+  m_LocaleId:
+    m_Code: pt-BR
+  m_SharedData: {fileID: 11400000, guid: ee2cb9f5560311b438030632f5369639, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 353218560
+    m_Localized: "INICIALIZA\xC7\xC3O DO SISTEMA"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 369995776
+    m_Localized: CARREGANDO CENA...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 369995777
+    m_Localized: '[PRESSIONE QUALQUER TECLA PARA CONTINUAR]'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 369995778
+    m_Localized: INICIANDO SISTEMAS PRINCIPAIS...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 369995779
+    m_Localized: CONECTANDO AO STEAMWORKS...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 369995780
+    m_Localized: "OBTENDO PERFIL DO USU\xC1RIO..."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 369995781
+    m_Localized: CARREGANDO SHADERS...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 369995782
+    m_Localized: SINCRONIZANDO BANCO DE DADOS...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 369995783
+    m_Localized: LIMPANDO O CACHE...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 369995784
+    m_Localized: PREPARANDO A INTERFACE...
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

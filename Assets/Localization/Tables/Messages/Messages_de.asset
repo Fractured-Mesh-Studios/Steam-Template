@@ -1,0 +1,131 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: Messages_de
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.StringTable
+  m_LocaleId:
+    m_Code: de
+  m_SharedData: {fileID: 11400000, guid: 8f76141ed9a6b5340976b2cae7795ca2, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 340635648
+    m_Localized: "BEST\xC4TIGEN"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607168
+    m_Localized: ABBRECHEN
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607169
+    m_Localized: VERBINDUNG WIRD HERGESTELLT
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607170
+    m_Localized: Beitritt zu {0}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607171
+    m_Localized: VERBINDUNG GETRENNT
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607172
+    m_Localized: Der Host hat die Lobby geschlossen oder die Verbindung ging verloren
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607173
+    m_Localized: "Verbindung zum Host nicht m\xF6glich"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607174
+    m_Localized: LOBBY KONNTE NICHT ERSTELLT WERDEN
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607175
+    m_Localized: "BEITRITT NICHT M\xD6GLICH"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607176
+    m_Localized: Die Lobby ist voll
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607177
+    m_Localized: Die Lobby existiert nicht mehr
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607178
+    m_Localized: Die Lobby nimmt keine Spieler auf
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607179
+    m_Localized: Die Lobby ist noch nicht bereit, versuche es erneut
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607180
+    m_Localized: STEAM IST NICHT GESTARTET
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607181
+    m_Localized: Starte Steam und dann das Spiel neu
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607182
+    m_Localized: KEIN SPIEL GEFUNDEN
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607183
+    m_Localized: "Versuche es sp\xE4ter erneut oder erstelle eine eigene Lobby"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607184
+    m_Localized: Andere Spielversion (Host {0}, du {1})
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607185
+    m_Localized: Das Spiel hat bereits begonnen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607186
+    m_Localized: Du wurdest aus dieser Lobby entfernt
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607187
+    m_Localized: Du bist nicht in der Steam-Lobby dieses Spiels
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607188
+    m_Localized: Falsches Passwort
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607189
+    m_Localized: Steam hat einen Fehler gemeldet.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607190
+    m_Localized: Keine Netzwerkverbindung.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607191
+    m_Localized: "Zeit\xFCberschreitung."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607192
+    m_Localized: Zugriff verweigert.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607193
+    m_Localized: "Das Limit wurde \xFCberschritten."
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

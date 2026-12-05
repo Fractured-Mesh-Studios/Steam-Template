@@ -57,7 +57,7 @@
 
 }
 */
-/* Scrollbars del popup de dropdown (estilo de Scroll.uss) */
+/* Dropdown popup scrollbars (Scroll.uss style) */
 .unity-base-dropdown .unity-scroller--horizontal {
     display: none;
 }

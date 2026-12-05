@@ -1,4 +1,4 @@
-/* Contenedor del Item */
+/* Item container */
 .item-container {
     flex-direction: row;
     align-items: center;
@@ -11,7 +11,7 @@
     transition-duration: 0.1s;
 }
 
-/* Efecto al pasar el mouse por encima de la fila */
+/* Row hover effect */
 .item-container:hover {
     background-color: rgba(255, 255, 255, 0.011);
     border-left-color: var(--color-accent);

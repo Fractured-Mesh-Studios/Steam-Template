@@ -1,0 +1,357 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: Options_fr
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.StringTable
+  m_LocaleId:
+    m_Code: fr
+  m_SharedData: {fileID: 11400000, guid: 9284b49cc35ddcb47bd2d378e6344df0, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 336441344
+    m_Localized: "PARAM\xC8TRES"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 353218560
+    m_Localized: "VID\xC9O"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 353218561
+    m_Localized: AUDIO
+    m_Metadata:
+      m_Items: []
+  - m_Id: 353218562
+    m_Localized: COMMANDES
+    m_Metadata:
+      m_Items: []
+  - m_Id: 353218563
+    m_Localized: "R\xC9SEAU"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 353218564
+    m_Localized: RETOUR
+    m_Metadata:
+      m_Items: []
+  - m_Id: 353218565
+    m_Localized: "PARAM\xC8TRES VID\xC9O"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 353218566
+    m_Localized: "PARAM\xC8TRES AUDIO"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 353218567
+    m_Localized: "PARAM\xC8TRES DES COMMANDES"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 353218568
+    m_Localized: "PARAM\xC8TRES R\xC9SEAU"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412864
+    m_Localized: LANGUE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412865
+    m_Localized: Langue des textes du jeu.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412866
+    m_Localized: MODE D'AFFICHAGE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412867
+    m_Localized: "D\xE9finit l'affichage de la fen\xEAtre du jeu."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412868
+    m_Localized: "QUALIT\xC9"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412869
+    m_Localized: "Niveau g\xE9n\xE9ral de qualit\xE9 graphique."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412870
+    m_Localized: "R\xC9SOLUTION"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412871
+    m_Localized: "R\xE9solution de l'\xE9cran."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412872
+    m_Localized: "PLEIN \xC9CRAN"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412873
+    m_Localized: "Affiche le jeu en plein \xE9cran."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412874
+    m_Localized: SYNCHRO VERTICALE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412875
+    m_Localized: "Synchronise la fr\xE9quence d'images avec l'\xE9cran."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412876
+    m_Localized: LIMITE D'IPS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412877
+    m_Localized: "Nombre maximal d'images par seconde. Utilis\xE9 uniquement sans
+      synchro verticale."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412878
+    m_Localized: "\xC9CHELLE DE RENDU"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412879
+    m_Localized: "ANTICR\xC9NELAGE"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412880
+    m_Localized: "M\xE9thode de lissage des contours."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412881
+    m_Localized: OMBRES
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412882
+    m_Localized: "Qualit\xE9 des ombres."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412883
+    m_Localized: OCCLUSION AMBIANTE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412884
+    m_Localized: Ombres douces dans les coins et les creux.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412885
+    m_Localized: TEXTURES
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412886
+    m_Localized: "R\xE9solution des textures. Une valeur \xE9lev\xE9e utilise plus
+      de m\xE9moire vid\xE9o."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412887
+    m_Localized: "TH\xC8ME"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412888
+    m_Localized: "Th\xE8me de couleur de l'interface."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412889
+    m_Localized: "VOLUME G\xC9N\xC9RAL"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412890
+    m_Localized: VOLUME DE LA MUSIQUE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412891
+    m_Localized: VOLUME DES EFFETS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412892
+    m_Localized: VOLUME DE LA VOIX
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412893
+    m_Localized: VOLUME DE L'INTERFACE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412894
+    m_Localized: "SENSIBILIT\xC9 DE LA SOURIS"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412895
+    m_Localized: INVERSER L'AXE Y
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412896
+    m_Localized: Un mouvement vers le haut fait regarder en bas.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412897
+    m_Localized: PING MAXIMAL
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412898
+    m_Localized: "Masque les salons trop \xE9loign\xE9s."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412899
+    m_Localized: INFOS DE CONNEXION
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412900
+    m_Localized: Affiche le ping et la perte de paquets dans les salons et les parties.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412901
+    m_Localized: "R\xC9GION STEAM"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412902
+    m_Localized: Mesure en cours...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412903
+    m_Localized: Inconnue
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412904
+    m_Localized: Locale
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412905
+    m_Localized: "Steam n'est pas lanc\xE9"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412906
+    m_Localized: "R\xC9TABLIR PAR D\xC9FAUT"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412907
+    m_Localized: APPLIQUER
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412908
+    m_Localized: APPUYEZ SUR UNE TOUCHE POUR {0}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412909
+    m_Localized: "Appuyez sur \xC9chap pour annuler."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412910
+    m_Localized: "Plein \xE9cran"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412911
+    m_Localized: Sans bordure
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412912
+    m_Localized: "Fen\xEAtr\xE9"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412913
+    m_Localized: "Illimit\xE9"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412914
+    m_Localized: "D\xE9sactiv\xE9"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412915
+    m_Localized: "Tr\xE8s bas"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412916
+    m_Localized: Bas
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412917
+    m_Localized: Moyen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412918
+    m_Localized: "\xC9lev\xE9"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412919
+    m_Localized: "Tr\xE8s \xE9lev\xE9"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412920
+    m_Localized: Ultra
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412921
+    m_Localized: "Personnalis\xE9"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412922
+    m_Localized: AVANCER
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412923
+    m_Localized: RECULER
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412924
+    m_Localized: GAUCHE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412925
+    m_Localized: DROITE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412926
+    m_Localized: SAUTER
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412927
+    m_Localized: SPRINTER
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412928
+    m_Localized: S'ACCROUPIR
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412929
+    m_Localized: INTERAGIR
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412930
+    m_Localized: ATTAQUER
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412931
+    m_Localized: VISER
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412932
+    m_Localized: RECHARGER
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412933
+    m_Localized: "PARAM\xC8TRES APPLIQU\xC9S"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412934
+    m_Localized: "Vos param\xE8tres ont \xE9t\xE9 enregistr\xE9s"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412935
+    m_Localized: "PARAM\xC8TRES R\xC9TABLIS"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412936
+    m_Localized: "Cette section a retrouv\xE9 ses valeurs recommand\xE9es"
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

@@ -1,0 +1,20 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI/LobbyView/SteamLobby.uss?fileID=7433441132597879392&amp;guid=124c12e32e3919942809f72d864b8c7e&amp;type=3#SteamLobby"/>
+    <Style src="project://database/Assets/UI/LobbyView/LobbyItem/SteamLobbyItem.uss?fileID=7433441132597879392&amp;guid=eff6c2779c649bd4c943beaf9f4bde3f&amp;type=3#SteamLobbyItem"/>
+    <Style src="project://database/Packages/com.fms.toolkit/Code/Runtime/Base/Base.uss?fileID=7433441132597879392&amp;guid=35e4a8c183d2369428f9e7564f082501&amp;type=3#Base"/>
+    <ui:VisualElement picking-mode="Ignore" class="screen-root">
+        <ui:VisualElement picking-mode="Ignore" class="actions-left">
+            <ui:Button text="LEAVE" name="Leave" class="btn-flat btn-text">
+                <Bindings>
+                    <UnityEngine.Localization.LocalizedString property="text" table="Room" entry="LEAVE"/>
+                </Bindings>
+            </ui:Button>
+            <ui:Button text="BACK TO ROOM" name="BackToRoom" class="btn-flat btn-text">
+                <Bindings>
+                    <UnityEngine.Localization.LocalizedString property="text" table="Room" entry="BACK TO ROOM"/>
+                </Bindings>
+            </ui:Button>
+            <ui:Label name="Stats" picking-mode="Ignore" class="item-title" style="-unity-text-align: middle-left; text-shadow: 0 1px 3px black;"/>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

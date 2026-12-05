@@ -11,8 +11,8 @@ namespace UI
     public enum TextureOption { Low, Medium, High }
 
     /// <summary>
-    /// Aplica y guarda las opciones gráficas. Cada nivel de calidad define los valores base en su
-    /// asset de URP; lo que el jugador cambia a mano se guarda encima como ajuste personalizado.
+    /// Applies and saves the graphics options. Each quality level defines the base values in its
+    /// URP asset; what the player changes by hand is saved on top as a custom setting.
     /// </summary>
     public static class GraphicsOptions
     {
@@ -28,14 +28,14 @@ namespace UI
 
         private static readonly string[] Overrides = { ANTIALIASING, SHADOWS, TEXTURES, RENDER_SCALE, AMBIENT_OCCLUSION };
 
-        // El antialiasing por post-proceso vive en la cámara, no en el asset de URP.
+        // Post-process antialiasing lives in the camera, not in the URP asset.
         private static readonly AntiAliasingOption[] PresetAntiAliasing =
         {
             AntiAliasingOption.FXAA, AntiAliasingOption.FXAA, AntiAliasingOption.SMAA,
             AntiAliasingOption.TAA, AntiAliasingOption.TAA, AntiAliasingOption.TAA,
         };
 
-        // VRAM mínima (MB) para recomendar cada nivel.
+        // Minimum VRAM (MB) to recommend each level.
         private static readonly int[] RecommendedVram = { 0, 1800, 3500, 5500, 7500, 11000 };
 
         private static readonly (float distance, int cascades, int mainResolution, int additionalResolution)[] ShadowLevels =
@@ -88,7 +88,7 @@ namespace UI
             set => Set(TEXTURES, (int)value);
         }
 
-        /// <summary>Porcentaje de la resolución a la que se renderiza el 3D.</summary>
+        /// <summary>Percentage of the resolution used to render 3D.</summary>
         public static int RenderScale
         {
             get => PlayerPrefs.GetInt(RENDER_SCALE, Mathf.RoundToInt(preset.renderScale * 100f));
@@ -107,7 +107,7 @@ namespace UI
             set => Set(VSYNC, value ? 1 : 0);
         }
 
-        /// <summary>Límite de FPS; -1 es sin límite. Unity lo ignora con VSync activo.</summary>
+        /// <summary>FPS limit; -1 means unlimited. Unity ignores it while VSync is on.</summary>
         public static int FrameLimit
         {
             get => PlayerPrefs.GetInt(FRAME_LIMIT, -1);
@@ -220,7 +220,7 @@ namespace UI
                 var data = camera.GetUniversalAdditionalCameraData();
                 if (data.renderType == CameraRenderType.Overlay) continue;
 
-                // Tonemapping, FXAA, SMAA y TAA sólo funcionan con el post-proceso activo.
+                // Tonemapping, FXAA, SMAA and TAA only work with post-processing enabled.
                 data.renderPostProcessing = true;
                 data.antialiasing = mode;
             }

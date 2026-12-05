@@ -1,0 +1,131 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: Messages_pl
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.StringTable
+  m_LocaleId:
+    m_Code: pl
+  m_SharedData: {fileID: 11400000, guid: 8f76141ed9a6b5340976b2cae7795ca2, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 340635648
+    m_Localized: "POTWIERD\u0179"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607168
+    m_Localized: ANULUJ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607169
+    m_Localized: "\u0141\u0104CZENIE"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607170
+    m_Localized: "Do\u0142\u0105czanie do: {0}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607171
+    m_Localized: "ROZ\u0141\u0104CZONO"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607172
+    m_Localized: "Host zamkn\u0105\u0142 pok\xF3j lub utracono po\u0142\u0105czenie"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607173
+    m_Localized: "Nie uda\u0142o si\u0119 po\u0142\u0105czy\u0107 z hostem"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607174
+    m_Localized: "NIE UDA\u0141O SI\u0118 UTWORZY\u0106 POKOJU"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607175
+    m_Localized: "NIE UDA\u0141O SI\u0118 DO\u0141\u0104CZY\u0106"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607176
+    m_Localized: "Pok\xF3j jest pe\u0142ny"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607177
+    m_Localized: "Pok\xF3j ju\u017C nie istnieje"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607178
+    m_Localized: "Pok\xF3j nie przyjmuje graczy"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607179
+    m_Localized: "Pok\xF3j nie jest jeszcze gotowy, spr\xF3buj ponownie"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607180
+    m_Localized: STEAM NIE JEST URUCHOMIONY
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607181
+    m_Localized: "Uruchom Steam i zrestartuj gr\u0119"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607182
+    m_Localized: NIE ZNALEZIONO GRY
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607183
+    m_Localized: "Spr\xF3buj p\xF3\u017Aniej lub utw\xF3rz w\u0142asny pok\xF3j"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607184
+    m_Localized: Inna wersja gry (host {0}, ty {1})
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607185
+    m_Localized: "Gra ju\u017C si\u0119 rozpocz\u0119\u0142a"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607186
+    m_Localized: "Wyrzucono ci\u0119 z tego pokoju"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607187
+    m_Localized: "Nie jeste\u015B w lobby Steam tego pokoju"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607188
+    m_Localized: "Nieprawid\u0142owe has\u0142o"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607189
+    m_Localized: "Steam zwr\xF3ci\u0142 b\u0142\u0105d."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607190
+    m_Localized: "Brak po\u0142\u0105czenia z sieci\u0105."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607191
+    m_Localized: Przekroczono limit czasu.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607192
+    m_Localized: "Odmowa dost\u0119pu."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 361607193
+    m_Localized: Przekroczono limit.
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

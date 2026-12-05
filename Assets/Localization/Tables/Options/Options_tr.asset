@@ -1,0 +1,357 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: Options_tr
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.StringTable
+  m_LocaleId:
+    m_Code: tr
+  m_SharedData: {fileID: 11400000, guid: 9284b49cc35ddcb47bd2d378e6344df0, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 336441344
+    m_Localized: AYARLAR
+    m_Metadata:
+      m_Items: []
+  - m_Id: 353218560
+    m_Localized: "G\xD6R\xDCNT\xDC"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 353218561
+    m_Localized: SES
+    m_Metadata:
+      m_Items: []
+  - m_Id: 353218562
+    m_Localized: KONTROLLER
+    m_Metadata:
+      m_Items: []
+  - m_Id: 353218563
+    m_Localized: "A\u011E"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 353218564
+    m_Localized: "GER\u0130"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 353218565
+    m_Localized: "G\xD6R\xDCNT\xDC AYARLARI"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 353218566
+    m_Localized: SES AYARLARI
+    m_Metadata:
+      m_Items: []
+  - m_Id: 353218567
+    m_Localized: KONTROL AYARLARI
+    m_Metadata:
+      m_Items: []
+  - m_Id: 353218568
+    m_Localized: "A\u011E AYARLARI"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412864
+    m_Localized: "D\u0130L"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412865
+    m_Localized: Oyun metinlerinin dili.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412866
+    m_Localized: EKRAN MODU
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412867
+    m_Localized: "Oyun penceresinin nas\u0131l g\xF6r\xFCnt\xFClenece\u011Fini belirler."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412868
+    m_Localized: "KAL\u0130TE"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412869
+    m_Localized: "Genel grafik kalitesi d\xFCzeyi."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412870
+    m_Localized: "\xC7\xD6Z\xDCN\xDCRL\xDCK"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412871
+    m_Localized: "Ekran \xE7\xF6z\xFCn\xFCrl\xFC\u011F\xFC."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412872
+    m_Localized: TAM EKRAN
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412873
+    m_Localized: "Oyunu tam ekranda \xE7al\u0131\u015Ft\u0131r\u0131r."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412874
+    m_Localized: VSYNC
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412875
+    m_Localized: "Kare h\u0131z\u0131n\u0131 monit\xF6rle e\u015Fitler."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412876
+    m_Localized: KARE HIZI SINIRI
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412877
+    m_Localized: "Saniyedeki en y\xFCksek kare say\u0131s\u0131. Yaln\u0131zca VSync
+      kapal\u0131yken kullan\u0131l\u0131r."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412878
+    m_Localized: "\u0130\u015ELEME \xD6L\xC7E\u011E\u0130"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412879
+    m_Localized: "KENAR YUMU\u015EATMA"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412880
+    m_Localized: "Kenarlar\u0131 yumu\u015Fatma y\xF6ntemi."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412881
+    m_Localized: "G\xD6LGELER"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412882
+    m_Localized: "G\xF6lge kalitesi."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412883
+    m_Localized: "ORTAM G\xD6LGELEMES\u0130"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412884
+    m_Localized: "K\xF6\u015Felerde ve k\u0131vr\u0131mlarda yumu\u015Fak g\xF6lgeler."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412885
+    m_Localized: DOKULAR
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412886
+    m_Localized: "Doku \xE7\xF6z\xFCn\xFCrl\xFC\u011F\xFC. Y\xFCksek de\u011Ferler
+      daha fazla ekran kart\u0131 belle\u011Fi kullan\u0131r."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412887
+    m_Localized: TEMA
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412888
+    m_Localized: "Aray\xFCz\xFCn renk temas\u0131."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412889
+    m_Localized: ANA SES
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412890
+    m_Localized: "M\xDCZ\u0130K SES\u0130"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412891
+    m_Localized: "EFEKT SES\u0130"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412892
+    m_Localized: "KONU\u015EMA SES\u0130"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412893
+    m_Localized: "ARAY\xDCZ SES\u0130"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412894
+    m_Localized: "FARE HASSAS\u0130YET\u0130"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412895
+    m_Localized: "Y EKSEN\u0130N\u0130 TERS \xC7EV\u0130R"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412896
+    m_Localized: "Yukar\u0131 hareket a\u015Fa\u011F\u0131 bakt\u0131r\u0131r."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412897
+    m_Localized: "EN Y\xDCKSEK PING"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412898
+    m_Localized: "\xC7ok uzaktaki odalar\u0131 gizler."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412899
+    m_Localized: "BA\u011ELANTI B\u0130LG\u0130S\u0130"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412900
+    m_Localized: "Odalarda ve ma\xE7larda ping ve paket kayb\u0131n\u0131 g\xF6sterir."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412901
+    m_Localized: "STEAM B\xD6LGES\u0130"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412902
+    m_Localized: "\xD6l\xE7\xFCl\xFCyor..."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412903
+    m_Localized: Bilinmiyor
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412904
+    m_Localized: Yerel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412905
+    m_Localized: "Steam \xE7al\u0131\u015Fm\u0131yor"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412906
+    m_Localized: "VARSAYILANLARA D\xD6N"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412907
+    m_Localized: "DE\u011E\u0130\u015E\u0130KL\u0130KLER\u0130 UYGULA"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412908
+    m_Localized: "{0} \u0130\xC7\u0130N B\u0130R TU\u015EA BAS"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412909
+    m_Localized: "\u0130ptal etmek i\xE7in Escape tu\u015Funa bas."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412910
+    m_Localized: Tam ekran
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412911
+    m_Localized: "Kenarl\u0131ks\u0131z"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412912
+    m_Localized: Pencere
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412913
+    m_Localized: "S\u0131n\u0131rs\u0131z"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412914
+    m_Localized: "Kapal\u0131"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412915
+    m_Localized: "\xC7ok d\xFC\u015F\xFCk"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412916
+    m_Localized: "D\xFC\u015F\xFCk"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412917
+    m_Localized: Orta
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412918
+    m_Localized: "Y\xFCksek"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412919
+    m_Localized: "\xC7ok y\xFCksek"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412920
+    m_Localized: Ultra
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412921
+    m_Localized: "\xD6zel"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412922
+    m_Localized: "\u0130LER\u0130"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412923
+    m_Localized: "GER\u0130"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412924
+    m_Localized: SOLA
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412925
+    m_Localized: "SA\u011EA"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412926
+    m_Localized: ZIPLA
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412927
+    m_Localized: "KO\u015E"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412928
+    m_Localized: "\xC7\xD6MEL"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412929
+    m_Localized: "ETK\u0130LE\u015E\u0130M"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412930
+    m_Localized: SALDIR
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412931
+    m_Localized: "N\u0130\u015EAN AL"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412932
+    m_Localized: "\u015EARJ\xD6R DE\u011E\u0130\u015ET\u0130R"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412933
+    m_Localized: AYARLAR UYGULANDI
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412934
+    m_Localized: "Ayarlar\u0131n kaydedildi"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412935
+    m_Localized: "VARSAYILANLAR GER\u0130 Y\xDCKLEND\u0130"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357412936
+    m_Localized: "Bu b\xF6l\xFCm \xF6nerilen de\u011Ferlerine d\xF6nd\xFC"
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

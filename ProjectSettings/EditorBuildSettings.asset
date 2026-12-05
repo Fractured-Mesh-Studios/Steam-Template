@@ -4,6 +4,20 @@
 EditorBuildSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 2
-  m_Scenes: []
-  m_configObjects: {}
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/Loading.unity
+    guid: 99c9720ab356a0642a771bea13969a05
+  - enabled: 1
+    path: Assets/Scenes/Menu.unity
+    guid: 22f2be72519673648829d093d17545ba
+  - enabled: 1
+    path: Assets/Scenes/Room.unity
+    guid: ce32cb144d1a168439fad31456e1e693
+  - enabled: 1
+    path: Assets/Scenes/Online.unity
+    guid: 3e48a5fd9b1cc204090ae2f7565aaa6f
+  m_configObjects:
+    com.unity.addressableassets: {fileID: 11400000, guid: d2b3ef387878d7e488de0e37cb6a039c, type: 2}
+    com.unity.localization.settings: {fileID: 11400000, guid: 75f47174c2cba6c4d8278a73e0bd52fb, type: 2}
   m_UseUCBPForAssetBundles: 0

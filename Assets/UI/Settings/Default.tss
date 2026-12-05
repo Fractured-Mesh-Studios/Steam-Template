@@ -3,21 +3,21 @@
 
 
 :root {
-    /* Colores de Fondo */
-    --color-bg-main: rgb(12, 14, 20);                 /* Azul muy oscuro */
-    --color-bg-panel: rgba(255, 255, 255, 0.004);     /* Panel suave */
-    --color-bg-header: rgba(255, 255, 255, 0.009);     /* Header destacado */
+    /* Background colors */
+    --color-bg-main: rgb(12, 14, 20);                 /* Very dark blue */
+    --color-bg-panel: rgba(255, 255, 255, 0.004);     /* Soft panel */
+    --color-bg-header: rgba(255, 255, 255, 0.009);     /* Highlighted header */
 
-    /* Colores de Acento */
-    --color-accent: rgb(96, 165, 250);                /* Azul moderno */
-    --color-accent-hover: rgb(167, 210, 255);         /* Hover claro */
+    /* Accent colors */
+    --color-accent: rgb(96, 165, 250);                /* Modern blue */
+    --color-accent-hover: rgb(167, 210, 255);         /* Light hover */
 
-    /* Colores de Texto */
-    --color-text-main: rgb(245, 247, 255);            /* Blanco frío */
-    --color-text-dim: rgb(150, 160, 180);             /* Gris azulado */
-    --color-text-dark: rgb(15, 18, 25);               /* Para botones claros */
+    /* Text colors */
+    --color-text-main: rgb(245, 247, 255);            /* Cold white */
+    --color-text-dim: rgb(150, 160, 180);             /* Bluish gray */
+    --color-text-dark: rgb(15, 18, 25);               /* For light buttons */
 
-    /* Bordes y Líneas */
+    /* Borders and lines */
     --border-subtle: rgba(255, 255, 255, 0.01);
     --border-strong: rgba(96, 165, 250, 0.128);
 

@@ -4,21 +4,21 @@
 
 /* GlobalTheme.uss - Cyber Hazard */
 :root {
-    /* Colores de Fondo - Un poco más cálidos para que el amarillo no 'flote' */
+    /* Background colors - slightly warmer so the yellow does not look detached */
     --color-bg-main: rgb(12, 12, 10);
     --color-bg-panel: rgba(255, 204, 0, 0.004);
     --color-bg-header: rgba(255, 204, 0, 0.007);
 
-    /* Colores de Acento - Amarillo Oro/Aviso */
+    /* Accent colors - gold / warning yellow */
     --color-accent: rgb(255, 204, 0); 
     --color-accent-hover: rgb(255, 230, 100);
 
-    /* Colores de Texto */
+    /* Text colors */
     --color-text-main: rgb(255, 255, 255);
     --color-text-dim: rgb(140, 140, 130);
     --color-text-dark: rgb(20, 18, 0);
 
-    /* Bordes y Líneas */
+    /* Borders and lines */
     --border-subtle: rgba(255, 204, 0, 0.014);
     --border-strong: rgba(255, 204, 0, 0.087);
 

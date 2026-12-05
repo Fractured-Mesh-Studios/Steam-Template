@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5be51871efa6c3e4eae1703925c8f5ac, type: 3}
+  m_Name: Room
+  m_EditorClassIdentifier: Unity.Localization.Editor::UnityEditor.Localization.StringTableCollection
+  m_SharedTableData: {fileID: 11400000, guid: 761b38d552db8414b95c71fe7bcf3b8d, type: 2}
+  m_Tables:
+  - {fileID: 11400000, guid: 2f69aa2c2b9cf6a4aa3e28104523cac9, type: 2}
+  - {fileID: 11400000, guid: 5447486dfdba6534fa7f9c859e46c969, type: 2}
+  - {fileID: 11400000, guid: 0e9c8d2ce20ed9749b889ea4d7dc75c2, type: 2}
+  - {fileID: 11400000, guid: 50f6a3b6fcb4416428f3bf56cbcd7566, type: 2}
+  - {fileID: 11400000, guid: c003722eff1e30f43a0154a905b90bf9, type: 2}
+  - {fileID: 11400000, guid: 6c59a478dec6df44cbaf8f1d81f2f9e8, type: 2}
+  - {fileID: 11400000, guid: 2bd17741e4f52f347aebc7af350992dc, type: 2}
+  - {fileID: 11400000, guid: b79d541de0a5a304d90025ca51c885d5, type: 2}
+  - {fileID: 11400000, guid: 33296b42f4887af47b9736edc589c6e1, type: 2}
+  - {fileID: 11400000, guid: 0faaf2261510a7642a34cdf7c9b74eb4, type: 2}
+  - {fileID: 11400000, guid: 5fc11215b36b66b46be36bc91c51341c, type: 2}
+  - {fileID: 11400000, guid: 75eaf44ddcf28de4ba31146483089c06, type: 2}
+  m_Extensions: []
+  m_Group: String Table
+  references:
+    version: 2
+    RefIds: []

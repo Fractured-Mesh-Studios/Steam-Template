@@ -1,0 +1,147 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: Lobby_tr
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.StringTable
+  m_LocaleId:
+    m_Code: tr
+  m_SharedData: {fileID: 11400000, guid: c13a26a9ab482ea46a1283d4ad907c2a, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 390967296
+    m_Localized: "OPERASYONLAR / A\u011E"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407744512
+    m_Localized: MEVCUT ODALAR
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407744513
+    m_Localized: ODA
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407744514
+    m_Localized: "HAR\u0130TA"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407744515
+    m_Localized: OYUNCULAR
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407744516
+    m_Localized: "GEC\u0130KME"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407744517
+    m_Localized: KAPAT
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407744518
+    m_Localized: "YEN\u0130LE"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407744519
+    m_Localized: "T\xFCm modlar"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407744520
+    m_Localized: "MA\xC7 BUL"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407744521
+    m_Localized: "ARAMAYI \u0130PTAL ET"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407744522
+    m_Localized: "ODA OLU\u015ETUR"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407744523
+    m_Localized: "\u015E\u0130FRE GEREKL\u0130"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407744524
+    m_Localized: "\u015E\u0130FRE"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407744525
+    m_Localized: "\u0130PTAL"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407744526
+    m_Localized: KATIL
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407744527
+    m_Localized: "{0} [K\u0130L\u0130TL\u0130]"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407744528
+    m_Localized: Yerel oyun
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407744529
+    m_Localized: Yerel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407744530
+    m_Localized: "Normal ma\xE7"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407744531
+    m_Localized: "YEN\u0130 ODA OLU\u015ETUR"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407744532
+    m_Localized: ODA ADI
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407744533
+    m_Localized: "Alfa Timi Kararg\xE2h\u0131"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407744534
+    m_Localized: "\u0130ste\u011Fe ba\u011Fl\u0131"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407744535
+    m_Localized: OYUN MODU
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407744536
+    m_Localized: "T\xDCR"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407744537
+    m_Localized: MAKS. OYUNCU
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407744538
+    m_Localized: "Herkese a\xE7\u0131k"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407744539
+    m_Localized: "\xD6zel"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407744540
+    m_Localized: "Yaln\u0131zca arkada\u015Flar"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407744541
+    m_Localized: "{0} adl\u0131 oyuncunun odas\u0131"
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

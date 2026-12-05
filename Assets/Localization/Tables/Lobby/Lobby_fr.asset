@@ -1,0 +1,147 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: Lobby_fr
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.StringTable
+  m_LocaleId:
+    m_Code: fr
+  m_SharedData: {fileID: 11400000, guid: c13a26a9ab482ea46a1283d4ad907c2a, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 390967296
+    m_Localized: "OP\xC9RATIONS / R\xC9SEAU"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407744512
+    m_Localized: SALONS DISPONIBLES
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407744513
+    m_Localized: SALON
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407744514
+    m_Localized: CARTE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407744515
+    m_Localized: JOUEURS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407744516
+    m_Localized: LATENCE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407744517
+    m_Localized: FERMER
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407744518
+    m_Localized: ACTUALISER
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407744519
+    m_Localized: Tous les modes
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407744520
+    m_Localized: TROUVER UNE PARTIE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407744521
+    m_Localized: ANNULER LA RECHERCHE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407744522
+    m_Localized: "CR\xC9ER UN SALON"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407744523
+    m_Localized: MOT DE PASSE REQUIS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407744524
+    m_Localized: MOT DE PASSE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407744525
+    m_Localized: ANNULER
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407744526
+    m_Localized: REJOINDRE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407744527
+    m_Localized: "{0} [VERROUILL\xC9]"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407744528
+    m_Localized: Partie locale
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407744529
+    m_Localized: Local
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407744530
+    m_Localized: Partie normale
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407744531
+    m_Localized: "CR\xC9ER UN SALON"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407744532
+    m_Localized: NOM DU SALON
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407744533
+    m_Localized: QG de l'escouade Alpha
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407744534
+    m_Localized: Facultatif
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407744535
+    m_Localized: MODE DE JEU
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407744536
+    m_Localized: TYPE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407744537
+    m_Localized: JOUEURS MAX.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407744538
+    m_Localized: Public
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407744539
+    m_Localized: "Priv\xE9"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407744540
+    m_Localized: Amis uniquement
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407744541
+    m_Localized: Salon de {0}
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

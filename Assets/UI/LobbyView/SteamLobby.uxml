@@ -1,28 +1,95 @@
 <ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" noNamespaceSchemaLocation="../../../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
     <Style src="project://database/Assets/UI/Code/Steam/LobbyView/SteamLobby.uss?fileID=7433441132597879392&amp;guid=124c12e32e3919942809f72d864b8c7e&amp;type=3#SteamLobby"/>
     <Style src="project://database/Assets/UI/Code/Base/Base.uss?fileID=7433441132597879392&amp;guid=35e4a8c183d2369428f9e7564f082501&amp;type=3#Base"/>
+    <Style src="project://database/Assets/UI - Framework/Code/Runtime/Components/Dropdown/Dropdown.uss?fileID=7433441132597879392&amp;guid=77431db7e80a84948a8d535834fe8c9e&amp;type=3#Dropdown"/>
     <ui:VisualElement name="MainCanvas" class="screen-root">
         <ui:VisualElement name="Header" class="modern-header">
-            <ui:Label text="OPERATIONS / NETWORK" class="main-title"/>
-            <ui:Label text="AVAILABLE SESSIONS" class="sub-title"/>
+            <ui:Label text="OPERATIONS / NETWORK" class="main-title">
+                <Bindings>
+                    <UnityEngine.Localization.LocalizedString property="text" table="Lobby" entry="OPERATIONS / NETWORK"/>
+                </Bindings>
+            </ui:Label>
+            <ui:Label text="AVAILABLE SESSIONS" class="sub-title">
+                <Bindings>
+                    <UnityEngine.Localization.LocalizedString property="text" table="Lobby" entry="AVAILABLE SESSIONS"/>
+                </Bindings>
+            </ui:Label>
         </ui:VisualElement>
         <ui:VisualElement name="BrowserFrame" class="browser-frame">
             <ui:VisualElement name="TableHeader" class="table-header">
-                <ui:Label text="IDENTIFIER" class="col-id"/>
-                <ui:Label text="LOCATION" class="col-loc"/>
-                <ui:Label text="CAPACITY" class="col-cap"/>
-                <ui:Label text="LATENCY" class="col-lat"/>
+                <ui:Label text="IDENTIFIER" class="col-id">
+                    <Bindings>
+                        <UnityEngine.Localization.LocalizedString property="text" table="Lobby" entry="IDENTIFIER"/>
+                    </Bindings>
+                </ui:Label>
+                <ui:Label text="LOCATION" class="col-loc">
+                    <Bindings>
+                        <UnityEngine.Localization.LocalizedString property="text" table="Lobby" entry="LOCATION"/>
+                    </Bindings>
+                </ui:Label>
+                <ui:Label text="CAPACITY" class="col-cap">
+                    <Bindings>
+                        <UnityEngine.Localization.LocalizedString property="text" table="Lobby" entry="CAPACITY"/>
+                    </Bindings>
+                </ui:Label>
+                <ui:Label text="LATENCY" class="col-lat">
+                    <Bindings>
+                        <UnityEngine.Localization.LocalizedString property="text" table="Lobby" entry="LATENCY"/>
+                    </Bindings>
+                </ui:Label>
             </ui:VisualElement>
             <ui:ScrollView name="LobbyList" no-vertical-scroller="false" class="lobby-scroll"/>
         </ui:VisualElement>
         <ui:VisualElement name="Footer" class="modern-footer">
-            <ui:VisualElement name="ActionsLeft">
-                <ui:Button text="CLOSE" name="Close" class="btn-flat btn-outline btn-text"/>
-                <ui:Button text="REFRESH" name="Refresh" class="btn-flat btn-text"/>
+            <ui:VisualElement name="ActionsLeft" class="actions-left">
+                <ui:Button text="CLOSE" name="Close" class="btn-flat btn-outline btn-text">
+                    <Bindings>
+                        <UnityEngine.Localization.LocalizedString property="text" table="Lobby" entry="CLOSE"/>
+                    </Bindings>
+                </ui:Button>
+                <ui:Button text="REFRESH" name="Refresh" class="btn-flat btn-text">
+                    <Bindings>
+                        <UnityEngine.Localization.LocalizedString property="text" table="Lobby" entry="REFRESH"/>
+                    </Bindings>
+                </ui:Button>
+                <ui:DropdownField name="ModeFilter" class="modern-dropdown mode-filter"/>
             </ui:VisualElement>
-            <ui:Button text="INITIALIZE LOBBY" name="Create" class="btn-flat btn-accent btn-text"/>
+            <ui:VisualElement class="actions-left">
+                <ui:Button text="FIND MATCH" name="FindMatch" class="btn-flat btn-outline btn-text"/>
+                <ui:Button text="INITIALIZE LOBBY" name="Create" class="btn-flat btn-accent btn-text">
+                    <Bindings>
+                        <UnityEngine.Localization.LocalizedString property="text" table="Lobby" entry="INITIALIZE LOBBY"/>
+                    </Bindings>
+                </ui:Button>
+            </ui:VisualElement>
         </ui:VisualElement>
         <ui:VisualElement enabled="true" picking-mode="Ignore" name="Content" style="flex-grow: 1; position: absolute; top: 0; right: 0; left: 0; bottom: 0;"/>
+    </ui:VisualElement>
+    <ui:VisualElement name="PasswordPrompt" class="password-prompt" style="display: none;">
+        <ui:VisualElement class="password-window">
+            <ui:Label text="PASSWORD REQUIRED" class="password-title">
+                <Bindings>
+                    <UnityEngine.Localization.LocalizedString property="text" table="Lobby" entry="PASSWORD REQUIRED"/>
+                </Bindings>
+            </ui:Label>
+            <ui:TextField label="PASSWORD" name="PasswordField" password="true" class="input-flat">
+                <Bindings>
+                    <UnityEngine.Localization.LocalizedString property="label" table="Lobby" entry="PASSWORD"/>
+                </Bindings>
+            </ui:TextField>
+            <ui:VisualElement class="password-buttons">
+                <ui:Button text="CANCEL" name="PasswordCancel" class="btn-flat btn-outline btn-text">
+                    <Bindings>
+                        <UnityEngine.Localization.LocalizedString property="text" table="Lobby" entry="CANCEL"/>
+                    </Bindings>
+                </ui:Button>
+                <ui:Button text="JOIN" name="PasswordJoin" class="btn-flat btn-accent btn-text">
+                    <Bindings>
+                        <UnityEngine.Localization.LocalizedString property="text" table="Lobby" entry="JOIN"/>
+                    </Bindings>
+                </ui:Button>
+            </ui:VisualElement>
+        </ui:VisualElement>
     </ui:VisualElement>
     <UI.Elements.Viewport name="Viewport"/>
 </ui:UXML>
